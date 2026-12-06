@@ -23,8 +23,7 @@ export format. The export is fetched from the wiki's read API.
 
 It is **not a complete backup of the wiki installation**. It does not include
 the database, user accounts, uploaded image or document files, extensions,
-configuration, or server settings. Keep separate backups of those if you need
-to recover the whole site.
+configuration, or server settings. 
 
 ## Restoring pages
 
@@ -32,24 +31,6 @@ For a small number of pages, an administrator with the required import
 permission can use `Special:Import` in MediaWiki. Large imports can time out in
 the browser, so for this export use the maintenance command on the destination
 wiki server.
-
-For MediaWiki 1.40 and newer, copy the XML file to the server and run this from
-the MediaWiki installation directory:
-
-```sh
-php maintenance/run.php importDump /path/to/anarwiki_backup_YYYYMMDD.xml
-```
-
-For older MediaWiki installations, run the maintenance script from its
-directory:
-
-```sh
-cd /path/to/mediawiki/maintenance
-php importDump.php --conf ../LocalSettings.php /path/to/anarwiki_backup_YYYYMMDD.xml
-```
-
-Replace the example paths with the real paths on the server. Check the
-MediaWiki version and the `importDump` help before running the command.
 
 Importing adds the exported pages and revisions to the destination wiki. It
 does not remove pages that are absent from the export, and newer revisions
