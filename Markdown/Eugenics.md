@@ -12,7 +12,7 @@ person", it has just created atrocity and compounding health problems
 
 Surprisingly enough in its earliest days eugenics was an idea that went
 across good deals of the political spectrum. From outright
-proto-fascists to prgoressive feminists all championed this idea
+proto-fascists to progressive feminists all championed this idea
 
 ## See Also
 

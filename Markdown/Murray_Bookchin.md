@@ -366,6 +366,8 @@ Though Bookchin acknowledged that he did not win over a substantial
 following during his lifetime, his ideas have influenced movements and
 thinkers globally.
 
+### Rojava
+
 Most notably, Bookchin's theories have profoundly influenced the Kurdish
 movement, including the People's Protection Units (YPG) and the
 Kurdistan Workers' Party
@@ -407,6 +409,42 @@ capitalism, hierarchy, and environmental destruction become increasingly
 relevant in the face of escalating ecological crises and social
 inequalities.
 
+### Beliefs about other tendencies
+
+Bookchin had a lot of strong beliefs in his time about other anarchists,
+and his intense disdain is still being debated to this day. The
+tendencies he hated were
+
+- <a href="Post-Left_Anarchism" class="wikilink" title="Post Leftism">Post
+  Leftism</a>
+- <a href="lifestyleism" class="wikilink"
+  title="lifestyleism">lifestyleism</a>
+- <a href="anti-organizationalism" class="wikilink"
+  title="anti-organizationalism">anti-organizationalism</a>
+- <a href="Anarcho-Primitivism" class="wikilink"
+  title="primitivism">primitivism</a>
+
+With him writing searing polemics against those groups, questioning both
+their efficacy and how anarchist they truly were.
+
+> Ecology, too, has been packaged and repackaged into a variety of “deep
+> ecologies” that generally emphasize an animalistic reductionism,
+> neo-Malthusian “hunger politics,” antihumanism, and bio- or
+> “eco-”centrism — in short, a pastiche that renders it equally
+> palatable to members of the British royal family at the summit of the
+> social hierarchy and to lumpenized anarchoids[^14]
+
+His work
+*<a href="Social_Anarchism_or_Lifestyle_Anarchism" class="wikilink"
+title="Social Anarchism or Lifestyle Anarchism">Social Anarchism or
+Lifestyle Anarchism</a>* details the culmination of much of this, with
+critics like Bob Black arguing that there was no such thing as lifestyle
+anarchism, only trends within anarchism that Murray Bookchin doesn't
+like. Compared to modern supporters such as
+<a href="Anark" class="wikilink" title="Daniel Baryon">Daniel Baryon</a>,
+who believes that the work was an incisive critique of who it was
+pointed at.[^15]
+
 ## Selected Works
 
 <https://theanarchistlibrary.org/category/author/murray-bookchin>
@@ -441,9 +479,6 @@ inequalities.
 
 ## References
 
-[^14] [^15] [^16] [^17] [^18] [^19] [^20] [^21] [^22] [^23] [^24] [^25]
-[^26]
-
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
 <a href="Category:Libertarian_Socialism" class="wikilink"
@@ -467,11 +502,13 @@ title="Category:Wikipedia">Category:Wikipedia</a>
 <a href="Category:Feature" class="wikilink"
 title="Category:Feature">Category:Feature</a>
 
-[^1]:
+[^1]: Bookchin, Murray. *The Ecology of Freedom; The Emergence and
+    Dissolution of Hierarchy*, AK Press, Chico, California, January
+    2005.
 
 [^2]: *New York, U.S., Naturalization Records, 1882–1944*
 
-[^3]:
+[^3]: *Anarchism in America* documentary, YouTube, January 9, 2007.
 
 [^4]: Biehl, Janet. "Bookchin Breaks with Anarchism Communalism October
     2007: 1." theanarchistlibrary.org.
@@ -479,59 +516,29 @@ title="Category:Feature">Category:Feature</a>
 [^5]: Bookchin, Murray. *The Next Revolution: Popular Assemblies and the
     Promise of Direct Democracy*, Verso Books, January 6, 2015.
 
-[^6]:
+[^6]: Small, Mike. "Murray Bookchin", *The Guardian*, August 8, 2006.
 
 [^7]: Bookchin, Murray. *The Next Revolution*, Verso Press, London,
     2015, p. 96.
 
-[^8]:
+[^8]: Bookchin, Murray; Vanek, David. "Interview with Murray Bookchin",
+    *Harbinger*, a Journal of Social Ecology, Vol. 2, No. 1, October 1,
+    2001.
 
 [^9]: <https://theanarchistlibrary.org/library/murray-bookchin-social-ecology-and-communalism#toc15>
 
-[^10]:
-
-[^11]:
-
-[^12]:
-
-[^13]:
-
-[^14]: Small, Mike. "Murray Bookchin", *The Guardian*, August 8, 2006.
-
-[^15]: Bookchin, Murray. *The Ecology of Freedom; The Emergence and
-    Dissolution of Hierarchy*, AK Press, Chico, California, January
-    2005.
-
-[^16]: John Muir Institute for Environmental Studies, University of New
-    Mexico, Environmental Philosophy, Inc, University of Georgia,
-    *Environmental Ethics* v. 12 1990: 193.
-
-[^17]: Bookchin, Murray. "The Future of the Left," *The Next Revolution:
-    Popular Assemblies and the Promise of Direct Democracy*. New York:
-    Verso Books, 2015. pp. 157–158.
-
-[^18]: Biehl, Janet. "Bookchin Breaks with Anarchism Communalism October
-    2007: 1." theanarchistlibrary.org.
-
-[^19]: *Anarchism in America* documentary, YouTube, January 9, 2007.
-
-[^20]: Walker, Jesse. "Murray Bookchin, RIP", *Reason*, July 31, 2006.
-
-[^21]: Biehl, Janet. "Bookchin, Öcalan, and the Dialectics of
-    Democracy", New Compass, February 16, 2012.
-
-[^22]: Bookchin, Debbie. "How My Father's Ideas Helped the Kurds Create
+[^10]: Bookchin, Debbie. "How My Father's Ideas Helped the Kurds Create
     a New Democracy", *The New York Review of Books*, June 15, 2018.
 
-[^23]: "A Dream of Secular Utopia in ISIS' Backyard", *The New York
+[^11]: Biehl, Janet. "Bookchin, Öcalan, and the Dialectics of
+    Democracy", New Compass, February 16, 2012.
+
+[^12]: "A Dream of Secular Utopia in ISIS' Backyard", *The New York
     Times*, November 24, 2015.
 
-[^24]: Shilton, Dor. "In the Heart of Syria's Darkness, a Democratic,
+[^13]: Shilton, Dor. "In the Heart of Syria's Darkness, a Democratic,
     Egalitarian and Feminist Society Emerges", *Haaretz*, June 9, 2019.
 
-[^25]: Fernandez, Benjamin. "Murray Bookchin, écologie ou barbarie", *Le
-    Monde diplomatique*, July 2016.
+[^14]: <https://theanarchistlibrary.org/library/murray-bookchin-social-ecology-and-communalism#toc15>
 
-[^26]: Bookchin, Murray; Vanek, David. "Interview with Murray Bookchin",
-    *Harbinger*, a Journal of Social Ecology, Vol. 2, No. 1, October 1,
-    2001.
+[^15]: <https://www.youtube.com/watch?v=z2n-KH4CzIA&t=6542s>

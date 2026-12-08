@@ -50,7 +50,35 @@ able to join, softly excluding a lot of people.
 > project and have found no way of discovering, joining or starting
 > group projects that interest them.
 
-Therefore more formal groups find informal areas ripe for recruitment
+Therefore more formal groups find informal areas ripe for recruitment.
+
+### Solutions
+
+> The only other alternative is formally to structure the group in such
+> a way that the original power is institutionalised... These groups
+> have a history of being some what politically effective in the past,
+> as the tightness of the informal structure has proven an adequate
+> substitute for a formal structure.
+
+**<a href="Delegation" class="wikilink" title="Delegation">Delegation</a>:**
+What it says on the tin
+
+**Responsibility:** If a task is delegated to a person, that person is
+responsible to everyone who delegated that task
+
+**Distribution:** of power among as many people as possible
+
+**<a href="Sortition" class="wikilink" title="Rotation">Rotation</a>:**
+Rotation of various vital roles
+
+**Allocation:** Someone should be selected for a task on merit, and not
+on likeability and such
+
+**Diffusion of** **Information:** As much as is possible
+
+**Equal access to resources:** No one should have a monopoly on a
+resource necessary for the group to exist (ie: a printing press, meeting
+space, etc)
 
 ## Context and Initial Reception
 
@@ -66,10 +94,11 @@ political scientist and lawyer working within formal political party
 structures.[^3]
 
 The essay's popularity among certain leftist and platformist anarchist
-tendencies has been controversial, with critics arguing that
-uncritically citing Freeman's work "is somewhat akin to uncritically
-citing Marxist-Leninist or Stalinist tracts on the necessity for
-political parties."[^4]
+tendencies has been controversial, with
+<a href="Jason_McQuinn" class="wikilink" title="Jason McQuinn">Jason
+McQuinn</a> arguing that uncritically citing Freeman's work "is somewhat
+akin to uncritically citing Marxist-Leninist or Stalinist tracts on the
+necessity for political parties."[^4]
 
 ## Major Anarchist Critiques
 
@@ -102,10 +131,7 @@ a movement on a foundation of collectives is that we want to create a
 revolutionary culture consistent with our view of the new society; it is
 more than a reaction; the small group is a solution."
 
-<a href="Anti-Organizationalism" class="wikilink"
-title="Anti-organizationalist">Anti-organizationalist</a>
-<a href="Jason_McQuinn" class="wikilink" title="Jason McQuinn">Jason
-McQuinn</a> argues that Freeman's "fear of freedom, friendship and
+McQuinn argues that Freeman's "fear of freedom, friendship and
 community, as well as the fetish for sterile, reified, rule-bound
 relationships" reveals a fundamental misunderstanding of anarchist
 principles.[^7]
