@@ -1,7 +1,6 @@
 ## Overview
 
-\<section begin="intro" /\>breaks the front page**Murray Bookchin**
-(January 14, 1921 – July 30, 2006) was an
+\<section begin="intro" /\>**Murray Bookchin** (1921 – 2006) was an
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a>,
 historian, philosopher and factory worker. His philosophy has been
 extremely influential in modern
@@ -12,13 +11,13 @@ title="environmental movements">environmental movements</a>. Although he
 spent most of his life as an anarcho-communist, he developed the
 philosophies of
 <a href="Social_Ecology" class="wikilink" title="social ecology">social
-ecology</a>, <a href="Dialectical_Naturalism" class="wikilink"
-title="dialectal naturalism">dialectal naturalism</a> and
-<a href="Libertarian_Municipalism" class="wikilink"
+ecology</a>, <a href="Dialectics#Bookchin&#39;s_dialectical_naturalism"
+class="wikilink" title="dialectal naturalism">dialectal naturalism</a>
+and <a href="Libertarian_Municipalism" class="wikilink"
 title="libertarian municipalism">libertarian municipalism</a>, and
 finally abandoned the anarchist label to develop
-<a href="communalism" class="wikilink"
-title="communalism">communalism</a> as a distinct philosophy.\<section
+<a href="Communalism" class="wikilink"
+title="Communalism">Communalism</a> as a distinct philosophy.\<section
 end="intro" /\>
 
 ![](Murray_Bookchin,_Burlington_Vermont,_1990.jpg "Murray_Bookchin,_Burlington_Vermont,_1990.jpg")
@@ -38,9 +37,11 @@ advocating for directly democratic politics rooted in confederated
 <a href="Assemblies" class="wikilink" title="popular assemblies">popular
 assemblies</a>.
 
-Bookchin was a prominent anti-capitalist, anti-fascist and advocate of
-social decentralization along ecological and democratic lines. His ideas
-have influenced social movements since the 1960s, including the
+Bookchin was a prominent anti-capitalist,
+<a href="Anti-fascism" class="wikilink"
+title="anti-fascist">anti-fascist</a> and advocate of social
+decentralization along ecological and democratic lines. His ideas have
+influenced social movements since the 1960s, including the
 <a href="New_Left" class="wikilink" title="New Left">New Left</a>, the
 anti-nuclear movement, the anti-globalization movement,
 <a href="Occupy_movement" class="wikilink"

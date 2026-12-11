@@ -104,7 +104,7 @@ religion before moving on to anarchism.[^11]
 title="Sébastien Faure">Sébastien Faure</a>, the most active speaker and
 writer in the French movement for half a century, wrote an essay titled
 *Twelve Proofs of God's Inexistence*.[^12] German
-<a href="insurrectionary_anarchist" class="wikilink"
+<a href="Insurrectionary_anarchism" class="wikilink"
 title="insurrectionary anarchist">insurrectionary anarchist</a>
 <a href="Johann_Most" class="wikilink" title="Johann Most">Johann
 Most</a> wrote an article called "The God Pestilence".[^13]
@@ -115,9 +115,11 @@ politically and spiritually free to decide for himself on religious
 matters. A number of contributors to
 *<a href="Liberty_(1881–1908)" class="wikilink"
 title="Liberty">Liberty</a>* were prominent figures in both freethought
-and anarchism. The individualist anarchist George E. MacDonald was a
-co-editor of *Freethought* and, for a time, *The Truth Seeker*. E.C.
-Walker was co-editor of the excellent free-thought and free love journal
+and anarchism. The individualist anarchist
+<a href="George_E._MacDonald" class="wikilink"
+title="George E. MacDonald">George E. MacDonald</a> was a co-editor of
+*Freethought* and, for a time, *The Truth Seeker*. E.C. Walker was
+co-editor of the excellent free-thought and free love journal
 *<a href="Lucifer,_the_Light-Bearer" class="wikilink"
 title="Lucifer, the Light-Bearer">Lucifer, the Light-Bearer</a>*.[^14]
 The church was viewed as a common ally of the state and as a repressive
@@ -141,9 +143,7 @@ scientific progress.[^16]
 In the Spanish individualist anarchist magazines *Ética* and
 *<a href="Iniciales" class="wikilink" title="Iniciales">Iniciales</a>*
 there was a strong interest in publishing scientific news, usually
-linked to a certain
-<a href="atheist" class="wikilink" title="atheist">atheist</a> and
-<a href="anti-theist" class="wikilink"
+linked to a certain atheist and <a href="Anti-theism" class="wikilink"
 title="anti-theist">anti-theist</a> obsession, philosophy which also
 worked for pointing out the incompatibility between science and
 religion, faith and reason. There was much discussion on Darwin's
@@ -182,7 +182,8 @@ twentieth century even debating this nonsense from primitive ages?"[^19]
 
 ## Religious Anarchism
 
-### Buddhism
+### <a href="Buddhist_Anarchism" class="wikilink"
+title="Buddhism">Buddhism</a>
 
 Many Westerners who call themselves Buddhists regard the
 <a href="Buddhism" class="wikilink" title="Buddhist">Buddhist</a>
@@ -231,10 +232,8 @@ being compatible with The Buddha, Buddhist lay and renunciant life, as
 well as being in accord with the monastic *vinaya*. In the speech,
 Sujato explains his belief that The Buddha was also an anarchist.[^24]
 
-### Christianity
-
-*Main article: <a href="Christian_Anarchism" class="wikilink"
-title="Christian Anarchism">Christian Anarchism</a>*
+### <a href="Christian_Anarchism" class="wikilink"
+title="Christianity">Christianity</a>
 
 According to some, <a href="Christianity" class="wikilink"
 title="Christianity">Christianity</a> began primarily as a pacifist and
@@ -246,7 +245,7 @@ For more information on Christian anarchist theory and practice, see
 <a href="Christian_Anarchism" class="wikilink"
 title="Christian Anarchism">Christian Anarchism</a>.
 
-### Islam
+### <a href="Islamic_Anarchism" class="wikilink" title="Islam">Islam</a>
 
 The Bedouin nomads of the
 <a href="Khawarij" class="wikilink" title="Khawarij">Khawarij</a> were
@@ -260,16 +259,25 @@ if rulers inevitably became tyrants, the only acceptable course of
 action was to depose them.[^27] The Nukkari subsect of Ibadi Islam
 reportedly adopted a similar belief.[^28]
 
-### Judaism
-
-*Main article: <a href="Jewish_Anarchism" class="wikilink"
-title="Jewish Anarchism">Jewish Anarchism</a>*
+### <a href="Jewish_Anarchism" class="wikilink" title="Judaism">Judaism</a>
 
 For more information on Jewish anarchist theory and practice, see
 <a href="Jewish_Anarchism" class="wikilink"
 title="Jewish Anarchism">Jewish Anarchism</a>.
 
-### Taoism
+### <a href="Pagan_Anarchism" class="wikilink" title="Pagan">Pagan</a>
+
+> I’m using the word \[Pagan\] in a broader sense, to refer to folk
+> religious and magical practices focused on nature spirits, fairies,
+> the dead and the gods.[^29]
+
+Paganism mixed with anarchism then is an anarchistic approach to dealing
+with the world of nature and the spirits. An understanding that violence
+to the natural world is not simply neutral. Dumping chemicals into a
+river isn't just bad from a practical perspective, but because it is
+violence against the spirits that inhabit the world.[^30]
+
+### <a href="Taoist_Anarchism" class="wikilink" title="Taoism">Taoism</a>
 
 Many early Taoists, such as the influential
 <a href="Laozi" class="wikilink" title="Laozi">Laozi</a> and
@@ -307,13 +315,20 @@ In Chapter 68:
 
 In Chapter 72:
 
-*When people are not in awe of power, power becomes great.*[^29]
+*When people are not in awe of power, power becomes great.*[^31]
 
 There is still debate among contemporary anarchists about whether or not
-this counts as an anarchist view.[^30] It is known, however, that some
+this counts as an anarchist view.[^32] It is known, however, that some
 less influential Taoists, such as
 <a href="Bao_Jingyan" class="wikilink" title="Bao Jingyan">Bao
-Jingyan</a>, explicitly advocated anarchy.[^31]
+Jingyan</a>, explicitly advocated anarchy.[^33]
+
+## See Also
+
+- <a href="Tendencies_Within_Anarchism" class="wikilink"
+  title="Tendencies Within Anarchism">Tendencies Within Anarchism</a>
+- <a href="Atheism" class="wikilink" title="Atheism">Atheism</a>
+- <a href="Religion" class="wikilink" title="Religion">Religion</a>
 
 ## References
 
@@ -345,24 +360,24 @@ title="Category:AnarWiki">Category:AnarWiki</a>
     Critique of Violence: From Turning the Other Cheek to a Rejection of
     the State". Political Studies Association.
 
-[^3]: <https://theanarchistlibrary.org/library/nicolas-walter-anarchism-and-religion>
+[^3]:
 
 [^4]: Peter Marshall in Christoyannopoulos, Alexandre (ed.) (2011).
     Religious Anarchism: New Perspectives, p. xx
 
-[^5]: <https://theanarchistlibrary.org/library/nicolas-walter-anarchism-and-religion>
+[^5]:
 
-[^6]: <https://theanarchistlibrary.org/library/nicolas-walter-anarchism-and-religion>
+[^6]:
 
-[^7]: <https://theanarchistlibrary.org/library/nicolas-walter-anarchism-and-religion>
+[^7]:
 
 [^8]: E. H. Carr. Michael Bakunin (1975). Macmillan Press
 
-[^9]: <https://theanarchistlibrary.org/library/nicolas-walter-anarchism-and-religion>
+[^9]:
 
-[^10]: <https://theanarchistlibrary.org/library/nicolas-walter-anarchism-and-religion>
+[^10]:
 
-[^11]: <https://theanarchistlibrary.org/library/nicolas-walter-anarchism-and-religion>
+[^11]:
 
 [^12]: <http://dwardmac.pitzer.edu/Anarchist_archives//bright/faure/does_god_exist.pdf>
 
@@ -416,12 +431,16 @@ title="Category:AnarWiki">Category:AnarWiki</a>
     Elaboration of the Ibadi Imamate Traditions. Oxford University
     Press. p. 175
 
-[^29]: Addiss, Lombardo and Watson. Tao Te Ching.
+[^29]: <https://theanarchistlibrary.org/library/christopher-scott-thompson-what-is-pagan-anarchism>
+
+[^30]:
+
+[^31]: Addiss, Lombardo and Watson. Tao Te Ching.
     <https://terebess.hu/english/tao/Addiss-Lombardo-Watson.pdf>
 
-[^30]: Josh. "Anarchism and Taoism" The Anarchist Library.
+[^32]: Josh. "Anarchism and Taoism" The Anarchist Library.
     <https://theanarchistlibrary.org/library/josh-anarchism-and-taoism>
 
-[^31]: Robert Graham (2005). Anarchism: A Documentary History of
+[^33]: Robert Graham (2005). Anarchism: A Documentary History of
     Libertarian Ideas, Volume 1: From Anarchy To Anarchism (300CE-1939).
     Black Rose Books

@@ -1,21 +1,21 @@
 \<section begin="intro" /\>
 
-# An Anarchist FAQ
+## Overview
 
 *An Anarchist FAQ* is a
 <a href="Frequently_asked_questions" class="wikilink"
 title="FAQ">FAQ</a> written by an international working group of
 <a href="Social_anarchism" class="wikilink"
-title="social anarchists">social anarchists</a> connected through
+title="social anarchists">social anarchists</a> connected through the
 <a href="Internet" class="wikilink" title="Internet">Internet</a>.[^1][^2]
 It documents anarchist theory and ideas and contains discussions in
 favor of social anarchism.[^3][^4] It also explores other debates within
 the anarchist movement and counters common arguments against anarchism.
 It has been evolving continuously since 1995. Started as a critique of
-<a href="Anarcho-capitalism" class="wikilink"
+<a href="anarcho-capitalism" class="wikilink"
 title="anarcho-capitalism">anarcho-capitalism</a>, when released it
 became a general introduction to
-<a href="Anarchism" class="wikilink" title="anarchism">anarchism</a>.
+<a href="anarchism" class="wikilink" title="anarchism">anarchism</a>.
 \<section end="intro" /\> The FAQ is published under the terms of the
 <a href="GNU_Free_Documentation_License" class="wikilink"
 title="GNU Free Documentation License">GNU Free Documentation
@@ -43,14 +43,15 @@ write a FAQ to explain their thoughts on why anarchism and capitalism
 were incompatible. While the FAQ was written by many contributors, the
 main contributors are listed in the introduction as Iain McKay (primary
 contributor and editor), Gary Elkin, Dave Neal, and Ed Boraas, who call
-themselves *The Anarchist FAQ Editorial Collective*.[^5] However, the
-editors eventually decided that an anarchist FAQ focused on anarchism
-itself would be a better idea than one devoted exclusively to refuting
-the notion of anarcho-capitalism, and thus the FAQ was born. The authors
-acknowledge that "*it still bears some of the marks of its past history.
-For example, it gives the likes of Ayn Rand, Murray Rothbard, and so on,
-far too much space outside of Section F — they are not that
-important*".[^6] The FAQ thanks the following people for their
+themselves *The Anarchist FAQ Editorial Collective*.[^5]
+
+However, the editors eventually decided that an anarchist FAQ focused on
+anarchism itself would be a better idea than one devoted exclusively to
+refuting the notion of anarcho-capitalism, and thus the FAQ was born.
+The authors acknowledge that "*it still bears some of the marks of its
+past history. For example, it gives the likes of Ayn Rand, Murray
+Rothbard, and so on, far too much space outside of Section F — they are
+not that important*".[^6] The FAQ thanks the following people for their
 contributions: Andrew Flood, Mike Ballard, Francois Coquet, Jamal
 Hannah, Mike Huben, Greg Alt, Chuck Munson, Pauline McCormack, Nestor
 McNab, Kevin Carson, Shawn Wilbur "and our comrades on the anarchism,
@@ -117,7 +118,7 @@ Theory FAQ" is also presented in the first appendix, along with
 arguments that Caplan's FAQ distorts the relationship between anarchism
 and anarcho-capitalism.[^16][^17]
 
-## Influence and criticism
+## Influence
 
 The FAQ has been endorsed by several sources. The anarcho-syndicalist
 <a href="Solidarity_Federation" class="wikilink"
@@ -141,6 +142,10 @@ translated into eight languages and it has been included in every stable
 release of <a href="Debian" class="wikilink" title="Debian">Debian</a>
 since 1999.[^26][^27]
 
+## Criticism
+
+### History
+
 An earlier version of the FAQ was once criticized by one of the
 anarcho-capitalists it was written to oppose. Writing in 1997 and
 referring to the 1996 version of the FAQ,
@@ -154,6 +159,16 @@ acknowledging that the 1996 version of the FAQ contained some errors
 regarding medieval Iceland and was poorly referenced, they denied that
 this represented a "disregard for the truth" and argue that their
 critique was still valid despite "some serious errors in details".[^29]
+
+### Bias
+
+Despite having a section on
+<a href="Religious_Anarchism" class="wikilink"
+title="Religious Anarchism">Religious Anarchism</a>, the FAQ only brings
+up <a href="Christian_Anarchism" class="wikilink"
+title="Christian Anarchism">Christian Anarchism</a>, and not other forms
+of religious anarchism such as: Jewish, Pagan, Buddhist, or Taoist
+Anarchism.[^30]
 
 **<a href="A_New_Anarchist_FAQ" class="wikilink"
 title="A New Anarchist FAQ">A New Anarchist FAQ</a>**, launched on
@@ -169,10 +184,6 @@ tendencies like
 anarchy</a>" and excessively promoting democratic organizing methods and
 workplace-centered approaches to anarchism.
 
-## References
-
-<references/>
-
 ## External links
 
 - [An Anarchist FAQ](http://anarchism.pageabode.com/afaq/index.html)
@@ -181,6 +192,10 @@ workplace-centered approaches to anarchism.
   years](http://www.geocities.com/CapitolHill/1931/10years.html) by Iain
   McKay, written for the tenth anniversary of the creation of the FAQ
 - [AAFAQ Debian package](http://packages.debian.org/anarchism)
+
+## References
+
+<references />
 
 <a href="Category:Anarchist_books" class="wikilink"
 title="Category:Anarchist books">Category:Anarchist books</a>
@@ -272,3 +287,5 @@ title="Category:Feature">Category:Feature</a>
 
 [^29]: "An Anarchist FAQ, David Friedman and Medieval Iceland".
     Retrieved July 27, 2008.
+
+[^30]: <https://theanarchistlibrary.org/library/the-anarchist-faq-editorial-collective-an-anarchist-faq-full#text-amuse-label-seca37>

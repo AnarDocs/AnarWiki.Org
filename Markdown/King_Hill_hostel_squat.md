@@ -1,3 +1,5 @@
+## Overview
+
 In 1965, families squatted at King Hill Hostel, an ex-army camp in Kent,
 England. A significant solidarity campaign developed, carrying out the
 decisions made by the tenants of the squat. The government accepted the
@@ -50,6 +52,13 @@ From "The Squatting Campaign: homes for families" by Jim Radford[^2]:
 > The King Hill campaign triggered campaigns in other places. There were
 > hostel campaigns and homeless action groups springing up all over the
 > country.
+
+## See Also
+
+- <a href="List_of_Squats" class="wikilink" title="List of Squats">List of
+  Squats</a>
+
+## References
 
 <references/>
 

@@ -784,10 +784,6 @@ freedom there is, the better things will be."[^23]
   title="First International">First International</a>
 - <a href="Russian_Revolution" class="wikilink"
   title="Russian Revolution">Russian Revolution</a>
-- <a href="Spanish_Revolution" class="wikilink"
-  title="Spanish Revolution">Spanish Revolution</a>
-- <a href="Anarcho-Syndicalism" class="wikilink"
-  title="Anarcho-Syndicalism">Anarcho-Syndicalism</a>
 - <a href="Marxist_Misrepresentations" class="wikilink"
   title="Marxist Misunderstandings And Misrepresentations Of Anarchism">Marxist
   Misunderstandings And Misrepresentations Of Anarchism</a>
@@ -798,12 +794,8 @@ freedom there is, the better things will be."[^23]
 - <a href="Federalism" class="wikilink" title="Federalism">Federalism</a>
 - <a href="Workers&#39;_Self-Management" class="wikilink"
   title="Workers&#39; Self-Management">Workers' Self-Management</a>
-- <a href="Libertarian_Socialism" class="wikilink"
-  title="Libertarian Socialism">Libertarian Socialism</a>
-- <a href="Council_Communism" class="wikilink"
-  title="Council Communism">Council Communism</a>
-- <a href="Platformism" class="wikilink"
-  title="Platformism">Platformism</a>
+- <a href="Marxist_Tendencies" class="wikilink"
+  title="Marxist Tendencies">Marxist Tendencies</a>
 
 ## References
 

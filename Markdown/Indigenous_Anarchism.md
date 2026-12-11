@@ -1,13 +1,16 @@
 \<section begin="intro" /\>
 
-# Indigenous Anarchism
+## Overview
 
 Indigenous Anarchism names a set of ideas, practices, and tensions at
 the intersection of anarchist politics and Indigenous ways of being. As
 a concept it resists easy definition — and deliberately so. While
 <a href="European_anarchism" class="wikilink"
 title="European anarchism">European anarchism</a> developed as a formal
-tradition through the writings of Proudhon, Bakunin, and Kropotkin,
+tradition through the writings of
+<a href="Proudhon" class="wikilink" title="Proudhon">Proudhon</a>,
+<a href="Bakunin" class="wikilink" title="Bakunin">Bakunin</a>, and
+<a href="Kropotkin" class="wikilink" title="Kropotkin">Kropotkin</a>,
 Indigenous peoples across the world have practiced forms of
 non-hierarchical, place-based, mutually sustaining social life for
 millennia, predating and in many respects exceeding what that tradition
@@ -19,14 +22,17 @@ North American tribes predates European anarchism by thousands of years,
 destroyed only relatively recently by the forces of colonisation,
 capitalism, and white supremacy.[^1] \<section end="intro" /\> The
 tension at the heart of Indigenous Anarchism is whether it should exist
-as a named theory at all. Klee Benally, writing in *Black Seed: Not On
-Any Map*, argued forcefully against fixing Indigenous Anarchism into a
-doctrine: "Indigenous autonomy needs no theoretical foundation to
-justify itself."[^2] Aragorn!, whose 2005 essay *Locating an Indigenous
-Anarchism* opened much of this conversation, similarly resisted any
-programmatic conclusion. The refusal to be pinned down — to remain, in
-Benally's phrase, "unknowable" — is not a weakness in the tradition but
-one of its defining commitments.
+as a named theory at all.
+<a href="Klee_Benally" class="wikilink" title="Klee Benally">Klee
+Benally</a>, writing in *Black Seed: Not On Any Map*, argued forcefully
+against fixing Indigenous Anarchism into a doctrine: "Indigenous
+autonomy needs no theoretical foundation to justify itself."[^2]
+<a href="Aragorn!" class="wikilink" title="Aragorn!">Aragorn!</a>, whose
+2005 essay *Locating an Indigenous Anarchism* opened much of this
+conversation, similarly resisted any programmatic conclusion. The
+refusal to be pinned down — to remain, in Benally's phrase, "unknowable"
+— is not a weakness in the tradition but one of its defining
+commitments.
 
 ## Origins
 
@@ -298,6 +304,15 @@ reduction to a single model.
   Pi-Posh land (Phoenix, Arizona), was attacked by police and denounced
   as "outside agitators" by non-profit migrant justice groups — despite
   being composed of elders and youth Indigenous to the area.[^33]
+
+## See Also
+
+- <a href="Tendencies_Within_Anarchism" class="wikilink"
+  title="Tendencies Within Anarchism">Tendencies Within Anarchism</a>
+- <a href="Colonialism" class="wikilink"
+  title="Colonialism">Colonialism</a>
+- <a href="Indigenaity" class="wikilink"
+  title="Indigenaity">Indigenaity</a>
 
 ## External links
 

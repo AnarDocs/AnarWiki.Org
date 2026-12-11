@@ -1,6 +1,6 @@
 \<section begin="intro" /\>
 
-# Libertarian Municipalism
+## Overview
 
 **Libertarian Municipalism** is a
 <a href="libertarian_socialism" class="wikilink"
@@ -36,8 +36,7 @@ During the <a href="French_Revolution" class="wikilink"
 title="French Revolution">French Revolution</a>, sociétés
 révolutionnaire controlled municipal governments and established
 alliances between neighboring cities, forming a federation of hundreds
-of "municipalist republics" in south France known as
-**communalism**.[^2]
+of "municipalist republics" in south France known as communalism.[^2]
 
 In <a href="Europe" class="wikilink" title="Europe">Europe</a>, the
 <a href="Municipal_socialism" class="wikilink"
@@ -210,6 +209,15 @@ working-class spaces that will ultimately determine any broader balance
 of power unaddressed.[^17] For a full treatment of these criticisms see
 <a href="Communalism" class="wikilink"
 title="Communalism">Communalism</a>.
+
+## See Also
+
+- <a href="Democratic_Confederalism" class="wikilink"
+  title="Democratic Confederalism">Democratic Confederalism</a>
+- <a href="Communalism" class="wikilink"
+  title="Communalism">Communalism</a>
+- <a href="Murray_Bookchin" class="wikilink"
+  title="Murray Bookchin">Murray Bookchin</a>
 
 ## References
 

@@ -1,14 +1,23 @@
-# Anarchist Response to Lenin's State and Revolution
+## Overview
 
-**State and Revolution** (1917) represents Vladimir Lenin's most
-libertarian work and has generated significant anarchist commentary,
-both acknowledging its radical departure from Second International
-reformism and critiquing its fundamental theoretical and practical
-failures. Written during the summer of 1917, the work sought to reclaim
-what Lenin saw as Marx's revolutionary vision from the opportunism of
-Social Democracy, drawing heavily on Marx's writings about the
+**State and Revolution** (1917) represents
+<a href="Vladimir_Lenin" class="wikilink"
+title="Vladimir Lenin">Vladimir Lenin</a>'s most libertarian work and
+has generated significant anarchist commentary, both acknowledging its
+radical departure from Second International
+<a href="reformism" class="wikilink" title="reformism">reformism</a> and
+critiquing its fundamental theoretical and practical failures. Written
+during the summer of 1917, the work sought to reclaim what Lenin saw as
+<a href="Marx" class="wikilink" title="Marx">Marx</a>'s revolutionary
+vision from the <a href="opportunism" class="wikilink"
+title="opportunism">opportunism</a> of
+<a href="Social_Democracy" class="wikilink"
+title="Social Democracy">Social Democracy</a>, drawing heavily on Marx's
+writings about the
 <a href="Paris_Commune" class="wikilink" title="Paris Commune">Paris
 Commune</a>.
+
+## Summary
 
 ## Initial Reception and Libertarian Elements
 
@@ -20,15 +29,18 @@ of parliamentary bodies with directly democratic workers' councils, the
 immediate recallability of all delegates, and payment of officials at
 workers' wages. As one anarchist analysis noted, "No one can deny that
 Lenin's 'State and Revolution' is a classic, if flawed, work. Much that
-passes for 'Marxism' in it is pure anarchism."[^1]
+passes for
+'<a href="Marxism" class="wikilink" title="Marxism">Marxism</a>' in it
+is pure anarchism."[^1]
 
 These elements represented a significant break from the parliamentary
 road advocated by Second International Marxism. Lenin emphasized that
-"the way out of parliamentarism is not, of course, the abolition of
-representative institutions and the elective principle, but the
-conversion of the representative institutions from talking shops into
-'working' bodies."[^2] This echoed longstanding anarchist critiques of
-bourgeois democracy.
+"the way out of <a href="parliamentarism" class="wikilink"
+title="parliamentarism">parliamentarism</a> is not, of course, the
+abolition of representative institutions and the elective principle, but
+the conversion of the representative institutions from talking shops
+into 'working' bodies."[^2] This echoed longstanding anarchist critiques
+of bourgeois democracy.
 
 Some anarchists initially welcomed aspects of the work. The emphasis on
 smashing the state machine rather than simply capturing it, the focus on
@@ -36,14 +48,20 @@ the Paris Commune as a model, and the insistence that the revolutionary
 state must begin withering away immediately all seemed to move Lenin
 closer to anarchist positions.
 
-## The Central Paradox
+## Confusion
+
+### The Central Paradox
 
 However, anarchist critics identified a fundamental paradox at the heart
 of Lenin's argument. While proclaiming the goal of a stateless society,
 the practical thrust of the work emphasized building a strong,
-centralized state apparatus. As Iain McKay observed, Lenin "argued that
-the dictatorship of the proletariat would soon become the 'dictatorship
-over the proletariat.'"[^3]
+centralized state apparatus. As
+<a href="Iain_McKay" class="wikilink" title="Iain McKay">Iain McKay</a>
+observed, Lenin "argued that the
+<a href="dictatorship_of_the_proletariat" class="wikilink"
+title="dictatorship of the proletariat">dictatorship of the
+proletariat</a> would soon become the 'dictatorship over the
+proletariat.'"[^3]
 
 The theory of the "withering away of the state" meant that
 revolutionaries need not concern themselves with actively dismantling
@@ -62,7 +80,7 @@ do its task" and that "the 'dictatorship of the proletariat' would soon
 become the dictatorship over the proletariat,"[^5] Lenin assumed a
 centralized state could remain a tool of the working class.
 
-## Confusion of State and Social Organization
+### State and Social Organization
 
 Anarchists argued that Lenin fundamentally confused the state as a
 specific form of social organization with social organization in
@@ -91,7 +109,35 @@ representative – and so centralised – government."[^8] The question was
 whether elected bodies focused on specific tasks at appropriate levels
 (federalism) or covered all matters at the center (the state).
 
-## The Party Question
+### Misreading Marx
+
+Anarchists argued Lenin fundamentally misread Marx's
+*<a href="Critique_of_the_Gotha_Programme" class="wikilink"
+title="Critique of the Gotha Programme">Critique of the Gotha
+Programme</a>*. Where Marx discussed a transition period between
+capitalism and communism, Lenin confused this revolutionary period with
+the first stage of communism itself. Marx's two phases of communism both
+assumed the end of the state, wage Labor, and commodity production.
+Lenin, however, described a "first phase" that retained all these
+features.
+
+As McKay demonstrated, "Lenin completely misunderstands Marx's
+discussion of two stages of communism. The first phase of communism
+already assumes the end of money and the wage relation. It assumes the
+end of the state and of capitalist relations of production."[^9] Both
+phases depended on what Marx called "the free association of producers,"
+which was entirely absent from Lenin's vision.
+
+Marx had used the term "dictatorship of the proletariat" in the same way
+he referred to all capitalist states as the "dictatorship of the
+bourgeoisie"—as the social dictatorship of a class, not a specific state
+form. Lenin, however, understood it as "a particularly dictatorial type
+of state, whose task is the repression of the capitalist class after the
+revolution."[^10]
+
+## Theory versus Practice
+
+### The Party Question
 
 A striking omission in *State and Revolution* is any discussion of the
 role of the revolutionary party. Given that Lenin spent his entire
@@ -104,7 +150,7 @@ transcended, leaving only administration.
 As McKay noted, "Lenin never grasped Marx's discussion of alienated
 labor and fetishism. The emancipatory power of the proletariat comes
 from the fact that the working class exists as the negation of property,
-of exploitation."[^9] Instead, Lenin located revolutionary potential in
+of exploitation."[^11] Instead, Lenin located revolutionary potential in
 the proletariat's role in large-scale production, leading him to
 envision socialism as the management of existing production relations by
 the state rather than their abolition.
@@ -115,11 +161,11 @@ working class, from the party of bourgeois intellectuals. Despite the
 seemingly libertarian rhetoric of *State and Revolution*, "Lenin
 continues to view the development of class-consciousness in a mechanical
 way that assumes the party as a necessary catalyst and embodiment of
-class-consciousness."[^10] By educating the workers' party, "Marxism
+class-consciousness."[^12] By educating the workers' party, "Marxism
 educates the vanguard of the proletariat, capable of assuming power and
-leading the whole people to socialism."[^11]
+leading the whole people to socialism."[^13]
 
-## State Capitalism in Embryo
+### State Capitalism in Embryo
 
 Anarchists identified several passages revealing Lenin's essentially
 state capitalist vision:
@@ -129,60 +175,35 @@ the postal service is a business organized on the lines of
 state-capitalist monopoly" and proposed to "organize the whole economy
 on the lines of the postal service." The workers would simply take over
 this "splendidly-equipped mechanism" with its hierarchical structure
-intact, merely replacing bourgeois control with workers' control.[^12]
+intact, merely replacing bourgeois control with workers' control.[^14]
 
 Reading this passage, one anarchist critic found it "truly frightening.
 Lenin wanted to organize all society along the lines of the German
 postal system, replete with bourgeois technicians, foremen, etc., under
 the illusion that this structure could be effectively controlled by the
-workers."[^13]
+workers."[^15]
 
 **The Single Factory**: "The whole of society will have become a single
-office and a single factory, with equality of labour and pay," Lenin
-wrote.[^14] While presenting this as merely a transitional stage,
+office and a single factory, with equality of Labor and pay," Lenin
+wrote.[^16] While presenting this as merely a transitional stage,
 anarchists noted it revealed Lenin's impoverished vision of
 socialism—not the free association of producers, but a regimented
 industrial army.
 
-**Wage Labour Continues**: Lenin explicitly stated that under
-"socialism" (the first phase of communism), "all citizens are
-transformed into hired employees of the state, which consists of the
-armed workers."[^15] This meant wage labour would continue, with the
-state as collective employer. As Kropotkin had warned, turning
-individual property into common property under state management "would
-only increase the powers of bureaucracy and capitalism" and "create a
-new instrument of tyranny."[^16]
+**Wage Labor Continues**: Lenin explicitly stated that under "socialism"
+(the first phase of communism), "all citizens are transformed into hired
+employees of the state, which consists of the armed workers."[^17] This
+meant wage Labor would continue, with the state as collective employer.
+As Kropotkin had warned, turning individual property into common
+property under state management "would only increase the powers of
+bureaucracy and capitalism" and "create a new instrument of
+tyranny."[^18]
 
-## Misreading Marx
-
-Anarchists argued Lenin fundamentally misread Marx's *Critique of the
-Gotha Programme*. Where Marx discussed a transition period between
-capitalism and communism, Lenin confused this revolutionary period with
-the first stage of communism itself. Marx's two phases of communism both
-assumed the end of the state, wage labour, and commodity production.
-Lenin, however, described a "first phase" that retained all these
-features.
-
-As McKay demonstrated, "Lenin completely misunderstands Marx's
-discussion of two stages of communism. The first phase of communism
-already assumes the end of money and the wage relation. It assumes the
-end of the state and of capitalist relations of production."[^17] Both
-phases depended on what Marx called "the free association of producers,"
-which was entirely absent from Lenin's vision.
-
-Marx had used the term "dictatorship of the proletariat" in the same way
-he referred to all capitalist states as the "dictatorship of the
-bourgeoisie"—as the social dictatorship of a class, not a specific state
-form. Lenin, however, understood it as "a particularly dictatorial type
-of state, whose task is the repression of the capitalist class after the
-revolution."[^18]
-
-## Theory versus Practice
-
-The most damning anarchist criticism was that Bolshevik practice
-revealed the bankruptcy of Lenin's theory. While *State and Revolution*
-promised working-class democracy, Bolshevik rule delivered party
-dictatorship:
+The most damning anarchist criticism was that
+<a href="Bolshevik" class="wikilink" title="Bolshevik">Bolshevik</a>
+practice revealed the bankruptcy of Lenin's theory. While *State and
+Revolution* promised working-class democracy, Bolshevik rule delivered
+party dictatorship:
 
 - **Soviet Democracy Destroyed**: Within months of October 1917, the
   Bolsheviks were disbanding soviets that elected non-Bolshevik
@@ -223,7 +244,7 @@ caused the degeneration. As McKay documented, "the elimination of
 soviet, workplace and military democracy, the attacks on opposition
 groups as well as basic civil liberties occurred before it began."[^23]
 
-## Defense of Party Dictatorship
+### Defense of Party Dictatorship
 
 By the early 1920s, leading Bolsheviks openly defended what *State and
 Revolution* had supposedly opposed. Lenin argued that "revolutionary
@@ -293,23 +314,28 @@ reproduce class domination regardless of their proclaimed purposes.[^32]
 
 ## See Also
 
-- <a href="Marxist-Leninism" class="wikilink"
-  title="Marxist-Leninism">Marxist-Leninism</a>
+- <a href="Leninism" class="wikilink" title="Leninism">Leninism</a>
 - <a href="Vladimir_Lenin" class="wikilink"
   title="Vladimir Lenin">Vladimir Lenin</a>
-- <a href="Marxist_Leninist_States" class="wikilink"
-  title="Marxist Leninist States">Marxist Leninist States</a>
 - <a href="Marxist-Leninist_Persecution_Of_Anarchists" class="wikilink"
   title="Marxist-Leninist Persecution Of Anarchists">Marxist-Leninist
   Persecution Of Anarchists</a>
 - <a href="Dictatorship_of_the_Proletariat" class="wikilink"
   title="Dictatorship of the Proletariat">Dictatorship of the
   Proletariat</a>
-- <a href="Centralism" class="wikilink" title="Centralism">Centralism</a>
 - <a href="Withering_away_of_the_state" class="wikilink"
   title="Withering away of the state">Withering away of the state</a>
 - <a href="State_capitalism" class="wikilink"
   title="State capitalism">State capitalism</a>
+
+## External Links
+
+- [State and Revolution
+  (Lenin)](https://socialist-alliance.org/sites/default/files/state_revolution.pdf)
+- [State and Revolution (Iain
+  Mckay)](https://theanarchistlibrary.org/library/iain-mckay-anarcho-the-state-and-revolution-theory-and-practice)
+- [How to Read State and
+  Revolution](https://youtube.com/playlist?list=PLZiTKTWL8PG-QAwOZtCxjf-EYs1tWqIQQ)
 
 ## References
 
@@ -329,7 +355,7 @@ Publications</a>
 
 [^1]: The State or Revolution, anarchist response to Lenin
 
-[^2]: V.I. Lenin, State and Revolution, Chapter 3
+[^2]: Lenin, State and Revolution, Chapter 3
 
 [^3]: Iain McKay, "The State and Revolution: Theory and Practice"
 
@@ -347,17 +373,17 @@ Publications</a>
 
 [^10]:
 
-[^11]: Lenin, State and Revolution, Chapter 2
+[^11]:
 
 [^12]:
 
-[^13]:
+[^13]: Lenin, State and Revolution, Chapter 2
 
-[^14]: Lenin, State and Revolution, Chapter 5
+[^14]:
 
 [^15]:
 
-[^16]:
+[^16]: Lenin, State and Revolution, Chapter 5
 
 [^17]:
 
@@ -381,12 +407,12 @@ Publications</a>
 
 [^27]:
 
-[^28]: The State or Revolution
+[^28]:
 
 [^29]:
 
 [^30]:
 
-[^31]: The State or Revolution
+[^31]:
 
 [^32]:

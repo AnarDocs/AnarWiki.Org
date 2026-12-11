@@ -252,12 +252,19 @@ refrain from judging the content of anyone's consensual arrangements, on
 the grounds that nobody can reliably tell a genuine desire from a
 conditioned one.[^23]
 
+The manifesto overlaps with <a href="Voluntaryism" class="wikilink"
+title="Voluntaryism">Voluntaryism</a> on one point. Both treat consent
+as the test of a legitimate relationship, and the manifesto's permission
+for any hierarchy, corporate ones included, so long as it is chosen
+echoes the voluntaryist defence of freely entered hierarchical
+agreements.[^24]
+
 The text itself names several unresolved tensions: the lack of a
 non-coercive answer to enforcement, the open question of who may educate
 children, and the paternalistic ban on voluntary permanent death, which
-it admits sits uneasily with its own commitment to consent.[^24] It also
+it admits sits uneasily with its own commitment to consent.[^25] It also
 says that the abolition of death, post-scarcity and sentient AI are
-horizons rather than near-term prospects.[^25][^26]
+horizons rather than near-term prospects.[^26][^27]
 
 ## External links
 
@@ -277,6 +284,8 @@ horizons rather than near-term prospects.[^25][^26]
 - <a href="Kink" class="wikilink" title="Kink">Kink</a>
 - <a href="Anarchist_Manifestos" class="wikilink"
   title="Anarchist Manifestos">Anarchist Manifestos</a>
+- <a href="Voluntaryism" class="wikilink"
+  title="Voluntaryism">Voluntaryism</a>
 
 ## References
 
@@ -366,3 +375,5 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 [^25]:
 
 [^26]:
+
+[^27]:

@@ -44,6 +44,12 @@ permission or knowledge the owner.
 - <a href="Milada" class="wikilink" title="Milada">Milada</a> (Prague,
   Czechia)
 
+### Unknown
+
+- <a href="King_Hill_hostel_squat" class="wikilink"
+  title="King Hill Hostel Squat">King Hill Hostel Squat</a> (Kent,
+  Englang)
+
 <a href="Category:Lists" class="wikilink"
 title="Category:Lists">Category:Lists</a>
 <a href="Category:Squatting" class="wikilink"

@@ -223,16 +223,10 @@ title="consensus-based">consensus-based</a>, lifestyle-oriented,
 title="anti-rationalist">anti-rationalist</a> — was a minority current,
 not the movement's historical core.
 
-The schism Bookchin manufactured between "lifestyle anarchism" and
-social anarchism, while addressing real tensions, did significant damage
-by providing ideological ammunition for the marginalisation of
-individualist and anti-civilisation currents within broader anarchist
-spaces. As ziq argues, individualist anarchists are not incapable of
-both living anarchically in the present and organising for systemic
-change — the dichotomy Bookchin erected was largely false.[^16] Many who
-followed Bookchin's communalist path subsequently abandoned anarchism
-altogether, a trajectory that says something about the long-term
-political direction his framework pointed.
+Individualist anarchists have argued that the use and abuse of the term
+lifestylism has done harm to the movement, with Bob Black arguing that
+Bookchin's break signals he was never a real anarchist.[^16] With Jason
+McQuinn calling him a "Neo-Stalinist" in response.[^17]
 
 ## Communalism, Libertarian Municipalism, and Democratic Confederalism
 
@@ -264,7 +258,7 @@ places greater emphasis on
 as a foundational principle
 (<a href="jineology" class="wikilink" title="jineology">jineology</a>)
 and operates within the specific context of Kurdish political struggle
-and the Middle East.[^17]
+and the Middle East.[^18]
 
 The Rojava experience is significant for evaluating communalist politics
 in practice. It demonstrates that the broad framework can be implemented
@@ -293,7 +287,7 @@ anti-civilisation tendencies point out that the urban civilisation
 Bookchin sought to democratise is itself the primary driver of
 ecological destruction, and that no amount of institutional reform at
 the municipal level will change the material throughput requirements of
-industrial urban life.[^18]
+industrial urban life.[^19]
 
 Bookchin's concept of "post-scarcity" — the claim that modern technology
 has already produced the material basis for a society without want — is
@@ -302,7 +296,7 @@ post-scarce; they are being depleted at accelerating rates. The
 technologies Bookchin pointed to as liberatory (solar, wind,
 cybernation) depend on global supply chains, ecologically destructive
 mining, and manufacturing processes whose costs fall disproportionately
-on the Global South.[^19] The claim that these technologies become clean
+on the Global South.[^20] The claim that these technologies become clean
 once placed under democratic rather than capitalist control does not
 address their material requirements.
 
@@ -318,7 +312,7 @@ through tourism, car dependency, and market relations. Communalist
 projects — however valuable as experiments in better living — do not in
 themselves constitute an alternative to capitalism as a systemic model;
 they are alternatives to urban capitalism via a mix of rural capitalism,
-cooperativism, and informal exchange.[^20]
+cooperativism, and informal exchange.[^21]
 
 More seriously, communalism risks becoming a politics of withdrawal
 rather than confrontation. The working-class urban neighborhoods that
@@ -330,14 +324,14 @@ occupied by evangelical churches, far-right movements, and authoritarian
 populism. A politics adequate to this situation requires not a retreat
 to the village but engagement with the city, which means developing
 organisation, class analysis, and programmatic politics beyond the
-local.[^21]
+local.[^22]
 
 Gómez also notes that communalism lacks a serious theory of how it would
 survive under capitalist and fascist pressure. Eco-villages and
 liberated zones can be outlawed with a parliamentary vote; the political
 battle that determines whether communalist experiments are tolerated or
 crushed takes place in the cities and at the level of mass movements,
-not in the assemblies of small communities.[^22]
+not in the assemblies of small communities.[^23]
 
 ### Internal Tensions
 
@@ -350,7 +344,7 @@ communities cannot leave without majority approval, then the
 confederation exercises authority over its members regardless of what it
 is called. Bookchin's attempt to distance communalism from both
 anarchism's "anti-rationalism" and Marxism's authoritarianism ends up
-reproducing a form of the latter at the confederal level.[^23]
+reproducing a form of the latter at the confederal level.[^24]
 
 ## External links
 
@@ -415,21 +409,23 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 
 [^15]:
 
-[^16]:
+[^16]: <https://theanarchistlibrary.org/library/bob-black-notes-on-post-left-anarchism#fn_back26>
 
-[^17]: The Rojava experiment has been widely discussed as the most
+[^17]: <https://theanarchistlibrary.org/library/jason-mcquinn-review-anarchism-marxism-and-the-future-of-the-left>
+
+[^18]: The Rojava experiment has been widely discussed as the most
     significant practical test of Bookchinist politics, though
     assessments of its degree of success vary considerably.
 
-[^18]:
-
 [^19]:
 
-[^20]: Miguel G. Gómez, "Critique of Communalism", Regeneración
-    Libertaria, 2025, translated by Don Diego de la Vega
+[^20]:
 
-[^21]:
+[^21]: Miguel G. Gómez, "Critique of Communalism", Regeneración
+    Libertaria, 2025, translated by Don Diego de la Vega
 
 [^22]:
 
 [^23]:
+
+[^24]:

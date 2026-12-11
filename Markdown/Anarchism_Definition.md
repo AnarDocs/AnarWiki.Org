@@ -112,7 +112,7 @@ definition should exclude.
 
 ## Definitions Of Anarchism by Anarchists
 
-### Short Definitions
+### Colloquial definitions
 
 **<a href="Alex_Comfort" class="wikilink" title="Alex Comfort">Alex
 Comfort</a>** - 'Anarchism is that political philosophy which advocates
@@ -155,10 +155,20 @@ co-operation. I define Anarchism as the belief in the greatest amount of
 liberty compatible with equality of liberty; or, in other words, as the
 belief in every liberty except the liberty to invade.'[^16]
 
+**<a href="Christopher_Scott_Thompson" class="wikilink"
+title="Christopher Scott Thompson">Christopher Scott Thompson</a>** -
+'\[W\]e shouldn’t think of anarchism as a doctrine or a system, but as a
+critique of all existing systems — including those created or supported
+by anarchists. Anarchism is an approach to political philosophy in which
+you take a critical stance toward all claims of authority, and advocate
+for decentralization, equality, autonomy and communal decision-making.
+It can never become a finished project; the revolution must be
+perpetual.'[^17]
+
 **<a href="David_Graeber" class="wikilink" title="David Graeber">David
 Graeber</a>** - 'Most of all, anarchism is just a matter of having the
 courage to take the simple principles of common decency that we all live
-by, and to follow them through to their logical conclusions.'[^17]
+by, and to follow them through to their logical conclusions.'[^18]
 
 **<a href="Donald_Rooum" class="wikilink" title="Donald Rooum">Donald
 Rooum</a>** - 'Anarchism is opposed to states, armies, slavery, the
@@ -167,39 +177,39 @@ oligopoly capitalism, state capitalism, bureaucracy, meritocracy,
 theocracy, revolutionary governments — patriarchy, matriarchy, monarchy,
 oligarchy, protection rackets, intimidation by gangsters, and every
 other kind of coercive institution. In other words, anarchism opposes
-government in all its forms.'[^18]
+government in all its forms.'[^19]
 
 **<a href="Emma_Goldman" class="wikilink" title="Emma Goldman">Emma
 Goldman</a>** - 'ANARCHISM: The philosophy of a new social order based
 on liberty unrestricted by man-made law; the theory that all forms of
 government rest on violence, and are therefore wrong and harmful, as
-well as unnecessary.'[^19]
+well as unnecessary.'[^20]
 
 **<a href="Johann_Most" class="wikilink" title="Johann Most">Johann
 Most</a>** - 'Our principle is: to prevent all command over man by his
 fellowmen, to, make state, government, laws, or whatsoever form of
 compulsion existing, a thing of the past, to establish full freedom for
 all. Anarchism means first and foremost freedom from all
-government.'[^20]
+government.'[^21]
 
 **<a href="J.R.R._Tolkien" class="wikilink" title="J.R.R. Tolkien">J.R.R.
 Tolkien</a>** - 'My political opinions lean more and more to Anarchy
 (philosophically understood, meaning abolition of control not whiskered
 men with bombs) … The most improper job of any man … is bossing other
 men. Not one in a million is fit for it, and least of all those who seek
-the opportunity.'[^21]
+the opportunity.'[^22]
 
 **<a href="Kuwasi_Balagoon" class="wikilink"
 title="Kuwasi Balagoon">Kuwasi Balagoon</a>** - 'With anarchy, the
 society as a whole not only maintains itself at an equal expense to all,
 but progresses in a creative process unhindered by any class, caste or
-party'[^22]
+party'[^23]
 
 **<a href="Leo_Tolstoy" class="wikilink" title="Leo Tolstoy">Leo
 Tolstoy</a>** - 'The Anarchists are right in everything; in the negation
 of the existing order, and in the assertion that, without authority,
 there could not be worse violence than that of authority under existing
-conditions.'[^23]
+conditions.'[^24]
 
 **<a href="Lucy_Parsons" class="wikilink" title="Lucy Parsons">Lucy
 Parsons</a>** - 'No barriers whatever to human progression, to thought,
@@ -207,7 +217,7 @@ or investigation are placed by anarchism; nothing is considered so true
 or so certain, that future discoveries may not prove it false;
 therefore, it has but one infallible, unchangeable motto, "Freedom":
 Freedom to discover any truth, freedom to develop, to live naturally and
-fully.'[^24]
+fully.'[^25]
 
 **<a href="Peter_Kropotkin" class="wikilink" title="Peter Kropotkin">Peter
 Kropotkin</a>** - '\[T\]he name given to a principle or theory of life
@@ -217,11 +227,7 @@ by obedience to any authority, but by free agreements concluded between
 the various groups, territorial and professional, freely constituted for
 the sake of production and consumption, as also for the satisfaction of
 the infinite variety of needs and aspirations of a civilized
-being.'[^25]
-
-**Post-Comprehension** - 'Anarchism is a political ideology and movement
-that, at its core, is an autogenetic form of prefigurative
-horizontalism.'[^26]
+being.'[^26]
 
 **<a href="Margaret_Killjoy" class="wikilink"
 title="Margaret Killjoy">Margaret Killjoy</a>** - 'Anarchists seek to
@@ -259,22 +265,22 @@ a revision of the principles of morality. It means the development of
 the individual as well as the assertion of the individual. It means
 self-responsibility, and not leader worship.'[^30]
 
-### Longer Definitions
+### Systematic definitions
 
 **<a href="Felipe_Corrêa" class="wikilink" title="Felipe Corrêa">Felipe
 Corrêa</a>** **-**
 
-- **'Ethics** and values. An ethical conception is advocated, capable of
-  embracing criticism and rational proposals, drawing on the following
-  values: individual and collective freedom; equality in economic,
-  political and social terms; solidarity and mutual aid; permanent
-  encouragement of happiness, motivation and will.
-- **Critique** of domination. This includes the critique of class
+- **'Ethics** **and values**. An ethical conception is advocated,
+  capable of embracing criticism and rational proposals, drawing on the
+  following values: individual and collective freedom; equality in
+  economic, political and social terms; solidarity and mutual aid;
+  permanent encouragement of happiness, motivation and will.
+- **Critique** **of domination**. This includes the critique of class
   domination—constituted by exploitation, physical coercion,
   political-bureaucratic and cultural-ideological domination—and of
   other types of domination (gender, race, imperialism, etc.).
-- **Social** transformation of the system and of the power model \[or
-  mode of power\]. This concerns recognizing that the systemic
+- **Social** **transformation of the system and of the power model \[or
+  mode of power\]**. This concerns recognizing that the systemic
   structures of the different types of domination constitute the system
   of domination, and of making the determination, by means of a rational
   critique, based on the specified ethical values, to transform this
@@ -283,17 +289,17 @@ Corrêa</a>** **-**
   power. In contemporary societies, this critique of domination implies
   a clear opposition to capitalism, the state, and other institutions
   created and sustained for the maintenance of domination.
-- **Classes** and class struggle. In the various systems of domination,
-  with their respective class structures, the identification of class
-  domination allows one to conceive of the fundamental division of
-  society in two broad global and universal categories, constituted by
-  classes with irreconcilable interests: the ruling classes and the
+- **Classes** **and class struggle**. In the various systems of
+  domination, with their respective class structures, the identification
+  of class domination allows one to conceive of the fundamental division
+  of society in two broad global and universal categories, constituted
+  by classes with irreconcilable interests: the ruling classes and the
   dominated classes. The social conflict between these classes
   characterizes the class struggle. Other dominations must be fought
   concomitantly with class domination, since the end of the latter does
   not necessarily mean the end of the former.
-- **Class** orientation and social force. Social transformation with a
-  class orientation implies a political practice oriented toward
+- **Class** **orientation and social force**. Social transformation with
+  a class orientation implies a political practice oriented toward
   intervention in the forces which constitute the basis of existing
   power relations. The intention is to transform the capacity of the
   social agents who are members of the dominated classes into a social
@@ -308,10 +314,10 @@ Corrêa</a>** **-**
   appropriate strategies for the project of social transformation,
   involving a strategic analysis and the establishment of pathways for
   struggle.
-- **Strategic** elements... the formation of revolutionary subjects in
-  specific social classes of each place and era—which comprise dominated
-  classes—through processes that include the stimulation of class
-  consciousness and the will to transform; efforts to increase the
+- **Strategic** **elements**... the formation of revolutionary subjects
+  in specific social classes of each place and era—which comprise
+  dominated classes—through processes that include the stimulation of
+  class consciousness and the will to transform; efforts to increase the
   social force of the dominated classes, in a way that allows a
   revolutionary process of social transformation; the coherence between
   objectives, strategies, and tactics and, therefore, the coherence
@@ -324,7 +330,7 @@ Corrêa</a>** **-**
   guaranteeing popular leadership from the dominated classes, which must
   be promoted through building the struggle from the base, from the
   bottom up, including direct action.
-- **Social** revolution and violence. In the quest for a social
+- **Social** **revolution and violence**. In the quest for a social
   revolution that transforms the current system and power model,
   violence, understood as an expression of a higher level of
   confrontation, is accepted, in most cases, as it is considered
@@ -332,11 +338,30 @@ Corrêa</a>** **-**
   changes in the three structured spheres of society, and it is not
   within the framework of the current system of domination—it is beyond
   capitalism, the state, and the dominant institutions.
-- **Defense** of self-management. Self-management, which is the basis
-  for anarchist political practice and strategy, constitutes the basis
-  for the future society to be built and implies the socialization of
-  property in economic terms, democratic self-government in political
+- **Defense** **of self-management**. Self-management, which is the
+  basis for anarchist political practice and strategy, constitutes the
+  basis for the future society to be built and implies the socialization
+  of property in economic terms, democratic self-government in political
   terms, and a self-managed culture.'[^31]
+
+##### Post-Comprehension
+
+'Anarchism is a political ideology and movement that, at its core, is an
+autogenetic form of prefigurative horizontalism.'[^32]
+
+Or, to decode that,
+
+- **Autogenesis**:
+
+> The establishment of a society in which an individual has attained the
+> ability to self-direct toward their own development. This means that
+> anarchism carries with it a unique and extreme expression of positive
+> freedom because it seeks to structure society in such a way as to
+> maximize the agency of all individuals... autogenesis is uniquely core
+> to anarchist ideology.[^33]
+
+- **Prefigurative Horizontalism:** Building a horizontal world (ie: one
+  without hierarchies) as much as possible in the here and now.
 
 ### Poetry
 
@@ -377,7 +402,6 @@ title="John Henry Mackay">John Henry Mackay</a>** - Anarchy
 
 - [Anarchy: A
   Definition](https://theanarchistlibrary.org/library/stuart-christie-anarchy-a-definition)
--
 
 ## References
 
@@ -427,27 +451,27 @@ title="Category:FAQ">Category:FAQ</a>
 
 [^16]: Socialism, Liberty, 10 March 1888
 
-[^17]: Are You An Anarchist? The Answer May Surprise You! 2000
+[^17]: <https://theanarchistlibrary.org/library/christopher-scott-thompson-what-is-pagan-anarchism>
 
-[^18]: What Is Anarchism? An Introduction, 1995
+[^18]: Are You An Anarchist? The Answer May Surprise You! 2000
 
-[^19]: Anarchism: What It Really Stands For, Anarchism and Other Essays,
+[^19]: What Is Anarchism? An Introduction, 1995
+
+[^20]: Anarchism: What It Really Stands For, Anarchism and Other Essays,
     1910
 
-[^20]: The Social Monster, 1890
+[^21]: The Social Monster, 1890
 
-[^21]: Letter to his son Christopher Tolkien, 29 November 1943
+[^22]: Letter to his son Christopher Tolkien, 29 November 1943
 
-[^22]: <https://theanarchistlibrary.org/library/kuwasi-balagoon-anarchy-can-t-fight-alone>
+[^23]: <https://theanarchistlibrary.org/library/kuwasi-balagoon-anarchy-can-t-fight-alone>
 
-[^23]: On Anarchy, in Pamphlets : Translated from the Russian, p. 22,
+[^24]: On Anarchy, in Pamphlets : Translated from the Russian, p. 22,
     1900
 
-[^24]: The Principles of Anarchism, ca. 1890s
+[^25]: The Principles of Anarchism, ca. 1890s
 
-[^25]: Anarchism, Encyclopedia Britannica, 1910
-
-[^26]: <https://theanarchistlibrary.org/library/post-comprehension-autogenetic-horizontalism>
+[^26]: Anarchism, Encyclopedia Britannica, 1910
 
 [^27]: <https://theanarchistlibrary.org/library/margaret-killjoy-on-socialism-communism-and-anarchism#toc3>
 
@@ -458,3 +482,7 @@ title="Category:FAQ">Category:FAQ</a>
 [^30]: In Defense of Emma Goldmann and the Right of Expropriation, 1893
 
 [^31]: <https://theanarchistlibrary.org/library/felipe-correa-an-historiography-of-anarchism#fn28>
+
+[^32]: <https://theanarchistlibrary.org/library/post-comprehension-autogenetic-horizontalism>
+
+[^33]:

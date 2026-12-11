@@ -35,6 +35,12 @@ A doctrine of interpretation of existing facts[^1]
 > culture, etc.) and constantly tries to fit in it realities, born in
 > different contexts, which often leads to non-understanding.[^2]
 
+A similar definition from a different piece.
+
+> "\[Ideology is\] an aprioristic and rationalized belief system that
+> serves to justify, and to mystify on behalf of, the dominance and
+> power of some social group or some institutional complex"[^3]
+
 ## Common Use
 
 There is also the common use of ideology, which is often divorced from
@@ -88,10 +94,14 @@ politically neutral, which they most definitely are not.
 
 #### Definition 3
 
-Makes the terms ideology and dogma mean the same thing, when in common
-parlance at least they refer to two distinct phenomena.
+Makes the assumption that ideology, a doctrine of interpreting facts is
+strictly and necessarily imposed from without, that it can't be
+developed internally. One critic argues that ideology, similar to
+language is simultaneously taught and natural.[^4]
 
-Rhetorically potentially dubious, as most anarchists would agree that
+Makes the terms ideology and dogma mean the same thing, when in common
+parlance at least they refer to two distinct phenomena. Rhetorically
+potentially dubious, as most anarchists would agree that
 <a href="dogma" class="wikilink" title="dogma">dogma</a> is bad, so it
 could be used to recategorize a distinct concept into something that
 most anarchists would dismiss out of hand.
@@ -110,3 +120,7 @@ most anarchists would dismiss out of hand.
     International) from Internationale Situationniste \#1, Knabb, p. 45
 
 [^2]: <https://theanarchistlibrary.org/library/yavor-tarinski-beyond-ideology#toc1>
+
+[^3]: <https://theanarchistlibrary.org/library/david-wieck-the-negativity-of-anarchism#toc1>
+
+[^4]: <https://theanarchistlibrary.org/library/leonard-williams-language-ideology-and-anarchism#toc1>

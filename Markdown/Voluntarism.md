@@ -1,70 +1,115 @@
-**Voluntarism** (lat.: voluntas: wantin, the will, the desire; also:
-arbitrariness) is the school of thought, which regards the will to the
-difference of the intellectualism (as contrast) and emotionalism as
-basic facts of the realization (i.e. as *epistemological voluntarism*)
-or as a nature, cause of the world-whole (*metaphysical voluntarism* of
-Arthur Schopenhauer) and attributes a thinking and feeling to the will
-(''psychological voluntarism is desire against ones will, example: I
-would do anything for that apple)
+*This article is about the philosophical doctrine that gives priority to
+the will. For the right-libertarian ideology associated with Auberon
+Herbert, see <a href="Voluntaryism" class="wikilink"
+title="Voluntaryism">Voluntaryism</a>.*
 
-The term **voluntarism** was introduced by Ferdinand Tönnies into the
-philosophical literature and particularly used by Wilhelm Wundt and
-Friedrich Paulsen.
+## Overview
 
-## Medieval Voluntarism
+**Voluntarism** (from Latin *voluntas*, 'will') is a family of
+philosophical positions that treat the will as more basic than reason or
+feeling, in contrast to intellectualism and emotionalism. Depending on
+the field, the will is taken as the foundation of knowledge
+(*epistemological voluntarism*), as the ground of all reality
+(*metaphysical voluntarism*), or as the central element of mental life
+(*psychological voluntarism*).
 
-Associated with John Duns Scotus, one of the foremost medieval
-scholastic philosophers. It is generally taken to be the philosophical
-emphasis on the divine will and human freedom.
+The word is also used in politics, where it overlaps with
+<a href="Voluntaryism" class="wikilink"
+title="Voluntaryism">Voluntaryism</a> in both spelling and meaning. The
+two are not the same thing (see
+<a href="#Political_usage" class="wikilink"
+title="Political usage">Political usage</a> below).
 
-## Metaphysical Voluntarism
+## Origins
 
-General agent of the *metaphysical voluntarism* is Arthur Schopenhauer.
-The will is not reasonable in its core for him, but more irrationally,
-useless dark, driveful urge, in relation to which the intellect
-represents a secondary phenomenon. The will is actually the thing, core
-and nature of all reality.
+The term was introduced into philosophical literature by Ferdinand
+Tönnies and was used in particular by Wilhelm Wundt and Friedrich
+Paulsen.
 
-This putting out of the drive-detention-vital dynamics has influenced
-Friedrich Nietzsche (as will to power), Eduard von Hartmann, Sigmund
-Freud and the philosophy of life.
+### Medieval voluntarism
 
-## Realization and Science Theory
+Medieval voluntarism is associated with John Duns Scotus, one of the
+leading scholastic philosophers. It stresses the primacy of the divine
+will and human freedom over the intellect.
 
-In another context the realization and science theory of Hugo Dingler,
-which starts with the unavoidable will act (as "I-Here-Now"). The
-*methodical constructionalism of the school of Erlangen* and the
-*methodical culturalism of Marburg* is to be seen subsequently.
+## Tendencies
 
-## Politics
+### Metaphysical voluntarism
 
-In politics and
-<a href="economics" class="wikilink" title="economics">economics</a>,
-voluntarism (or <a href="voluntaryism" class="wikilink"
-title="voluntaryism">voluntaryism</a>) is the idea that human relations
-should be based on voluntary <a href="cooperation" class="wikilink"
-title="cooperation">cooperation</a> and natural law, to the exclusion of
-any political compulsion.
+The main figure in metaphysical voluntarism is Arthur Schopenhauer. For
+him the will is not rational at its core but a blind, driving urge, and
+the intellect is secondary to it. The will is the underlying nature of
+all reality.
 
-A journal is published based on this idea: [The
-Voluntaryist](http://members.aol.com/vlntryst/). See also
-[Voluntaryist.com](http://www.Voluntaryist.com/)
+This emphasis on drives and vital forces influenced Friedrich Nietzsche
+(as the 'will to power'), Eduard von Hartmann, Sigmund Freud and the
+philosophy of life.
 
-Anarchists often see voluntarism as one core principle for social
-revolution. Alternate views of a similar idea are in
-<a href="panarchism" class="wikilink" title="panarchism">panarchism</a>
-and in some forms of
-<a href="anarchism" class="wikilink" title="anarchism">anarchism</a>,
-especially <a href="individualist_anarchism" class="wikilink"
-title="individualist anarchism">individualist anarchism</a>.
+### Psychological voluntarism
 
-See also: An Anarchist FAQ - Why is voluntarism not enough? \|
-<a href="anarcho-capitalism" class="wikilink"
-title="anarcho-capitalism">anarcho-capitalism</a> \| free market \|
-Wendy McElroy.
+Psychological voluntarism treats the will as the central element of
+mental life, with thinking and feeling attributed to it. Wilhelm Wundt
+is the best-known proponent.
+
+### Epistemological voluntarism
+
+In the theory of knowledge and science, Hugo Dingler's work starts from
+the act of will (the 'I-Here-Now') as the unavoidable beginning of
+knowing. It was followed by the methodical constructionalism of the
+Erlangen school and the methodical culturalism of Marburg.
+
+## Political usage
+
+In politics and economics, voluntarism is the idea that human relations
+should rest on voluntary cooperation and not on political compulsion.
+The term is applied loosely to very different outlooks.
+
+Anarchists support voluntary association as a principle of social
+organisation and as a necessary condition of
+<a href="Liberty" class="wikilink" title="liberty">liberty</a>. Related
+ideas appear in
+<a href="Panarchism" class="wikilink" title="panarchism">panarchism</a>
+and in some forms of anarchism, particularly
+<a href="Individualist_Anarchism" class="wikilink"
+title="individualist anarchism">individualist anarchism</a>. Most
+anarchists argue that voluntary association is not enough by itself,
+because contracts made under unequal social conditions can reproduce
+hierarchy.[^1]
+
+The spelling 'voluntaryism' is used for a separate right-libertarian
+ideology that goes back to Auberon Herbert and was revived by
+<a href="Anarcho-Capitalism" class="wikilink"
+title="anarcho-capitalists">anarcho-capitalists</a>. It defends
+<a href="Private_Property" class="wikilink"
+title="private property">private property</a> and
+<a href="Wage_Labor" class="wikilink" title="wage labour">wage
+labour</a> as voluntary, and anarchists reject its claim to be a form of
+anarchism. It is covered in its own article:
+<a href="Voluntaryism" class="wikilink"
+title="Voluntaryism">Voluntaryism</a>.
+
+## See also
+
+- <a href="Voluntaryism" class="wikilink"
+  title="Voluntaryism">Voluntaryism</a>
+- <a href="Anarcho-Capitalism" class="wikilink"
+  title="Anarcho-Capitalism">Anarcho-Capitalism</a>
+- <a href="Individualist_Anarchism" class="wikilink"
+  title="Individualist Anarchism">Individualist Anarchism</a>
+- <a href="Panarchism" class="wikilink" title="Panarchism">Panarchism</a>
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
 
+## References
+
+<references/>
+
 <a href="Category:Anarchopedia" class="wikilink"
 title="Category:Anarchopedia">Category:Anarchopedia</a>
+<a href="Category:Concepts" class="wikilink"
+title="Category:Concepts">Category:Concepts</a>
+<a href="Category:AnarWiki" class="wikilink"
+title="Category:AnarWiki">Category:AnarWiki</a>
+
+[^1]: "An Anarchist FAQ", Section A.2.14

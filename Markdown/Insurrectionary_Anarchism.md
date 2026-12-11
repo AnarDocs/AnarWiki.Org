@@ -219,10 +219,11 @@ vandalism of infrastructure to targeted actions against specific
 institutions or individuals.[^17]
 
 The practice of attack is not viewed merely as instrumental but also as
-a source of joy and a means of self-empowerment. Insurrectionary
-anarchists describe participation in direct action as moments of fully
-realized life, breaking free from the constrained existence imposed by
-capitalism and the state.[^18]
+a source of joy and a means of self-empowerment. Believing that only
+through direct participation in struggle can people become free.
+Insurrectionary anarchists describe participation in direct action as
+moments of fully realized life, breaking free from the constrained
+existence imposed by capitalism and the state.[^18]
 
 However, the strength of insurrection is understood as social rather
 than military. The measure of success is not armed confrontation but the
@@ -378,19 +379,24 @@ reformist activism.
 
 - <a href="Individualist_Anarchism" class="wikilink"
   title="Individualist Anarchism">Individualist Anarchism</a>
-
-## References
-
-<references/>
+- <a href="Violence" class="wikilink" title="Violence">Violence</a>
+- <a href="Propaganda_of_the_Deed" class="wikilink"
+  title="Propaganda of the Deed">Propaganda of the Deed</a>
 
 ## External Links
 
 - [Insurrectionary Anarchist texts at The Anarchist
   Library](https://theanarchistlibrary.org/topics/insurrectionist.html)
+- [Insurrectionary
+  Anarchy](https://theanarchistlibrary.org/library/do-or-die-insurrectionary-anarchy)
 - [Insurrectional Anarchism: A
   Reader](https://illwill.com/print/insurrectional-anarchism-a-reader)
 - [Some Notes ON Insurrectionary Anarchism
   Zine](https://www.sproutdistro.com/catalog/zines/theory/some-notes-on-insurrectionary-anarchism/)
+
+## References
+
+<references/>
 
 <a href="Category:Anarchist_Concepts" class="wikilink"
 title="Category:Anarchist Concepts">Category:Anarchist Concepts</a>

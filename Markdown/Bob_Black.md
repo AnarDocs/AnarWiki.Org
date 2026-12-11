@@ -84,6 +84,8 @@ being threatened with a gun and to what he calls a set-up, and in later
 writing he has said he stands by it and would do the same
 again.[^9][^10]
 
+## Beliefs about Other
+
 ## Writings
 
 #### *The Abolition of Work* (1985)
@@ -139,7 +141,9 @@ out under that name in the posthumous *Social Ecology and Communalism*
 (2007).[^20] *Anarchy after Leftism* is still often treated as a
 founding text of the post-left current.[^21]
 
-## Reception
+## Legacy and Influence
+
+### The Hogshire Affair
 
 For many anarchists, informing to the state on another writer is a basic
 breach of solidarity, whatever the quarrel behind it, and the Hogshire
@@ -156,6 +160,31 @@ acknowledging how bitter the dispute was.[^23] The disagreement remains
 unresolved. His essays and books are still read, quoted and republished
 in anarchist circles, and the 1996 letter is still raised whenever he
 is.
+
+### Beliefs about other tendencies
+
+Bookchin had a lot of strong beliefs in his time about other anarchists,
+and his intense disdain is still being debated to this day. The
+tendencies he hated were
+
+- <a href="Platformism" class="wikilink"
+  title="Platformism">Platformism</a>
+- <a href="Social_Anarchism" class="wikilink"
+  title="Social Anarchism">Social Anarchism</a>
+- <a href="Social_Ecology" class="wikilink" title="Social Ecology">Social
+  Ecology</a>
+
+With him writing searing polemics against those groups, questioning both
+their efficacy and how anarchist they truly were.
+
+> It attests to the ideological bankruptcy of the organizational
+> anarchists today that they should exhume... a manifesto which was
+> already obsolete when promulgated in 1926. The Organizational Platform
+> enjoys an imperishable permanence: untimely then, untimely now,
+> untimely forever. Intended to persuade, it elicited attacks from
+> almost every prominent anarchist of its time. Intended to organize, it
+> provoked splits. Intended to restate the anarchist alternative to
+> Marxism, it restated the Leninist alternative to anarchism
 
 ## Bibliography
 

@@ -1,10 +1,21 @@
-Schwarze Scharen (Black Flocks) were an Anarchist anti-fascist militia
+**Schwarze Scharen** (Black Flocks) were an Anarchist
+<a href="Anti-Fascism" class="wikilink"
+title="anti-fascist">anti-fascist</a>
+<a href="militia" class="wikilink" title="militia">militia</a>
 established in 1929 in Germany to protect meetings of the
 Anarchist-Syndicalist organizations known as the Free Workers' Union of
 Germany (FAUD) and the Syndicalist-Anarchist Youth. Dressed in all
 black, they engaged in puppetry, music, and theater as well as
 street-fighting with Nazis. Although their "ranks never exceeded the
 hundreds," they became the main opposition to fascism in some towns.[^1]
+
+## See Also
+
+- <a href="Anti-Fascism" class="wikilink"
+  title="Anti-Fascism">Anti-Fascism</a>
+- <a href="Militia" class="wikilink" title="Militia">Militia</a>
+- <a href="Anarchist_Culture" class="wikilink"
+  title="Anarchist Culture">Anarchist Culture</a>
 
 ## References
 

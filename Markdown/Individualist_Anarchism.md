@@ -1,18 +1,21 @@
 ## Overview
 
-**Individualist anarchism** or **anarcho-individualism** is a collection
-of <a href="anarchism" class="wikilink" title="anarchist">anarchist</a>
+**Individualist anarchism** or anarcho-individualism is a collection of
+<a href="anarchism" class="wikilink" title="anarchist">anarchist</a>
 currents that emphasize the
 <a href="individual" class="wikilink" title="individual">individual</a>
 and their will over external determinants such as groups, society,
-traditions, and
+<a href="Tradition" class="wikilink" title="traditions">traditions</a>,
+and
 <a href="Ideology" class="wikilink" title="ideological">ideological</a>
 systems.
 
 Individualist anarchism can be divided into two main distinct movements,
 each with its own ideological orientations. On one hand, there is
-American individualist anarchism, which began with Warren in the 1860s.
-It focuses primarily on economic freedom, drawing upon
+American individualist anarchism, which began with
+<a href="Josiah_Warren" class="wikilink" title="Josiah Warren">Josiah
+Warren</a> in the 1860s. It focuses primarily on economic freedom,
+drawing upon
 <a href="Max_Stirner" class="wikilink" title="Stirner">Stirner</a>'s
 <a href="Egoism" class="wikilink" title="egoist anarchism">egoist
 anarchism</a> and
@@ -20,8 +23,9 @@ anarchism</a> and
 <a href="mutualism" class="wikilink" title="mutualism">mutualism</a>,
 developing perspectives that are notably financial in nature. Most
 American individualist anarchists of the 19th century advocated
-mutualism, a libertarian form of market socialism. American
-individualist anarchists opposed
+mutualism, a form of <a href="Market_Anarchism" class="wikilink"
+title="market anarchism">market anarchism</a>. American individualist
+anarchists opposed
 <a href="property" class="wikilink" title="property">property</a> that
 violates the entitlement theory of
 <a href="justice" class="wikilink" title="justice">justice</a> and is
@@ -37,10 +41,13 @@ radicalism, general adherence to
 <a href="anarchist_communism" class="wikilink"
 title="anarchist communism">anarchist communism</a>, and often highly
 radical positions, including significant support for revolutionary
-violence and propaganda of the deed. The European movement was also
-distinguished by its strong opposition to the emerging
-anarcho-syndicalism of the same period, its rejection of the distinction
-between <a href="bourgeoisie" class="wikilink"
+violence and <a href="propaganda_of_the_deed" class="wikilink"
+title="propaganda of the deed">propaganda of the deed</a>. The European
+movement was also distinguished by its strong opposition to the emerging
+<a href="anarcho-syndicalism" class="wikilink"
+title="anarcho-syndicalism">anarcho-syndicalism</a> of the same period,
+its rejection of the distinction between
+<a href="bourgeoisie" class="wikilink"
 title="bourgeoisie">bourgeoisie</a> and proletariat—seen as social
 constructs of capitalism to be abolished—and its close affinity with the
 social outlook of women,
@@ -277,8 +284,8 @@ control.
 Johann Kaspar Schmidt, better known as Max Stirner, was a German
 philosopher who ranks as one of the literary fathers of nihilism,
 existentialism, post-modernism and anarchism, especially of
-individualist anarchism. Stirner's main work is **The Ego and Its Own**,
-also known as **The Ego and His Own**. This work was first published in
+individualist anarchism. Stirner's main work is *The Ego and Its Own*
+(AKA: *The Unique and its Property*). This work was first published in
 1844 in Leipzig and has since appeared in numerous editions and
 translations.
 
@@ -361,10 +368,10 @@ Anarchism of Josiah Warren and Stephen Pearl Andrews. William B. Greene
 presented this Proudhonian Mutualism in its purest and most systematic
 form.
 
-William Batchelder Greene is best known for the works **Mutual Banking**
+William Batchelder Greene is best known for the works *Mutual Banking*
 (1850) which proposed an interest-free banking system and
-**Transcendentalism**, a critique of the New England philosophical
-school. He saw mutualism as the synthesis of "liberty and order". His
+*Transcendentalism*, a critique of the New England philosophical school.
+He saw mutualism as the synthesis of "liberty and order". His
 "associationism is checked by individualism". Over matters which are
 purely personal, such as moral conduct, the individual is sovereign, as
 well as over that which he himself produces. For this reason he demands
@@ -409,15 +416,15 @@ anarchism had passed.
 From the legacy of Proudhon and Stirner there emerged a strong tradition
 of French individualist anarchism. An early important individualist
 anarchist was Anselme Bellegarrigue. He participated in the French
-Revolution of 1848, was author and editor of **Anarchie, Journal de
-l'Ordre** and wrote the important early Anarchist Manifesto in 1850.
+Revolution of 1848, was author and editor of *Anarchie, Journal de
+l'Ordre* and wrote the important early Anarchist Manifesto in 1850.
 During his travels in the United States "he at least contacted (Henry
 David) Thoreau and, probably (Josiah) Warren".
 
 Later, this tradition continued with such intellectuals as Albert
 Libertad, André Lorulot, Émile Armand, Victor Serge, Zo d'Axa and
 Rirette Maîtrejean, who in 1905 developed theory in the main
-individualist anarchist journal in France, **L'Anarchie**.
+individualist anarchist journal in France, *L'Anarchie*.
 
 In this sense, "the theoretical positions and the vital experiences of
 \[F\]rench individualism are deeply iconoclastic and scandalous, even
@@ -498,8 +505,8 @@ more closely related to the French currents. Around the start of the
 of people such as Dorado Montero, Ricardo Mella, Federico Urales, Miguel
 Giménez Igualada, Mariano Gallardo and J. Elizalde who translated French
 and American individualists. Important in this respect were also
-magazines such as **La Idea Libre**, **La Revista Blanca**, **Etica**,
-**Iniciales**, **Al margen**, **Estudios** and **Nosotros**. The most
+magazines such as *La Idea Libre*, *La Revista Blanca*, *Etica*,
+*Iniciales*, *Al margen*, *Estudios* and *Nosotros*. The most
 influential thinkers there were Max Stirner, Émile Armand and Han Ryner.
 
 Just as in France, the spread of Esperanto and anationalism had
@@ -518,24 +525,24 @@ Anarchist Federation.
 
 Between October 1937 and February 1938, Spanish individualist anarchist
 Miguel Giménez Igualada was editor of the individualist anarchist
-magazine **Nosotros** in which many works of Armand and Ryner appeared.
-In his youth, he engaged in illegalist activities. His thought was
-deeply influenced by Max Stirner, of which he was the main popularizer
-in Spain through his own writings. He published and wrote the preface to
-the fourth edition in Spanish of **The Ego and Its Own** from 1900.
+magazine *Nosotros* in which many works of Armand and Ryner appeared. In
+his youth, he engaged in illegalist activities. His thought was deeply
+influenced by Max Stirner, of which he was the main popularizer in Spain
+through his own writings. He published and wrote the preface to the
+fourth edition in Spanish of *The Ego and Its Own* from 1900.
 
-Federico Urales was an important individualist anarchist who edited **La
-Revista Blanca**. The individualist anarchism of Urales was influenced
-by Auguste Comte and Charles Darwin. He saw science and reason as a
-defense against blind servitude to authority. He was critical of
-influential individualist thinkers such as Nietzsche and Stirner for
-promoting an asocial egoist individualism and instead promoted an
-individualism with solidarity seen as a way to guarantee social equality
-and harmony. He was highly critical of anarcho-syndicalism, which he
-viewed as plagued by excessive bureaucracy; and he thought that it
-tended towards reformism. Instead, he favored small groups based on
-ideological alignment. He supported and participated in the
-establishment of the IAF in 1927.
+Federico Urales was an important individualist anarchist who edited *La
+Revista Blanca*. The individualist anarchism of Urales was influenced by
+Auguste Comte and Charles Darwin. He saw science and reason as a defense
+against blind servitude to authority. He was critical of influential
+individualist thinkers such as Nietzsche and Stirner for promoting an
+asocial egoist individualism and instead promoted an individualism with
+solidarity seen as a way to guarantee social equality and harmony. He
+was highly critical of anarcho-syndicalism, which he viewed as plagued
+by excessive bureaucracy; and he thought that it tended towards
+reformism. Instead, he favored small groups based on ideological
+alignment. He supported and participated in the establishment of the IAF
+in 1927.
 
 In 2000, several anarchist ateneos republished Émile Armand's writings
 on free love and individualist anarchism in a compilation titled
@@ -562,8 +569,8 @@ of the libertarian movement, is another of the frequent elements which
 will gain relevance related to the measure in which the (French)
 Republic begins to have conflicts with the church. Anti-clerical
 discourse, frequently called for by the french individualist André
-Lorulot, will have its impacts in **Estudios**. There will be an attack
-on institutionalized religion for the responsibility that it had in the
+Lorulot, will have its impacts in *Estudios*. There will be an attack on
+institutionalized religion for the responsibility that it had in the
 past on negative developments, for its irrationality which makes it a
 counterpoint of philosophical and scientific progress. There will be a
 criticism of proselitism and ideological manipulation which happens on
@@ -571,8 +578,8 @@ both believers and agnostics".
 
 This tendency continued in French individualist anarchism in the work
 and activism of Charles-Auguste Bontemps and others. In the Spanish
-individualist anarchist magazine **Ética** and **Iniciales**, "there is
-a strong interest in publishing scientific news, usually linked to a
+individualist anarchist magazine *Ética* and *Iniciales*, "there is a
+strong interest in publishing scientific news, usually linked to a
 certain atheist and anti-theist obsession, philosophy which will also
 work for pointing out the incompatibility between science and religion,
 faith and reason. In this way there will be a lot of talk on Darwin's
@@ -593,6 +600,8 @@ the consolidating industrial-capitalist order.
   - <a href="Benjamin_Tucker" class="wikilink"
     title="Benjamin Tucker">Benjamin Tucker</a>
 - European
+  - <a href="Alfredo_M._Bonanno" class="wikilink"
+    title="Alfredo M. Bonano">Alfredo M. Bonano</a>
 
 ## Criticism
 
@@ -682,9 +691,14 @@ individualist socialism. The very idea of an individualist-socialist
 divide is contested by those who argue that non-Lockean individualism
 encompasses socialism.
 
-## References
+## See Also
 
-<references/>
+- <a href="Tendencies_Within_Anarchism" class="wikilink"
+  title="Tendencies Within Anarchism">Tendencies Within Anarchism</a>
+- <a href="Violence" class="wikilink" title="Violence">Violence</a>
+- <a href="Revolution" class="wikilink" title="Revolution">Revolution</a>
+- <a href="Guerilla_War" class="wikilink" title="Guerilla War">Guerilla
+  War</a>
 
 ## External Links
 
@@ -694,6 +708,10 @@ encompasses socialism.
   Tucker](https://theanarchistlibrary.org/library/benjamin-tucker-individual-liberty)
 - [Individualist Anarchism in France and its
   Legacy](https://theanarchistlibrary.org/library/carl-tobias-frayne-individualist-anarchism-in-france-and-its-legacy)
+
+## References
+
+<references/>
 
 <a href="Category:Anarchist_Concepts" class="wikilink"
 title="Category:Anarchist Concepts">Category:Anarchist Concepts</a>
