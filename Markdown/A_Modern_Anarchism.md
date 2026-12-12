@@ -223,20 +223,17 @@ He has also talked about 5 pillars here[^5], with the 5th being
 > internal and external relations, while still maintaining their key
 > relations, I will call restructuring. Restructuring is a process that
 > takes place as one pressure, occurring in one part of a power
-> structure, is relieved by enforcing pressure elsewhere. And, because
-> of this restructuring, the misery of the subjects within the global
-> mega-machine is rarely reduced on aggregate. More often, as the
+> structure, is relieved by enforcing pressure elsewhere... as the
 > machine seeks maximal kyriarchy, it enforces that misery in some other
 > way. This can take place largely within the local system’s bounds,
 > such as the example where an economic system is faltering and
 > therefore uses xenophobia, white supremacy, or some other form of
 > exclusion to maintain economic supremacy. Or it may be external, such
 > as in the example of imperialism, colonialism, international economic
-> exploitation and other such forms of geopolitical leverage.
->
-> This restructuring process is also the reason why the old predictions
-> that the “contradictions” of capitalism would build up until it could
-> no longer hold itself together, have failed to come true. Where the
+> exploitation and other such forms of geopolitical leverage. This
+> restructuring process is also the reason why the old predictions that
+> the “contradictions” of capitalism would build up until it could no
+> longer hold itself together, have failed to come true. Where the
 > system would break, it re-routes the stressors into some other field,
 > holding its threatened component in place and burdening some other
 > oppressed population, some other bureaucratic agency, bolstering some
@@ -269,6 +266,24 @@ title="indigenous anarchism">indigenous anarchism</a>: everything is
 alive; the ascendance of memory; and sharing is living. This represents
 a more embodied knowledge than what Baryon's more mechanistic theory can
 account for, and that he fails to even remark upon.
+
+## See Also
+
+- <a href="Anark" class="wikilink" title="Daniel Baryon">Daniel Baryon</a>
+- <a href="Prefiguration" class="wikilink"
+  title="Prefiguration">Prefiguration</a>
+- <a href="Egoism" class="wikilink" title="Egoism">Egoism</a>
+- <a href="Social_Anarchism" class="wikilink"
+  title="Social Anarchism">Social Anarchism</a>
+
+## External Links
+
+- [Youtube Version of the
+  text](https://youtube.com/playlist?list=PLvwoHdNGq9wVweGZ5bj5ZxFYulL_Xll_z)
+- [Anarchist Library Version of the
+  text](https://theanarchistlibrary.org/library/anark-a-modern-anarchism)
+
+## References
 
 [^1]: <https://theanarchistlibrary.org/library/anark-a-modern-anarchism#toc4>
 

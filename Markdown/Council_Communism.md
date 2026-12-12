@@ -251,7 +251,7 @@ seriously with anarchist critiques.
 - <a href="Anton_Pannekoek" class="wikilink" title="Anton Pannekoek">Anton
   Pannekoek</a>
 - Herman Gorter
-- Otto Rühle
+- <a href="Otto_Rühle" class="wikilink" title="Otto Rühle">Otto Rühle</a>
 - <a href="Paul_Mattick" class="wikilink" title="Paul Mattick">Paul
   Mattick</a>
 - Paul Mattick Jr.
@@ -266,6 +266,13 @@ seriously with anarchist critiques.
 - Bernhard Reichenbach
 - Ernst Schwarz
 - Gerd Arntz
+
+## See Also
+
+- <a href="Libertarian_Marxism" class="wikilink"
+  title="Libertarian Marxism">Libertarian Marxism</a>
+- <a href="Marxist_Tendencies" class="wikilink"
+  title="Marxist Tendencies">Marxist Tendencies</a>
 
 ## External links
 

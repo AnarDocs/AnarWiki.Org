@@ -1,8 +1,7 @@
 ## Soviets
 
-A **soviet** (Russian: совет, *sovet*, meaning "council") is a workers'
-council that emerged as a form of
-<a href="Direct_Democracy" class="wikilink"
+A **soviet** (or "council") is a workers' council that emerged as a form
+of <a href="Direct_Democracy" class="wikilink"
 title="direct democratic">direct democratic</a> organization during the
 <a href="Russian_Revolution" class="wikilink"
 title="Russian revolutionary">Russian revolutionary</a> period. While
@@ -17,9 +16,9 @@ subordinated and ultimately destroyed by the Bolshevik state by 1930.
 ### Traditional Peasant Communes
 
 The concept of collective councils had deep roots in Russian society.
-Traditional peasant communes known as **mir** or **obshchina** had
-existed in Russia for centuries before the 1917 Revolution. These were
-village communities where land was held collectively and periodically
+Traditional peasant communes known as mir or obshchina had existed in
+Russia for centuries before the 1917 Revolution. These were village
+communities where land was held collectively and periodically
 redistributed among member families according to their needs. The mir
 operated through
 <a href="Assemblies" class="wikilink" title="village assemblies">village
@@ -32,8 +31,9 @@ workers' councils.
 The first industrial workers' soviets emerged during the 1905
 Revolution. According to Soviet historiography, the first workers'
 council formed in May 1905 in Ivanovo during strikes in the textile
-industry.[^1] However, anarchist historian Voline claimed to have
-witnessed the beginnings of the St Petersburg Soviet in January
+industry.[^1] However, anarchist historian
+<a href="Voline" class="wikilink" title="Voline">Voline</a> claimed to
+have witnessed the beginnings of the St Petersburg Soviet in January
 1905.[^2]
 
 These early soviets arose organically from workers' struggles,
@@ -60,24 +60,32 @@ the most important due to its position in the capital and influence over
 the garrison.[^4]
 
 Initially, these soviets were dominated by the Socialist Revolutionary
-Party and Mensheviks, with Bolsheviks holding a minority position. The
-soviets were politically open and inclusive entities. As John Reed
-documented, "Until February 1918 anybody could vote for delegates to the
-Soviets. Even had the bourgeoisie organised and demanded representation
-in the Soviets, they would have been given it."[^5]
+Party and
+<a href="Mensheviks" class="wikilink" title="Mensheviks">Mensheviks</a>,
+with
+<a href="Bolsheviks" class="wikilink" title="Bolsheviks">Bolsheviks</a>
+holding a minority position. The soviets were politically open and
+inclusive entities. As John Reed documented, "Until February 1918
+anybody could vote for delegates to the Soviets. Even had the
+bourgeoisie organised and demanded representation in the Soviets, they
+would have been given it."[^5]
 
 Vladimir Lenin himself acknowledged this political openness, writing in
 1918 that "the disenfranchisement of the bourgeoisie is not a necessary
-and indispensable feature of the dictatorship of the proletariat" and
-that the Bolsheviks "did not say anything in advance about
-disenfranchising the exploiters."[^6] According to Lenin, the exclusion
-of the bourgeoisie from soviets "emerged of itself in the course of the
-struggle" rather than according to any predetermined plan.[^7]
+and indispensable feature of the
+<a href="dictatorship_of_the_proletariat" class="wikilink"
+title="dictatorship of the proletariat">dictatorship of the
+proletariat</a>" and that the Bolsheviks "did not say anything in
+advance about disenfranchising the exploiters."[^6] According to Lenin,
+the exclusion of the bourgeoisie from soviets "emerged of itself in the
+course of the struggle" rather than according to any predetermined
+plan.[^7]
 
 ### October Revolution
 
-The Bolsheviks gradually gained support in the soviets as World War I
-continued and the Provisional Government proved unable to address
+The Bolsheviks gradually gained support in the soviets as
+<a href="World_War_I" class="wikilink" title="World War I">World War
+I</a> continued and the Provisional Government proved unable to address
 workers' demands. The Bolsheviks campaigned under the slogan "All Power
 to the Soviets," promising workers a government run by workers' councils
 that would overthrow the bourgeois Provisional Government.
@@ -128,7 +136,7 @@ centralized control.
 By early 1918, Lenin reversed course, declaring that "unlimited power"
 for local factory committees was "harmful" to production. The Bolsheviks
 moved to subordinate the committees to state-controlled trade unions and
-replaced democratic workers' control with **edinonachalie** (one-man
+replaced democratic workers' control with edinonachalie (one-man
 management), where single managers appointed by the state commanded
 workers rather than being accountable to them.
 
@@ -191,7 +199,8 @@ government by the working people; in point of fact, they are organs of
 government for the working people, by the advanced section of the
 proletariat, but not by the working people as a whole."[^13]
 
-**The Kronstadt Uprising**
+**<a href="Kronstadt_Rebellion" class="wikilink"
+title="The Kronstadt Uprising">The Kronstadt Uprising</a>**
 
 The most dramatic demonstration of the gap between Bolshevik rhetoric
 and reality came with the Kronstadt Uprising of March 1921. The sailors
@@ -356,10 +365,6 @@ state bureaucrats, or revolutionary parties.
   title="Russian Revolution and Anarchy">Russian Revolution and
   Anarchy</a>
 
-## References
-
-<references/>
-
 ## Further Reading
 
 - Acton, Edward. *Rethinking the Russian Revolution* (1990), Oxford
@@ -368,6 +373,10 @@ state bureaucrats, or revolutionary parties.
 - Voline. *The Unknown Revolution*, Black Rose Books.
 - Wade, Rex A. *The Russian Revolution, 1917* (2005), Cambridge
   University Press.
+
+## References
+
+<references/>
 
 <a href="Category:Anarchist_Concepts" class="wikilink"
 title="Category:Anarchist Concepts">Category:Anarchist Concepts</a>

@@ -368,9 +368,9 @@ title="Category:Anarchopedia">Category:Anarchopedia</a>
 
 [^1]: Berkman, p.iii
 
-[^2]: Berkman, p.iii
+[^2]:
 
-[^3]: Berkman, p.iii
+[^3]:
 
 [^4]: Avrich (1988), p.200
 
@@ -388,7 +388,7 @@ title="Category:Anarchopedia">Category:Anarchopedia</a>
 
 [^9]: Zinn, p.292
 
-[^10]: Zinn p.292
+[^10]:
 
 [^11]: Avrich (1996), p.47
 

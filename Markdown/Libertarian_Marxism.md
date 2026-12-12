@@ -413,15 +413,15 @@ title="Alfredo Bonanno">Alfredo Bonanno</a>
 
 ### Marxist Humanism
 
-### Autonomism
+### <a href="Autonomism" class="wikilink" title="Autonomism">Autonomism</a>
 
-<a href="Autonomism" class="wikilink" title="Autonomism">Autonomism</a>
-refers to left-wing political and social movements and theories close to
-the socialist movement. As an identifiable theoretical system, it first
-emerged in Italy in the 1960s from workerist (*operaismo*) communism.
-Later, post-Marxist and anarchist tendencies became significant after
-influence from the Situationists, failure of Italian far-left movements
-in the 1970s, and emergence of important theorists including
+Autonomism refers to left-wing political and social movements and
+theories close to the socialist movement. As an identifiable theoretical
+system, it first emerged in Italy in the 1960s from workerist
+(*operaismo*) communism. Later, post-Marxist and anarchist tendencies
+became significant after influence from the Situationists, failure of
+Italian far-left movements in the 1970s, and emergence of important
+theorists including
 <a href="Antonio_Negri" class="wikilink" title="Antonio Negri">Antonio
 Negri</a>,
 <a href="Mario_Tronti" class="wikilink" title="Mario Tronti">Mario
@@ -517,34 +517,40 @@ off being anarchists.[^47]
 
 Notable theorists of libertarian Marxism have included:
 
-- <a href="Maurice_Brinton" class="wikilink"
-  title="Maurice Brinton">Maurice Brinton</a>
-- <a href="Cornelius_Castoriadis" class="wikilink"
-  title="Cornelius Castoriadis">Cornelius Castoriadis</a>
-- <a href="Guy_Debord" class="wikilink" title="Guy Debord">Guy Debord</a>
-- <a href="Raya_Dunayevskaya" class="wikilink"
-  title="Raya Dunayevskaya">Raya Dunayevskaya</a>
-- <a href="Daniel_Guérin" class="wikilink" title="Daniel Guérin">Daniel
-  Guérin</a>
-- <a href="C._L._R._James" class="wikilink" title="C. L. R. James">C. L.
-  R. James</a>
-- <a href="Rosa_Luxemburg" class="wikilink" title="Rosa Luxemburg">Rosa
-  Luxemburg</a>
-- <a href="Antonio_Negri" class="wikilink" title="Antonio Negri">Antonio
-  Negri</a>
-- <a href="Anton_Pannekoek" class="wikilink" title="Anton Pannekoek">Anton
-  Pannekoek</a>
-- <a href="Fredy_Perlman" class="wikilink" title="Fredy Perlman">Fredy
-  Perlman</a>
-- <a href="Ernesto_Screpanti" class="wikilink"
-  title="Ernesto Screpanti">Ernesto Screpanti</a>
-- <a href="E._P._Thompson" class="wikilink" title="E. P. Thompson">E. P.
-  Thompson</a>
-- <a href="Raoul_Vaneigem" class="wikilink" title="Raoul Vaneigem">Raoul
-  Vaneigem</a>
-- <a href="Yanis_Varoufakis" class="wikilink"
-  title="Yanis Varoufakis">Yanis Varoufakis</a>, who claims Marx himself
-  was a libertarian Marxist[^48]
+| Name | Tendency | Notes |
+|----|----|----|
+| <a href="Anton_Pannekoek" class="wikilink" title="Anton Pannekoek">Anton
+Pannekoek</a> | Council Communism |  |
+| <a href="Antonio_Negri" class="wikilink" title="Antonio Negri">Antonio
+Negri</a> | Autonomism |  |
+| <a href="C._L._R._James" class="wikilink" title="C. L. R. James">C. L.
+R. James</a> | Johnson-Forrest Tendency |  |
+| <a href="Cornelius_Castoriadis" class="wikilink"
+title="Cornelius Castoriadis">Cornelius Castoriadis</a> | Socialisme ou Barbarie |  |
+| <a href="Daniel_Guérin" class="wikilink" title="Daniel Guérin">Daniel
+Guérin</a> | Marxist Anarchism |  |
+| <a href="E._P._Thompson" class="wikilink" title="E. P. Thompson">E. P.
+Thompson</a> |  |  |
+| <a href="Ernesto_Screpanti" class="wikilink"
+title="Ernesto Screpanti">Ernesto Screpanti</a> |  |  |
+| <a href="Fredy_Perlman" class="wikilink" title="Fredy Perlman">Fredy
+Perlman</a> |  |  |
+| <a href="Guy_Debord" class="wikilink" title="Guy Debord">Guy Debord</a> | Situationism | Wrote *<a href="Society_of_the_Spectacle" class="wikilink"
+title="Society of the Spectacle">Society of the Spectacle</a>* |
+| <a href="Henri_Lefebvre" class="wikilink" title="Henri Lefebvre">Henri
+Lefebvre</a> | Mao-Spontex |  |
+| <a href="Maurice_Brinton" class="wikilink"
+title="Maurice Brinton">Maurice Brinton</a> |  | Neurologist |
+| <a href="Michel_Foucault" class="wikilink"
+title="Michel Foucault">Michel Foucault</a> | Mao-Spontex | Also famous post-structuralist |
+| <a href="Raya_Dunayevskaya" class="wikilink"
+title="Raya Dunayevskaya">Raya Dunayevskaya</a> | Johnson-Forrest Tendency |  |
+| <a href="Rosa_Luxemburg" class="wikilink" title="Rosa Luxemburg">Rosa
+Luxemburg</a> |  |  |
+| <a href="Raoul_Vaneigem" class="wikilink" title="Raoul Vaneigem">Raoul
+Vaneigem</a> | Situationism |  |
+| <a href="Yanis_Varoufakis" class="wikilink"
+title="Yanis Varoufakis">Yanis Varoufakis</a> |  | Claims Marx himself was a libertarian Marxist[^48] |
 
 ## Criticism
 
@@ -674,7 +680,7 @@ title="Category:Autonomism">Category:Autonomism</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
 
-[^1]: HandWiki, "Libertarian Marxism", accessed 2025
+[^1]:
 
 [^2]: HandWiki, "Libertarian Marxism", accessed 2025
 

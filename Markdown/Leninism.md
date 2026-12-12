@@ -140,20 +140,22 @@ Graeber</a> notes, Leninism maintains "the idea that the role of
 revolutionaries is to form an elite that can arrive at the correct
 strategic analyses and then lead the masses to follow."[^8]
 
-<a href="Alfredo_M._Bonanno" class="wikilink"
-title="Alfredo M. Bonanno">Alfredo M. Bonanno</a> identifies the
-vanguard as "an organic whole composed of the individuals that make it
-up. This organisation tends to cut itself off from and impose itself
-upon the revolutionary movement that produced it."[^9] The vanguard
-becomes separate from and superior to the mass movement, claiming
-special knowledge and the right to command.
-
-This creates what Bonanno calls "revolutionary alienation" where
-militants experience a contradiction between revolutionary totality and
-the partial, limited role they are assigned within the party structure.
-The party becomes reified as an object separate from the individuals
-composing it, with its own logic of survival and expansion taking
-precedence over revolutionary goals.
+> The party’s Central Committee was unable to control the many regional
+> and local organizations, and usually did not try to. Even in the
+> central locations of the two main cities of Petrograd and Moscow,
+> there were relatively autonomous Bolshevik bodies which put out their
+> own papers and made their own immediate policies. On the Central
+> Committee there were strong-willed militants who fought for their
+> views, sometimes ignoring party discipline. Meanwhile the party had
+> opened itself to tens of thousands of new worker members, who shook
+> things up considerably. When Lenin returned to Russia, he relied on
+> these new rank-and-file members to overrule the conservative policies
+> of the Old Bolsheviks. Rabinowitz concluded that these “decentralized
+> and undisciplined” (p. ix) divisions caused some difficulties, but
+> overall they were vitally useful. *“...The Bolsheviks’ organizational
+> flexibility, their relative openness and responsiveness...were to be
+> an important source of the party’s strength and ability to take
+> power.”*[^9]
 
 The elitist implications of vanguardism were recognized early.
 <a href="Mikhail_Bakunin" class="wikilink"
@@ -199,6 +201,21 @@ collaborating with others on the Left but seek to take over the
 movement - while removing those who don't support them - and claim they
 always had the popular left support."
 
+<a href="Alfredo_M._Bonanno" class="wikilink"
+title="Alfredo M. Bonanno">Alfredo M. Bonanno</a> identifies the
+vanguard as "an organic whole composed of the individuals that make it
+up. This organisation tends to cut itself off from and impose itself
+upon the revolutionary movement that produced it."[^12] The vanguard
+becomes separate from and superior to the mass movement, claiming
+special knowledge and the right to command.
+
+This creates what Bonanno calls "revolutionary alienation" where
+militants experience a contradiction between revolutionary totality and
+the partial, limited role they are assigned within the party structure.
+The party becomes reified as an object separate from the individuals
+composing it, with its own logic of survival and expansion taking
+precedence over revolutionary goals.
+
 ### Claims to Exclusive Truth
 
 Vanguard parties claim to possess scientific understanding of history
@@ -210,7 +227,7 @@ alternative revolutionary strategies.
 Graeber observes that this creates an academic-style competition where
 "Marxist schools have authors" and parties are named after leaders or
 theorists, unlike anarchist movements which "emerge from some kind of
-organizational principle or form of practice."[^12] The focus shifts
+organizational principle or form of practice."[^13] The focus shifts
 from what people do to which theoretical line they follow.
 
 This monopolistic attitude undermines organizational diversity and
@@ -222,7 +239,7 @@ party."
 
 The Communist International's 1920 resolution made this claim to
 exclusivity explicit, stating that "the working class without an
-independent political party is a body without a head."[^13] This
+independent political party is a body without a head."[^14] This
 biological analogy suggests an unchangeable division of labour between
 the thinking head (the party) and the unthinking body (the working
 class).
@@ -231,7 +248,7 @@ class).
 
 The Anarchist FAQ argues that this "flies in the face of how societies
 change and develop. New ideas start with individuals and minorities and
-spread by argument and by force of example."[^14] Progress requires
+spread by argument and by force of example."[^15] Progress requires
 dissent and initiative from minorities, not obedience to party
 discipline.
 
@@ -245,7 +262,7 @@ power in party leadership while binding all members to implement those
 decisions. This eliminates the functional democracy necessary for
 revolutionary transformation and replaces it with a "decidedly bourgeois
 vision of 'democracy'" based on representation rather than direct
-participation.[^15]
+participation.[^16]
 
 ### Repression
 
@@ -256,7 +273,7 @@ systematically dismantled workers' democracy:
 
 Factory committees that advocated workers' self-management were
 subordinated to trade unions, which were then subordinated to the
-state[^16]
+state[^17]
 
 Soldier committees were abolished and replaced with appointed officers
 
@@ -273,13 +290,13 @@ rather than temporary emergency measures. As The Anarchist FAQ
 documents, "the Bolsheviks were very happy to let small groups ignore
 and revoke the democratic decisions of collective groups - as long as
 the small group in question was the leadership of the Bolshevik
-Party."[^17]
+Party."[^18]
 
 Leon Trotsky explicitly defended party dictatorship over working class
 democracy, arguing that "the Party is obliged to maintain its
 dictatorship ... regardless of temporary vacillations even in the
 working class ... The dictatorship does not base itself at every moment
-on the formal principle of a workers' democracy."[^18]
+on the formal principle of a workers' democracy."[^19]
 
 ### Problems of Centralization
 
@@ -288,7 +305,7 @@ for revolutionary action. Graeber notes the contradiction in Leninist
 arguments about democracy: "Workers on strike cannot continually submit
 every decision to the whole union membership. Rather the striking
 workers in each area make decisions appropriate to their needs and
-co-ordinate their activities later."[^19]
+co-ordinate their activities later."[^20]
 
 If taken literally, the requirement for "democratically-taken majority
 decisions binding on all involved" would paralyze any movement, as every
@@ -314,7 +331,7 @@ immediate action." He noted that when "every local strike had first to
 be approved by the Central, which was often hundreds of miles away and
 was not usually in a position to pass a correct judgement on the local
 conditions, one cannot wonder that the inertia of the apparatus of
-organisation renders a quick attack quite impossible."[^20]
+organisation renders a quick attack quite impossible."[^21]
 
 ### False Consciousness and Elitism
 
@@ -330,12 +347,12 @@ of struggle and workers' own self-activity, not from theoretical
 instruction by intellectuals. As Graeber observes, during the Russian
 Revolution "it was the workers themselves, not the Bolshevik Party,
 which raised the issue of workers' self-management and control" while
-the Bolsheviks lagged behind with statist proposals.[^21]
+the Bolsheviks lagged behind with statist proposals.[^22]
 
 Elitism becomes internalized by party members, creating "leaders" who
 possess greater "knowledge," "commitment," and "time" than ordinary
 members, establishing "authoritativeness rather than authority" but with
-the same practical effect of concentrating power.[^22]
+the same practical effect of concentrating power.[^23]
 
 The obvious implication of the vanguardist argument is that the working
 class cannot liberate itself by its own efforts. Without radical
@@ -367,7 +384,7 @@ proletariat qua proletariat. Driven by its revolt against poverty, but
 incapable of self-direction since its experiences does not give it a
 privileged viewpoint on reality, the proletariat according to this
 outlook, can only be an infantry in the service of a general staff of
-specialists."[^23]
+specialists."[^24]
 
 ## Anarchist Alternative
 
@@ -380,7 +397,7 @@ separate leadership castes.
 
 The Anarchist FAQ explains: "Anarchism favours freedom and that implies
 two things - individual liberty and self-management (direct democracy)
-in free associations."[^24] This combines individual autonomy with
+in free associations."[^25] This combines individual autonomy with
 collective decision-making in a way that respects both personal freedom
 and social cooperation.
 
@@ -400,7 +417,7 @@ decisions made by their assemblies rather than making policy themselves.
 Graeber notes that "schools of anarchism, in contrast \[to Marxism\],
 emerge from some kind of organizational principle or form of practice:
 Anarcho-Syndicalists and Anarcho-Communists, Insurrectionists and
-Platformists, Cooperativists, Individualists, and so on."[^25]
+Platformists, Cooperativists, Individualists, and so on."[^26]
 Anarchists are distinguished by what they do and how they organize, not
 by following particular theorists.
 
@@ -415,7 +432,7 @@ broader movement.
 Graeber identifies a fundamental difference in approach: "Marxism has
 tended to be a theoretical or analytical discourse about revolutionary
 strategy. Anarchism has tended to be an ethical discourse about
-revolutionary practice."[^26]
+revolutionary practice."[^27]
 
 Anarchists focus on questions of how to organize democratically, when
 organization empowers versus oppresses people, the ethics of opposing
@@ -427,7 +444,7 @@ This means rejecting any "temporary" authoritarianism supposedly needed
 to achieve liberation. The means shape the ends - authoritarian means
 can only produce authoritarian results. The revolution must be lived in
 the present through transforming social relations, not deferred to a
-future after the party has seized power.[^27]
+future after the party has seized power.[^28]
 
 ### Diversity and Experimentation
 
@@ -438,7 +455,7 @@ experiments spreading by example rather than being imposed from above.
 
 Iain McKay in The Anarchist FAQ emphasizes that "progress is determined
 by those who dissent and rebel against the status quo and the decisions
-of the majority."[^28] Minority initiatives can show what is possible
+of the majority."[^29] Minority initiatives can show what is possible
 and inspire others to act, but only if there is space for
 experimentation outside party discipline.
 
@@ -476,7 +493,7 @@ Kropotkin</a> noted in the 1880s, there "is almost no serious strike
 which occurs together with the appearance of troops, the exchange of
 blows and some acts of revolt. Here they fight with the troops; there
 they march on the factories. Thanks to government intervention the rebel
-against the factory becomes the rebel against the State."[^29]
+against the factory becomes the rebel against the State."[^30]
 
 If history shows anything, it shows that workers are more than capable
 of going beyond "trade union consciousness." The
@@ -502,7 +519,7 @@ This is not accidental. The party is structured along hierarchical lines
 that reflect the very society it professes to oppose. Despite its
 theoretical pretensions, it is a bourgeois organism, a miniature state,
 with an apparatus and a cadre whose function it is to seize power, not
-dissolve power."[^30]
+dissolve power."[^31]
 
 Bookchin continued: "As the party expands, the distance between the
 leadership and the ranks inevitably increases. Its leaders not only
@@ -513,7 +530,7 @@ directives from above. The leadership, lacking any direct knowledge of
 local problems, responds sluggishly and prudently. Although it stakes
 out a claim to the 'larger view,' to greater 'theoretical competence,'
 the competence of the leadership tends to diminish as one ascends the
-hierarchy of command."[^31]
+hierarchy of command."[^32]
 
 ### Vulnerability to Repression
 
@@ -522,7 +539,7 @@ extremely vulnerable in periods of repression. The bourgeoisie has only
 to grab its leadership to destroy virtually the entire movement. With
 its leaders in prison or in hiding, the party becomes paralysed; the
 obedient membership has no one to obey and tends to flounder.
-Demoralisation sets in rapidly."[^32]
+Demoralisation sets in rapidly."[^33]
 
 ### Historical Pattern
 
@@ -534,7 +551,7 @@ claim that these parties failed to take their Marxian principles
 seriously merely conceals another question: why did this failure happen
 in the first place? The fact is, these parties were co-opted into
 bourgeois society because they were structured along bourgeois lines.
-The germ of treachery existed in them from birth."[^33]
+The germ of treachery existed in them from birth."[^34]
 
 ### What Vanguard Parties Are Effective At
 
@@ -547,7 +564,7 @@ revolution is successful. It recreates bureaucracy, centralisation and
 the state. It fosters the very social conditions which justify this kind
 of society. Hence, instead of 'withering away,' the state controlled by
 the 'glorious party' preserves the very conditions which 'necessitate'
-the existence of a state - and a party to 'guard' it."[^34]
+the existence of a state - and a party to 'guard' it."[^35]
 
 By being structured along hierarchical lines that reflect the very
 system that it professes to oppose, the vanguard party very
@@ -561,7 +578,7 @@ often attempting to take leadership positions or coopt autonomous
 struggles. For example the Socialist Workers Party views movements
 "purely in instrumental terms, as means of increasing the size and
 influence of the party" rather than as sources of revolutionary
-consciousness in their own right.[^35]
+consciousness in their own right.[^36]
 
 Modern anarchists and libertarian socialists emphasize building
 horizontal, directly democratic movements that resist vanguardist
@@ -573,7 +590,7 @@ The critique of Leninism remains relevant as new authoritarian
 tendencies emerge in radical movements. Warnings about "revolutionary
 alienation" and the reification of organizations applies to any group
 that prioritizes its own survival and growth over revolutionary
-goals.[^36]
+goals.[^37]
 
 Vanguard parties have rarely been proven to be effective organs for
 fermenting revolutionary change. Indeed, rather than being in the
@@ -623,40 +640,40 @@ and decide they require the party's leadership.
 
 [^8]: David Graeber, The Twilight of Vanguardism, 2003
 
-[^9]: Alfredo M. Bonanno, Why a Vanguard?, 1977
+[^9]: <https://theanarchistlibrary.org/library/anarcho-the-bolshevik-myth-reloaded#toc8>
 
 [^10]: Mikhail Bakunin, The Political Philosophy of Bakunin, pp. 283-4
 
 [^11]: An Anarchist FAQ, Section H.5.1
 
-[^12]:
+[^12]: Alfredo M. Bonanno, Why a Vanguard?, 1977
 
-[^13]: Proceedings and Documents of the Second Congress 1920, vol. 1, p.
+[^13]:
+
+[^14]: Proceedings and Documents of the Second Congress 1920, vol. 1, p.
     194
 
-[^14]:
+[^15]:
 
-[^15]: An Anarchist FAQ, Section H.5.3
+[^16]: An Anarchist FAQ, Section H.5.3
 
-[^16]: Maurice Brinton, The Bolsheviks and Workers' Control
+[^17]: Maurice Brinton, The Bolsheviks and Workers' Control
 
-[^17]:
+[^18]:
 
-[^18]: Leon Trotsky, quoted in Maurice Brinton, The Bolsheviks and
+[^19]: Leon Trotsky, quoted in Maurice Brinton, The Bolsheviks and
     Workers' Control, p. 78
 
-[^19]:
+[^20]:
 
-[^20]: Rudolf Rocker, Anarcho-Syndicalism, p. 61
-
-[^21]:
+[^21]: Rudolf Rocker, Anarcho-Syndicalism, p. 61
 
 [^22]:
 
-[^23]: Cornelius Castoriadis, Social and Political Writings, vol. 2, pp.
-    257-8
+[^23]:
 
-[^24]:
+[^24]: Cornelius Castoriadis, Social and Political Writings, vol. 2, pp.
+    257-8
 
 [^25]:
 
@@ -666,19 +683,21 @@ and decide they require the party's leadership.
 
 [^28]:
 
-[^29]: Peter Kropotkin, quoted by Caroline Cahm, Kropotkin and the Rise
+[^29]:
+
+[^30]: Peter Kropotkin, quoted by Caroline Cahm, Kropotkin and the Rise
     of Revolutionary Anarchism, p. 256
 
-[^30]: Murray Bookchin, Post-Scarcity Anarchism, pp. 123-4
+[^31]: Murray Bookchin, Post-Scarcity Anarchism, pp. 123-4
 
-[^31]: Murray Bookchin, Post-Scarcity Anarchism, pp. 124-5
+[^32]: Murray Bookchin, Post-Scarcity Anarchism, pp. 124-5
 
-[^32]: Murray Bookchin, Post-Scarcity Anarchism, p. 125
+[^33]: Murray Bookchin, Post-Scarcity Anarchism, p. 125
 
-[^33]: Murray Bookchin, Post-Scarcity Anarchism, pp. 125-6
+[^34]: Murray Bookchin, Post-Scarcity Anarchism, pp. 125-6
 
-[^34]:
+[^35]:
 
-[^35]: An Anarchist FAQ, Section H.5
+[^36]: An Anarchist FAQ, Section H.5
 
-[^36]:
+[^37]:

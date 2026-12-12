@@ -39,20 +39,33 @@ title="Socialisme ou Barbarie">Socialisme ou Barbarie</a>
 
 ## Leninist Marxism
 
-### Anti-Revisionist
+<a href="Leninism" class="wikilink" title="Leninism">Leninism</a> is the
+most authoritarian branch of Marxism, it has an emphasis on the
+importance of <a href="parliamentarianism" class="wikilink"
+title="parliamentarianism">parliamentarianism</a>,
+<a href="Popular_front" class="wikilink" title="popular fronts">popular
+fronts</a>, and vanguardism. All of these are derived from Lenin's
+theory and practice.
 
 ### Bordigism
 
-### Marxism-Leninism
+### <a href="Marxism-Leninism" class="wikilink"
+title="Marxism-Leninism">Marxism-Leninism</a>
+
+#### Anti-Revisionist
+
+Marxist-Leninists who see disagreeing with
+<a href="Stalin" class="wikilink" title="Stalin">Stalin</a> as heresy
 
 #### Browderism
 
-Developed by American politician Earl Browder, leader of the Communist
-Party of the USA (CPUSA) during the 1940's. It's main traits include:
+Developed by American politician Earl Browder, leader of the
+<a href="Communist_Party_of_the_USA" class="wikilink"
+title="Communist Party of the USA">Communist Party of the USA</a>
+(CPUSA) during the 1940's. It's main traits include:
 
-- **<a href="Popular_Front" class="wikilink" title="Popular Front">Popular
-  Front</a>** **& Class Collaboration**: Specifically for the goal of
-  fighting fascism
+- **Popular Front** **& Class Collaboration**: Specifically for the goal
+  of fighting fascism
 - **Nationalism**
 - **Racial Integration**: As opposed to racial self-determination, this
   was meant to integrate them into the bourgeois state.
@@ -86,19 +99,19 @@ Communism</a>.
 
 #### Sankarism
 
-### Maoism
+### <a href="Maoism" class="wikilink" title="Maoism">Maoism</a>
 
 #### Maoism–Third Worldism
 
-### Trotskyism
+### <a href="Trotskyism" class="wikilink" title="Trotskyism">Trotskyism</a>
 
 ## Interpretation/Social Analysis
-
-### Anti-Revisionist
 
 ### Classical
 
 ### Revisionist
+
+Willing to reinterpret parts of Marx for one reason or another.
 
 ### Orthodox
 
@@ -121,3 +134,5 @@ Communism</a>.
 - <a href="Libertarian_Marxism" class="wikilink"
   title="Libertarian Marxism">Libertarian Marxism</a>
 - <a href="Maoism" class="wikilink" title="Maoism">Maoism</a>
+
+## References

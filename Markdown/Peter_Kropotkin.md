@@ -1,3 +1,5 @@
+\<section begin="intro" /\>
+
 ## Overview
 
 **Pyotr Alexeyevich Kropotkin** (1842 - 1921) was a
@@ -21,7 +23,7 @@ the modern <a href="Environmentalism" class="wikilink"
 title="environmental movement">environmental movement</a>,
 <a href="Intentional_Community" class="wikilink"
 title="commune movement">commune movement</a>, the scientific study of
-behavior and anarcho-communism.[^1]
+behavior and anarcho-communism.[^1]\<section end="intro" /\>
 
 ## Life
 
