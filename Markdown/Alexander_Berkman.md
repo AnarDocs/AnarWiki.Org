@@ -3,9 +3,7 @@
 <figcaption>Alexander_Berkman_1.png</figcaption>
 </figure>
 
-**Alexander Berkman**
-(<a href="November_21" class="wikilink" title="Nov21">Nov21</a> 1870 –
-Jun 28 1936) was a
+**Alexander Berkman** (1870 – 1936) was a
 <a href="Russia" class="wikilink" title="Russia">Russian</a>-American
 writer and a leading member of the
 <a href="anarchism" class="wikilink" title="anarchist">anarchist</a>
@@ -285,65 +283,30 @@ Page](https://theanarchistlibrary.org/category/author/alexander-berkman)
   Bi-Monthly Anarchist Newspaper*. Oakland: AK Press, 2005. ISBN
   1904859089.
 
-## References
+## See Also
 
-<references />
-
-## Sources
-
-- <a href="Paul_Avrich" class="wikilink" title="Avrich, Paul">Avrich,
-  Paul</a> (1980). *The Modern School Movement*. Princeton: Princeton
-  University Press.
-- <a href="Paul_Avrich" class="wikilink" title="Avrich, Paul">Avrich,
-  Paul</a> (1988). *Anarchist Portraits*. Princeton: Princeton
-  University Press. ISBN 0691006091.
-- Avrich, Paul (1996). *Anarchist Voices: An Oral History of Anarchism
-  in America*. Princeton: Princeton University Press. ISBN 0691044945.
-- Berkman, Alexander (2003). *What Is Anarchism?*. Oakland: AK Press.
-  ISBN 1902593707.
-- <a href="Emma_Goldman" class="wikilink" title="Goldman, Emma">Goldman,
-  Emma</a> \[1931\] (1970). *Living My Life*. New York: Dover
-  Publications. ISBN 0486225437.
-- Goldman, Emma (1937). "Preface" to Alexander Berkman's *Now and After:
-  The ABC of Communist Anarchism*. 2nd ed. New York: Freie Arbeiter
-  Stimme. .
-- Sanger, Margaret (2003). *The Selected Papers of Margaret Sanger*. ed.
-  Esther Katz. Champaign: University of Illinois Press. ISBN 025202737X.
-- <a href="Howard_Zinn" class="wikilink" title="Zinn, Howard">Zinn,
-  Howard</a>, and Anthony Arnove (2004). *Voices of a People's History
-  of the United States*. New York: Seven Stories Press. ISBN 1583226281.
-
-## Further reading
-
-- Paul Avrich. *Anarchist Portraits*. Princeton University Press. 1988
-- Richard and Anna Maria, eds. Drinnon. *Nowhere At Home: Letters from
-  Exile of Emma Goldman and Alexander Berkman*. Schocken Books. 1975
-- Peter, ed. Glassgold. *Anarchy! An Anthology of Emma Goldman's Mother
-  Earth*. Counterpoint. 2001
-- Emma Goldman. *Living My Life*. Dover Publications. 1970
+- <a href="Anarcho-Communism" class="wikilink"
+  title="Anarcho-Communism">Anarcho-Communism</a>
+- <a href="Russian_Revolution" class="wikilink"
+  title="Russian Revolution">Russian Revolution</a>
+- <a href="Emma_Goldman" class="wikilink" title="Emma Goldman">Emma
+  Goldman</a>
+- <a href="Propaganda_of_the_Deed" class="wikilink"
+  title="Propaganda of the Deed">Propaganda of the Deed</a>
 
 ## External links
 
--
 - [Alexander Berkman Archive](http://libcom.org/tags/alexander-berkman)
   at Libcom
 - [Alexander Berkman
-  Archive](http://www.spunk.org/library/writers/berkman/) at Spunk
-  Library
-- Copies of Berkman's books in PDF format at Anarchy is Order:
-  - [*The Bolshevik Myth*
-    (PDF)](http://www.anarchyisorder.org/CD%234/Lay-outed%20texts/PDF-versions/Berkman,%20Alexander%20-%20The%20bolshevik%20myth%20(1925).pdf)
-  - [*Now and After:The ABC of Communist Anarchism*
-    (PDF)](http://www.anarchyisorder.org/CD%234/Lay-outed%20texts/PDF-versions/Berkman,%20Alexander%20-%20Now%20and%20after%20(ABC%20of%20communist%20anarchi.pdf)
+  Archive](https://theanarchistlibrary.org/category/author/alexander-berkman)
+  at Anarchist Library
 
 <!-- -->
 
-- - [*Alexander Berkman Reader*
-    (PDF)](http://www.anarchyisorder.org/CD%234/Lay-outed%20texts/PDF-versions/Berkman,%20Alexander%20-%20%20reader.pdf),
-    a collection of articles and pamphlets
-  - [*Alexander Berkman Reader on the Russian Revolution*
-    (PDF)](http://www.anarchyisorder.org/CD%234/Lay-outed%20texts/PDF-versions/Berkman,%20Alexander%20-%20Reader%20on%20the%20Russian%20Revolution.pdf),
-    includes *The Bolshevik Myth* and several pamphlets
+- [*Alexander Berkman Reader on the Russian Revolution*
+  (PDF)](http://www.anarchyisorder.org/CD%234/Lay-outed%20texts/PDF-versions/Berkman,%20Alexander%20-%20Reader%20on%20the%20Russian%20Revolution.pdf),
+  includes *The Bolshevik Myth* and several pamphlets
 - <a href="Emma_Goldman" class="wikilink" title="Emma Goldman">Emma
   Goldman</a>, ["A Sketch of Alexander
   Berkman"](http://dwardmac.pitzer.edu/Anarchist_Archives/goldman/berkman.html),
@@ -351,6 +314,18 @@ Page](https://theanarchistlibrary.org/category/author/alexander-berkman)
 - Emma Goldman, ["Alexander Berkman's Last
   Days"](http://sunsite.berkeley.edu/Goldman/Writings/Essays/berkman.html),
   July 12, 1936.
+
+## Further reading
+
+- Richard and Anna Maria, eds. Drinnon. *Nowhere At Home: Letters from
+  Exile of Emma Goldman and Alexander Berkman*. Schocken Books. 1975
+- Peter, ed. Glassgold. *Anarchy! An Anthology of Emma Goldman's Mother
+  Earth*. Counterpoint. 2001
+- Emma Goldman. *Living My Life*. Dover Publications. 1970
+
+## References
+
+<references />
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
@@ -366,34 +341,43 @@ title="Category:Russian anarchists">Category:Russian anarchists</a>
 <a href="Category:Anarchopedia" class="wikilink"
 title="Category:Anarchopedia">Category:Anarchopedia</a>
 
-[^1]: Berkman, p.iii
+[^1]: Berkman, Alexander (2003). *What Is Anarchism?*. AK Press, p.iii
 
 [^2]:
 
 [^3]:
 
-[^4]: Avrich (1988), p.200
+[^4]: <a href="Paul_Avrich" class="wikilink" title="Avrich, Paul">Avrich,
+    Paul</a> (1988). *Anarchist Portraits*. Princeton University Press,
+    p.200
 
-[^5]: Sanger, p.132
+[^5]: Sanger, Margaret (2003). *The Selected Papers of Margaret Sanger*.
+    ed. Esther Katz. University of Illinois Press, p.132
 
-[^6]: Avrich, Paul, *Anarchist Voices: An Oral History of Anarchism in
-    America*, Princeton: Princeton University Press (1996)ISBN
-    0691044945
+[^6]: Avrich, Paul (1996). *Anarchist Voices: An Oral History of
+    Anarchism in America*. Princeton University Press.
 
-[^7]: Paul Avrich. *The Modern School Movement*. Princeton University
-    Press. 2005. p. 219
+[^7]: <a href="Paul_Avrich" class="wikilink" title="Avrich, Paul">Avrich,
+    Paul</a> \[1980\] (2005). *The Modern School Movement*. Princeton:
+    Princeton University Press, p. 219
 
 [^8]: Avrich, Paul, *Anarchist Voices: An Oral History of Anarchism in
     America*, Princeton: Princeton University Press (1996), p.35
 
-[^9]: Zinn, p.292
+[^9]: <a href="Howard_Zinn" class="wikilink" title="Zinn, Howard">Zinn,
+    Howard</a>, and Anthony Arnove (2004). *Voices of a People's History
+    of the United States*. Seven Stories Press, p.292
 
 [^10]:
 
 [^11]: Avrich (1996), p.47
 
-[^12]: Goldman, p.709
+[^12]: <a href="Emma_Goldman" class="wikilink" title="Goldman, Emma">Goldman,
+    Emma</a> \[1931\] (1970). *Living My Life*. Dover Publications,
+    p.709
 
 [^13]: Avrich (1988), p.205
 
-[^14]: Goldman (1937)
+[^14]: Goldman, Emma (1937). "Preface" to Alexander Berkman's *Now and
+    After: The ABC of Communist Anarchism*. 2nd ed, Freie Arbeiter
+    Stimme.
