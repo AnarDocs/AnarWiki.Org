@@ -1,4 +1,4 @@
-## Anark
+## Overview
 
 Anark is a youtuber, educator, and organizer. He's primarily known for
 his youtube channel ([Anark](https://www.youtube.com/c/anark)) and for
@@ -32,5 +32,11 @@ Anark's essays include
 
 ## See Also
 
-<a href="Entertainment" class="wikilink"
-title="Anarchist entertainment">Anarchist entertainment</a>
+- <a href="Entertainment" class="wikilink"
+  title="Anarchist entertainment">Anarchist entertainment</a>
+- <a href="Communalism" class="wikilink"
+  title="Communalism">Communalism</a>
+- <a href="Social_Anarchism" class="wikilink"
+  title="Social Anarchism">Social Anarchism</a>
+
+## References
