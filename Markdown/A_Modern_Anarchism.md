@@ -100,7 +100,7 @@ best epitomizes:
 > rights are confirmed and approved in the freedom and rights of all men
 > who are my equals. \[...\] I who want to be free cannot be because all
 > the men around me do not yet want to be free, and consequently they
-> become tools of oppression against me.”[^2]
+> become tools of oppression against me.”
 
 - Egoist
   - The Unique: the imminent ability to utilize the world for someone
@@ -111,7 +111,7 @@ Which he summarizes as:
 > "the egoist anarchist power analysis focuses on how power structures
 > are embodied in human interpersonal relations, the limitations
 > inherent within the constructs of language, and the erroneous
-> expectations which come along with categorizing others."[^3]
+> expectations which come along with categorizing others."[^2]
 
 and details how the the combination of these principles leads to other
 key anarchist principles. For example:
@@ -126,7 +126,7 @@ key anarchist principles. For example:
 This part starts with describing a power structure, that being
 
 > "\[A\] social and material relations which vest beings within them
-> with power above and beyond their individual means"[^4]
+> with power above and beyond their individual means"[^3]
 
 This is intentionally very broad, and refers to everything from
 <a href="Affinity_Groups" class="wikilink"
@@ -209,7 +209,7 @@ These are the 4 main types that all forms of prefiguration take:
   - Spycraft, information gathering, and leaking the sensitive
     information of opponents
 
-He has also talked about 5 pillars here[^5], with the 5th being
+He has also talked about 5 pillars here[^4], with the 5th being
 
 - **Education**
   - Education about what a liberated world could look like, and sharing
@@ -238,7 +238,7 @@ He has also talked about 5 pillars here[^5], with the 5th being
 > holding its threatened component in place and burdening some other
 > oppressed population, some other bureaucratic agency, bolstering some
 > other form of domination, annihilating some new niche within the
-> ecology."
+> ecology."[^5]
 
 ## Criticisms
 
@@ -287,12 +287,10 @@ account for, and that he fails to even remark upon.
 
 [^1]: <https://theanarchistlibrary.org/library/anark-a-modern-anarchism#toc4>
 
-[^2]: God and the State, Bakunin
-    (https://theanarchistlibrary.org/library/michail-bakunin-god-and-the-state)
+[^2]: <https://theanarchistlibrary.org/library/anark-a-modern-anarchism#fn_back28>
 
-[^3]: Anark, A Modern Anarchism
-    (https://theanarchistlibrary.org/library/anark-a-modern-anarchism#fn_back28)
+[^3]: [<https://www.youtube.com/watch?v=k4Yo1__NYPg>](https://www.youtube.com/watch?v=k4Yo1__NYPg&list=PLvwoHdNGq9wVL0mjP8aTwOvpz4IzJYdAa)
 
-[^4]: [<https://www.youtube.com/watch?v=k4Yo1__NYPg>](https://www.youtube.com/watch?v=k4Yo1__NYPg&list=PLvwoHdNGq9wVL0mjP8aTwOvpz4IzJYdAa)
+[^4]: [<https://youtu.be/SdRKY59NvVU>](https://youtu.be/SdRKY59NvVU&t=740)
 
-[^5]: [<https://youtu.be/SdRKY59NvVU>](https://youtu.be/SdRKY59NvVU&t=740)
+[^5]: <https://theanarchistlibrary.org/library/anark-a-modern-anarchism#toc16>
