@@ -3,8 +3,10 @@
 title="National Confederation of Labour in France">National
 Confederation of Labour in France</a>*
 
-The **National Confederation of Labour** or **Confederación Nacional del
-Trabajo** or **CNT**is a <a href="confederation" class="wikilink"
+The **Anarcho-Syndicalist Confederation** or **Confederación
+Anarcosindicalista** or **CA** (previously **National Confederation of
+Labour** or **Confederación Nacional del Trabajo** or **CNT)**is a
+<a href="confederation" class="wikilink"
 title="confederation">confederation</a> of
 <a href="Anarcho-Syndicalism" class="wikilink"
 title="anarcho-syndicalist">anarcho-syndicalist</a>
@@ -14,7 +16,10 @@ unions</a> across
 is the largest and most powerful
 <a href="List_of_Anarchist_Organizations" class="wikilink"
 title="anarcho-syndicalist organisation">anarcho-syndicalist
-organisation</a> in the world.
+organisation</a> in the world. It's currently a part of the
+**<a href="International_Workers&#39;_Association" class="wikilink"
+title="International Workers&#39; Association">International Workers'
+Association</a>** (**IWA** or **AIT**).
 
 ## History
 

@@ -57,7 +57,7 @@ send observers to congresses.*
   title="Autonomous Workers&#39; Union">Autonomous Workers' Union</a>
   (<a href="Bulgaria" class="wikilink" title="Bulgaria">Bulgaria</a>)
 - <a href="Germinal_(Chile)" class="wikilink"
-  title="Germinal">Germinal</a>
+  title="Solidaridad Obrera">Solidaridad Obrera</a>
   (<a href="Chile" class="wikilink" title="Chile">Chile</a>)
 - <a href="Libertarian_Union_of_Students_and_Workers_(Colombia)"
   class="wikilink"

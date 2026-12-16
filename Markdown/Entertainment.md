@@ -24,26 +24,27 @@
 
 ## Music
 
-- [Anarcho-punk.net](https://www.anarcho-punk.net/) Crust Punk Community
-  & Music Download - merch, punk database, forums, radio
+- [Anarcho-punk.net](https://www.anarcho-punk.net/) - Crust Punk
+  Community & Music Download - merch, punk database, forums, radio
 - [Apes of the State](https://www.youtube.com/@ApesoftheState)
-- [Crass](https://crass.live/about) Explicitly anarchist punk rock band
+- [Crass](https://crass.live/about) - Explicitly anarchist punk rock
+  band
 - [ChumbaWamba](https://www.youtube.com/channel/UCmhCi61qcB0Pygs91fbtw1Q)
 - [Days N' Daze](https://daysndaze.bandcamp.com/)
 - [Godspeed You! Black
-  Emperor](https://brainwashed.com/godspeed/main.html) Post rock
+  Emperor](https://brainwashed.com/godspeed/main.html) - Post rock
   collective in Canada
 - [Jesse Welles](https://www.youtube.com/@hellswelles)
-- [JREG](https://www.youtube.com/@JREG) Also Educational
+- [JREG](https://www.youtube.com/@JREG) - Also Educational
 - [Moon Bandits](https://moonbandits.bandcamp.com/music)
 - [Poison
   Girls](https://www.youtube.com/channel/UCKUB9qzJvU5DNGL4sC5cz8g)
-- [Punk With a Camera](https://www.youtube.com/@PunkWithACamera)
+- [Punk With a Camera](https://www.youtube.com/@PunkWithACamera) -
   Recorder of Leftist Music
-- [Rathbone](https://rathbone.bandcamp.com/)Leftist Music; Authoritarian
-  Left content
-- [Emmett Doyle](https://www.youtube.com/@emmettdoylemusic)
-  generations-old ballads, and new songs springing from todayâ€™s
+- [Rathbone](https://rathbone.bandcamp.com/) - Leftist Music;
+  Authoritarian Left content
+- [Emmett Doyle](https://www.youtube.com/@emmettdoylemusic) -
+  Generations-old ballads, and new songs springing from todayâ€™s
   struggles
 - [Erie Indigo](https://www.youtube.com/@erielindigo) - Anarchist rap
   singer
@@ -65,11 +66,14 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
 - [Audio Pervert](https://www.youtube.com/@AudioPervert1) - Video
   Archive of Audio Pervert
 - [Audible
-  Anarchist](https://www.youtube.com/@AudibleAnarchist1/videos) - seeks
+  Anarchist](https://www.youtube.com/@AudibleAnarchist1/videos) - Seeks
   to bring important anarchist texts to the audio format
 - [Resonance Audio](https://www.youtube.com/@ResonanceAudio/videos) -
-  recording anarchist and related texts and distributing them in audio
+  Recording anarchist and related texts and distributing them in audio
   form (idle)
+- [Lee Cicuta](https://www.youtube.com/@butchanarchy) - Disabled trans
+  anarchist butch and theorist, with a focus on theorizing domestic
+  violence.
 
 #### Cultural Commentary
 
@@ -80,11 +84,11 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
 - [The Canvas](https://www.youtube.com/@TheCanvasArtHistory) - Leftist
   analysis of artworks
 - [Lucretia MacEvil](https://www.youtube.com/@lucretia_macevil) -
-  focuses on subculture, activism, and art.
+  Focuses on subculture, activism, and art.
 - [Radical Reviewer](https://www.youtube.com/c/RadicalReviewer) - I'm an
   Anarcho-Communist and I review and analyze Radical and Leftist
   literature and media
-- [Thought Slime](https://www.youtube.com/@ThoughtSlime) - cultural
+- [Thought Slime](https://www.youtube.com/@ThoughtSlime) - Cultural
   critiques
 
 #### History
@@ -92,27 +96,42 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
 - [AnarchoZoe](https://www.youtube.com/@anarchozoe) - Theory and history
   of anarchism, feminism and Marxism from
   <a href="Zoe_Baker" class="wikilink" title="Baker, Zoe">Baker, Zoe</a>
-- [Soma's Academy](https://www.youtube.com/@SomasAcademy) - educational
+- [Soma's Academy](https://www.youtube.com/@SomasAcademy) - Educational
   videos focused primarily on history
 - [Step Back](https://www.youtube.com/@StepBackHistory/videos) - Step
   Back looks at the long hand of history and what it can say about the
   decisions and debates before us today.
 
+#### Multiple Category Overlap
+
+- [The Affinity](https://www.youtube.com/@HeterodoxAnarchy) - Egoist
+  theory and audiobooks
+
+#### News
+
+- [Left Left Up](https://www.youtube.com/@LeftLeftUp) - Commentary on
+  games / tech news from a progressive perspective
+- [Freedom
+  News](https://www.youtube.com/channel/UCOCmlobISshBIjiNVVQUI1Q) - News
+  from Britain's oldest anarchist publisher
+- [With Defiance](https://www.youtube.com/@withDefiance/) - News of
+  social resistance globally
+
 #### Official channel of an organization
 
-- [Ak Press](https://www.youtube.com/@akpressonline) - a worker-run
+- [Ak Press](https://www.youtube.com/@akpressonline) - A worker-run
   collective that publishes and distributes radical books
 - [Black Rose / Rosa
   Negra](https://www.youtube.com/@blackrose_rosanegra/videos) -
   Anarchist Federation
 - [Camas Books](https://www.youtube.com/@camasbooksinfoshop3893)
-  community bookstore and autonomous space. Primarily interviews
+  Community bookstore and autonomous space. Primarily interviews
 - [Center for Especifismo
-  Studies](https://www.youtube.com/@CenterforEspecifismoStudies)
-  promoting liberatory educational practices and militant formation
+  Studies](https://www.youtube.com/@CenterforEspecifismoStudies) -
+  Promoting liberatory educational practices and militant formation
 - [Crimethinc
   Collective](https://www.youtube.com/@CrimethIncExWorkersCollective) -
-  a rebel alliance â€” a decentralized network pledged to anonymous
+  A rebel alliance â€” a decentralized network pledged to anonymous
   collective action (idle)
 - [Cooperation
   Jackson](https://www.youtube.com/channel/UC5eg9hDatnmc34be9Hv1cEQ) -
@@ -120,30 +139,35 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
   and worker-owned, democratically self-managed enterprises!
 - [Cooperation Tulsa](https://www.youtube.com/@cooperationtulsa) - A
   communalist and social ecologist group in Tulsa
+- [Firestorm Books](https://www.youtube.com/@FirestormCoop) - A queer,
+  feminist collective owned radical bookstore and community event space
+  â’¶
 - [Institute For Social
   Ecology](https://www.youtube.com/@TheInstituteforSocialEcology) -
   Education for feminism, ecology and direct democracy
+- [Lighthouse Bookshop](https://www.youtube.com/@LighthouseBookshop) - A
+  queer-owned and woman led independent community bookshop
 - [Sam and Esther Dolgoff
   Institute](https://youtube.com/@SamandEstherDolgoffInstitute) -
-  dedicated to preserving, developing, and advancing the ideas of
+  Dedicated to preserving, developing, and advancing the ideas of
   anarchism, anarcho-syndicalism, and revolutionary industrial unionism
 - [Solidarity Economy Association
   Channel](https://www.youtube.com/@solidarityeconomyassociation/videos) -
-  strategies for a better world
+  Strategies for a better world
 
 #### Queerness
 
-- [Jessie Gender](https://www.youtube.com/@JessieGender1) - the nuance
+- [Jessie Gender](https://www.youtube.com/@JessieGender1) - The nuance
   in the nerdy, and focus on issues facing the LGBTQ community,
   transgender specific community, women, nonbinary and autistic folks
 - [Persephone Van Der
-  Waard](https://www.youtube.com/@PersephonevanderWaard) react videos,
+  Waard](https://www.youtube.com/@PersephonevanderWaard) - React videos,
   but also essays written elsewhere
 
 #### Streamers
 
-- [Anarcho Agony Aunts](https://www.youtube.com/@AnarchoAgonyAunts) - a
-  live-streamed relationship advice show (idle)
+- [Anarcho Agony Aunts](https://www.youtube.com/@AnarchoAgonyAunts) -
+  Alive-streamed relationship advice show (idle)
 - [ShawArchist](https://www.youtube.com/@Shawnarchist) - Art & Politics
   Streamer
 - [Untitled Anarchist Seagull
@@ -154,15 +178,19 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
 
 - [Anarch Semiyah](https://www.youtube.com/@AnarchaSemiyah) - Black
   Anarchism
-- [Anark](https://www.youtube.com/@Anark) - exploring the philosophical
+- [Anark](https://www.youtube.com/@Anark) - Exploring the philosophical
   foundations of leftist ideas from
   <a href="Anark" class="wikilink" title="Anark (Baryon, Daniel)">Anark
   (Baryon, Daniel)</a>
 - [Andrewism](https://www.youtube.com/@Andrewism) - Leftist political
   education from
   <a href="Andrewism" class="wikilink" title="Andrewism">Andrewism</a>
+- [Champagne Anarchism](https://www.youtube.com/@ChampagneAnarchism) -
+  Leftist theory with a splash of sparkling rage
 - [The Leftist Cooks](https://www.youtube.com/@TheLeftistCooks) -
-  anti-authoritarian communist commentary
+  Anti-authoritarian communist commentary
+- [Red Plateus](https://www.youtube.com/@RedPlateaus) - Explaining
+  Marxist and anarchist theory at a high but accessible level
 
 #### To Be Sorted
 
@@ -177,16 +205,16 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
   (idle)
 - [Anarchist Research
   Group](https://www.youtube.com/@anarchismresearchgrouploug5247) -
-  informal space for the discussion, exploration and analysis of
+  Informal space for the discussion, exploration and analysis of
   anarchist ideas and practices
-- [Anarchist Tara](https://www.youtube.com/@Anarchistara) - hoping to
+- [Anarchist Tara](https://www.youtube.com/@Anarchistara) - Hoping to
   spread a leftist message using Anarchist theory
 - [Anarcho-Thought](https://www.youtube.com/@JulianVirissimo) - I like
   talking about Economy, Geo Politics, and history
-- [Anarres Project](https://www.youtube.com/@anarresproject) - a forum
+- [Anarres Project](https://www.youtube.com/@anarresproject) - A forum
   for conversations, ideas, and initiatives that promote a future free
   of domination, exploitation, oppression, war, and empire
-- [Anrel](https://www.youtube.com/@AnRel) - applying my interpretation
+- [Anrel](https://www.youtube.com/@AnRel) - Applying my interpretation
   of anarchist theory to relating (idle)
 - [Autonomy Now Media](https://www.youtube.com/@autonomynowmedia1376) -
   (idle)
@@ -203,25 +231,20 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
   (idle)
 - [Center For Anarchist
   Theory](https://www.youtube.com/@CenterForAnarchistTheory) -
-- [Champagne Anarchism](https://www.youtube.com/@ChampagneAnarchism) -
-  Leftist theory with a splash of sparkling rage
 - [Chomsky's Philosophy](https://www.youtube.com/@chomskysphilosophy) -
-  collection of Noam Chomsky's ideas and analyses from
+  Collection of Noam Chomsky's ideas and analyses from
   <a href="Noam_Chomsky" class="wikilink" title="Chomsky, Noam">Chomsky,
   Noam</a>
-- [Shanti Chu](https://www.youtube.com/@shantichu4844) - personal
+- [Shanti Chu](https://www.youtube.com/@shantichu4844) - Personal
   anarchist videos
-- [Lee Cicuta](https://www.youtube.com/@butchanarchy) - Disabled trans
-  anarchist butch and theorist, with a focus on theorizing domestic
-  violence.
 - [CJTheRadical](https://www.youtube.com/@iamcj_2866) - 20 Year Old Afro
   Nihilist
-- [Colonioal Outcasts](https://www.youtube.com/@ColonialOutcasts) - dig
+- [Colonioal Outcasts](https://www.youtube.com/@ColonialOutcasts) - Dig
   into history, anthropology, and military science to expose empire
 - [Cyber Dandy](https://www.youtube.com/@CyberDandy) - Your Favorite
   Existentialist-Anarchist Internet Badass
 - [The Elements of Mutual
-  Aid](https://www.youtube.com/@Elements_of_MA) - documentary series
+  Aid](https://www.youtube.com/@Elements_of_MA) - Documentary series
   putting a finger on the pulse of community-led survival projects
   confronting crisis with care
 - [Elijah Claude](https://www.youtube.com/@elijahclaude3413) - Changing
@@ -229,50 +252,42 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
   technology
 - [Epoch Philosophy](https://www.youtube.com/@epochphilosophy) - Art,
   theory, technology, and philosophy.
-- [Firestorm Books](https://www.youtube.com/@FirestormCoop) -
-  collectively-owned radical bookstore and community event space in
-  Asheville, North Carolina
 - [Growing The Commons](https://www.youtube.com/@GrowingtheCommons) -
-  collaborating to develop tools, ideas and practices to grow the
+  Collaborating to develop tools, ideas and practices to grow the
   commons movement
 - [Horseshoe Theory](https://www.youtube.com/@HSTPOD) - The extremes are
   closer than you may think
-- [ITHA-IATH](https://www.youtube.com/@ITHAIATH) - tem por objetivo
-  estimular, reunir e difundir pesquisas histÃ³ricas e teÃ³ricas sobre o
-  anarquismo,
 - [It Had To Be Said](https://www.youtube.com/@ItHadToBeSaidNext) -
-  about how power works and how freedom works
+  About how power works and how freedom works
 - [Benn Jordan](https://www.youtube.com/@BennJordan) - I'm into music
   and science \[and technology\].
-- [Nathan Jun](https://www.youtube.com/@NathanJJun) - interviews with
+- [Nathan Jun](https://www.youtube.com/@NathanJJun) - Interviews with
   older anarchists
-- [Sim Kern](https://www.youtube.com/@sims_books) - anarchist author
-- [Left Left Up](https://www.youtube.com/@LeftLeftUp) - commentary on
-  games / tech news from a progressive perspective
+- [Sim Kern](https://www.youtube.com/@sims_books) - Anarchist author
 - [Brenton Lengel](https://www.youtube.com/@RealBrentonLengel) -
-  anarchist writer
+  Anarchist writer
 - [Libertarian Communist
   Platform](https://www.youtube.com/@ElectricUnicycleCrew/featured) -
-  libertarian socialist/communist commentator (idle)
-- [Lighthouse Bookshop](https://www.youtube.com/@LighthouseBookshop) - a
-  queer-owned and woman led independent community bookshop based in
-  Edinburgh
+  Libertarian socialist/communist commentator (idle)
 - [That Nerd Louise](https://www.youtube.com/@thatnerdlouis7173) -
   Vlogging/Gaming
 - [Fundacion Anselmo
   Lorenzo](https://www.youtube.com/@fundacionanselmolorenzo3840) -
   English & Spanish anarchist content
-- [Lucky Black Cat](https://www.youtube.com/@LuckyBlackCat) - ideas that
+- [Lucky Black Cat](https://www.youtube.com/@LuckyBlackCat) - Ideas that
   help move us closer to the societal transformations
 - [Sterlin Lujan](https://www.youtube.com/@Sterlin-Lujan) - Coordinate a
   group effort for the synthesis of voluntaryism, neuroscience, and
   psychology. (idle)
-- [NLH commentary](https://www.youtube.com/@NLHCommentary) - political
+- [NLH commentary](https://www.youtube.com/@NLHCommentary) - Political
   philosophy, praxis, and general philosophy
-- [Non-Serviam Media](https://www.youtube.com/@NonServiamMedia) - a
+- [Non-Serviam Media](https://www.youtube.com/@NonServiamMedia) - A
   creative cooperative dedicated to exploring the world of anarchist and
   anti-authoritarian ideas
 - [On Our Own Authority! Books](https://www.youtube.com/@oooabooks4310)
+- [Radical Reformation
+  Christianity](https://www.youtube.com/@RadicalReformationChristianity) -
+  Christianity and the Bible from the perspective of a Radical Reformer
 - [Reddebrek](https://www.youtube.com/@Reddebrek46) - Educate, Agitate,
   Organize
 - [RE-EDUCATION](https://www.youtube.com/@DeadHeadAnimation) -
@@ -281,11 +296,9 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
   Anarchist on Black history, anti-capitalism, queer culture, writing,
   and organizing
 - [Proudly Radical](https://www.youtube.com/@ProudlyRadical) -
-- [Red and Black](https://www.youtube.com/@redandblack857) - a group of
+- [Red and Black](https://www.youtube.com/@redandblack857) - A group of
   anarchists and anarcho-curious folks from across the so-called "India"
   (defunct)
-- [Red Plateus](https://www.youtube.com/@RedPlateaus) - explaining
-  Marxist and anarchist theory at a high but accessible level
 - [Renegade Cut](https://www.youtube.com/@renegadecut) - Renegade Cut is
   a video series about whatever I want. No point, only vibes.
 - [Revolution and
@@ -298,11 +311,9 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
   progressive politics
 - [Sluggbait](https://www.youtube.com/@sluggbait) - Science, philosophy,
   and art of all kinds
-- [Sophie From Mars](https://www.youtube.com/@SophiefromMars) - essays
+- [Sophie From Mars](https://www.youtube.com/@SophiefromMars) - Essays
   about politics, philosophy and culture
-- [Srsly Wrong](https://www.youtube.com/@SrslyWrong) - usufructian
-  library socialist podcast creating utopian media
-- [@SubMedia](https://www.youtube.com/@submedia/videos) - a small
+- [@SubMedia](https://www.youtube.com/@submedia/videos) - A small
   collective of anarchist filmmakers
 - [Tacticool Girlfriend](https://www.youtube.com/@tacticoolgirlfriend) -
 - [Then & Now](https://www.youtube.com/@ThenNow) - History, Politics and
@@ -310,20 +321,18 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
 - [Thought Bat](https://www.youtube.com/@thoughtbat) - UK based left
   libertarian channel, makes the case for personal liberty and economic
   democracy
-- [Piper Tompkins](https://www.youtube.com/@owelofminerva) - detailing
+- [Piper Tompkins](https://www.youtube.com/@owelofminerva) - Detailing
   the world-spirit
 - [Valium Sadfemme
   McGirlBoss](https://www.youtube.com/@ValiumSadfemmeMcGirlBoss) -
-  accessible unifying theories about philosophy, history, psychology and
+  Accessible unifying theories about philosophy, history, psychology and
   politics
 - [Veritas Et Caritas](https://www.youtube.com/@veritasetcaritas) -
   Socio-political issues, ideological disputes, memes, and even
   clickbait
 - [What Is Politics?](https://www.youtube.com/@WHATISPOLITICS69) -
-  clears things up to understand whatâ€™s going on, and figure what it is
+  Clears things up to understand whatâ€™s going on, and figure what it is
   that we want when it comes to politics, and how we can achieve it.
-- [With Defiance](https://www.youtube.com/@withDefiance/) - news of
-  social resistance globally
 - [World Beyond
   Capitalism](https://www.youtube.com/@WorldBeyondCapitalism) - Society
   is broken. We can work our way to a better one.
@@ -380,16 +389,27 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
 - [â’¶TRANARCHISTâ’º](https://www.tiktok.com/@cripplepunk1)
 - [Tranarcho Syndicalist](https://www.tiktok.com/@tranarchosyndicalist)
 
-### German Youtube Channels
+### Non-English Youtube Channels
 
-- [AnarchismusDeMedia](https://www.youtube.com/@AnarchismusDeMedia)
+#### German
+
+- [AnarchismusDE](https://www.youtube.com/@AnarchismusDeMedia)
 - [uebertage](https://www.youtube.com/@uebertage)
 - [chenoalunabrach](https://www.youtube.com/@chenoalunabrach)
-- [dieplattform](https://www.youtube.com/@dieplattform)
+- [Die Plattform - Anarchakommunistische
+  FÃ¶deration](https://www.youtube.com/@dieplattform)
 - [just_karsten](https://www.youtube.com/@just_karsten)
 - [Punxi94Twitch](https://www.youtube.com/@Punxi94Twitch)
 - [0celot161](https://www.youtube.com/@0celot161)
 - [Morf](https://www.youtube.com/@morfmitmeinung)
+
+#### Spanish
+
+- [ITHA-IATH](https://www.youtube.com/@ITHAIATH) - tem por objetivo
+  estimular, reunir e difundir pesquisas histÃ³ricas e teÃ³ricas sobre o
+  anarquismo
+- [Canal Comunismo
+  Libertario](https://www.youtube.com/@espartacusnosterest)
 
 ## Radio / Podcasts
 
@@ -407,15 +427,17 @@ Hop](https://www.youtube.com/playlist?list=PLnqEXHEAS6_RIrlegG-bKe06lEwr0WjGM),Â
 - [Everyday
   Anarchism](https://www.youtube.com/@GrahamCulbertson-tn3sp) -
   anarchist interview podcast
+- [Fiery Emma](https://rss.com/podcasts/fiery-emma/) - studying Emma
+  Goldman's life, writings, and activism with a critical lens, bringing
+  her into today's relevance without hagiography.
 - [Final Straw Radio](https://www.youtube.com/@thefinalstrawradio) - a
   weekly anarchist radio show and podcast out of Asheville, NC
-- [Freedom
-  News](https://www.youtube.com/channel/UCOCmlobISshBIjiNVVQUI1Q) - news
-  from Britain's oldest anarchist publisher
 - [From Embers](https://fromembers.libsyn.com/) - (idle)
 - [Live Like The World Is
   Dying](https://www.liveliketheworldisdying.com/) - Margaret Killjoy's
   podcast
+- [Srsly Wrong](https://srslywrong.com/) - usufructian library socialist
+  podcast creating utopian media
 - [Vancouver Co-operative Radio, CFRO, 100.5FM](https://coopradio.org/)
   Music and one-hour weekly current affairs and advocacy program\
 

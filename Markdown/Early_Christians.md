@@ -1,8 +1,8 @@
-# Early Christians
+## Overview
 
 Among the <a href="Early_Israelites" class="wikilink"
-title="Early Israelites">Early Israelites</a> and "influenced influenced
-by <a href="Essenes" class="wikilink" title="Essenian models">Essenian
+title="Early Israelites">Early Israelites</a> and "influenced by
+<a href="Essenes" class="wikilink" title="Essenian models">Essenian
 models</a>"[^1] were the Jewish communistic followers of Yeshua (ישוע).
 Translated into the Greek Iesous, then the Latin Iesus, he is commonly
 known today as Jesus.
@@ -135,7 +135,7 @@ Communities</a>
     Psychology, and Culture* (New York: Holt, Rinehart, and Winston,
     1963), 60-1.
 
-[^5]: Kautsky, *Foundations*, Book Four.
+[^5]:
 
 [^6]: Jacques Ellul, *The Ethics of Freedom*, trans. and ed. Geoffrey W.
     Bromiley (Grand Rapids: Wm. B. Eerdmans Publishing Company, 1976),
@@ -145,4 +145,4 @@ Communities</a>
 
 [^8]: Fromm, *The Dogma of Christ*.
 
-[^9]: Kautsky, *Foundations*, Book Four.
+[^9]:

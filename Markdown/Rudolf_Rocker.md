@@ -145,7 +145,7 @@ realities, he never disputes them.
 - [Anarchism and
   Anarcho-Syndicalism](https://theanarchistlibrary.org/library/rudolf-rocker-anarchism-and-anarcho-syndicalism)
 - [Anarcho-syndicalism Theory and
-  Practice](https://theanarchistlibrary.org/library/rudolf-rocker-anarchosyndicalism)
+  Practice](https://anarwiki.org/wiki/Anarcho-syndicalism:_Theory_and_Practice)
 - [Anarchy and
   Organization](https://theanarchistlibrary.org/library/rudolf-rocker-anarchy-and-organisation)
 - [Nationalism and

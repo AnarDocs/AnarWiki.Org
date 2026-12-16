@@ -1,26 +1,24 @@
 \<section begin="intro" /\>
 
-# Tcheng Yu-hsiu
+## Overview
 
-**Tcheng Yu-hsiu** (also known as **Zheng Yuxiu** or **Soumay Tcheng**,
-1891-1959) was a
+**Tcheng Yu-hsiu** (or Zheng Yuxiu or Soumay Tcheng, 1891-1959) was a
 <a href="Feminism" class="wikilink" title="feminist">feminist</a>, the
 first female
 <a href="Law" class="wikilink" title="lawyer and judge">lawyer and
 judge</a> in Chinese history and
-<a href="Anarchism" class="wikilink" title="anarchist">anarchist</a>
-<a href="List_of_Libertarian_Socialists" class="wikilink"
-title="revolutionary">revolutionary</a>.
+<a href="anarchist" class="wikilink" title="anarchist">anarchist</a>
+revolutionary.
 
 ## Life
 
 ### Early Life
 
 Tcheng was born on March 20, 1891, in Xin'an County, Guangdong,
-China.[^1] She was raised in the paternal family home in Guangdong and
-was at first home-schooled before her mother enrolled her at a formal
-school in
-<a href="Beijing" class="wikilink" title="Beijing">Beijing</a>.
+<a href="China" class="wikilink" title="China">China</a>.[^1] She was
+raised in the paternal family home in Guangdong and was at first
+home-schooled before her mother enrolled her at a formal school in
+Beijing.
 
 Her revolutionary activities began at a young age. She refused to have
 her feet bound as she saw how the traditional practice had affected her
@@ -54,11 +52,13 @@ member of a revolutionary cell, Tcheng hid bombs in her suitcases to
 transport them to Beijing with the intention of using them against
 officials working for the Manchu dynasty.[^6] Later she was involved in
 the attempted assassination of Yuan Shikai, who had taken power from Sun
-Yat-sen.[^7] She fled to France after being notified that she was wanted
-for arrest by the government for her involvement with the planned
-attacks.[^8]
+Yat-sen.[^7] She fled to
+<a href="France" class="wikilink" title="France">France</a> after being
+notified that she was wanted for arrest by the government for her
+involvement with the planned attacks.[^8]
 
-#### World War I
+#### <a href="World_War_I" class="wikilink" title="World War I">World War
+I</a>
 
 By 1914, she had established herself in Paris, where historians believe
 she met other political figures, such as her fellow party member Wang
@@ -154,8 +154,9 @@ She died of cancer in Los Angeles on December 16, 1959.[^24]
 
 ## Influences
 
-Tcheng was one of the influences who inspired Phan Bội Châu's
-development of women's rights in Vietnam.[^25]
+Tcheng was one inspirations of Phan Bội Châu's development of women's
+rights in
+<a href="Vietnam" class="wikilink" title="Vietnam">Vietnam</a>.[^25]
 
 ## References
 
@@ -200,9 +201,7 @@ title="Category:AI assisted articles">Category:AI assisted articles</a>
 [^3]: Tcheng, Soumay (November 1925). "A Girl from China", translated by
     John Van Vorst. *Good Housekeeping*, Volume 81, p. 208.
 
-[^4]: Boorman, Howard L. & Howard, Richard C. (1967). *Biographical
-    Dictionary of Republican China*, Volume 1. Columbia University
-    Press. p. 278.
+[^4]:
 
 [^5]: Adams, Jad (2014). *Women and the Vote: A World History*. Oxford
     University Press. p. 356.
@@ -217,9 +216,7 @@ title="Category:AI assisted articles">Category:AI assisted articles</a>
 [^8]: Adams, Jad (2014). *Women and the Vote: A World History*. Oxford
     University Press. p. 359.
 
-[^9]: Boorman, Howard L. & Howard, Richard C. (1967). *Biographical
-    Dictionary of Republican China*, Volume 1. Columbia University
-    Press. p. 279.
+[^9]:
 
 [^10]: Siegel, Mona L. (2020). *Peace on Our Terms: The Global Battle
     for Women's Rights After the First World War*. Columbia University
@@ -256,23 +253,17 @@ title="Category:AI assisted articles">Category:AI assisted articles</a>
     for Women's Rights After the First World War*. Columbia University
     Press. p. 181.
 
-[^19]: Siegel, Mona L. (2020). *Peace on Our Terms: The Global Battle
-    for Women's Rights After the First World War*. Columbia University
-    Press. p. 181.
+[^19]:
 
 [^20]: Tcheng, Soumay (1943). *My Revolutionary Years*. Charles
     Scribner's. p. 123.
 
-[^21]: Boorman, Howard L. & Howard, Richard C. (1967). *Biographical
-    Dictionary of Republican China*, Volume 1. Columbia University
-    Press. p. 179.
+[^21]:
 
 [^22]: Adams, Jad (2014). *Women and the Vote: A World History*. Oxford
     University Press. p. 364.
 
-[^23]: Boorman, Howard L. & Howard, Richard C. (1967). *Biographical
-    Dictionary of Republican China*, Volume 1. Columbia University
-    Press. p. 278.
+[^23]:
 
 [^24]: Boorman, Howard L. & Howard, Richard C. (1967). *Biographical
     Dictionary of Republican China*, Volume 1.
