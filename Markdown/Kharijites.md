@@ -1,3 +1,5 @@
+# Overview
+
 Currents of the Islamic sect of the Kharijites have historically opposed
 state rule, leading people to compare them to anarchists. For example,
 Patricia Crone included the Kharijite subsect of the Najdiyya in a *Past

@@ -41,6 +41,8 @@ store-owners."[^7]
 On 18 August, the police attacked a Nation of Islam temple, signaling "a
 bloody end to the rebellion."[^8]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

@@ -52,6 +52,8 @@ Yayoi Period (300 B.C.E.-300 C.E.), as migrants brought new cultures and
 agricultural techniques from the south, and became patriarchal in the
 subsequent Kofun Period began (300–710 C.E.).[^7]
 
+## References
+
 <references/>
 
 [^1]: James C. Scott, ''Against the Grain: A Deep History of the

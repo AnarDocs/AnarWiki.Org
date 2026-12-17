@@ -57,6 +57,8 @@ philosophy:
 > endeavor against anything that is not human. Against the whole planet
 > earth."[^3]
 
+## References
+
 <references/>
 
 [^1]: Michael Loadenthal, *The Politics of the Attack: A Discourse of

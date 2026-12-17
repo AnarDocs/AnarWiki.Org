@@ -266,8 +266,8 @@ title="Category:Concepts">Category:Concepts</a>
 title="Category:Political Theory">Category:Political Theory</a>
 <a href="Category:Anti-Fascism" class="wikilink"
 title="Category:Anti-Fascism">Category:Anti-Fascism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Ince, Anthony (2023). "'Fishhook populism'? From the liberal
     centre to the far right and back again". Space and Polity. 27(3):

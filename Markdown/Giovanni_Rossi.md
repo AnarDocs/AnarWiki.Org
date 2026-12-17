@@ -1,3 +1,5 @@
+# Overview
+
 Giovanni Rossi (January 11, 1856 - 9 January 1943) was a Italian
 anarchist who founded the two cooperative communities of
 <a href="Cittadella_cooperative_community" class="wikilink"
@@ -116,6 +118,10 @@ Events.\]
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

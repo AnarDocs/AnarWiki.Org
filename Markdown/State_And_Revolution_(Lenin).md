@@ -347,8 +347,8 @@ title="Category:Marxist Leninism">Category:Marxist Leninism</a>
 title="Category:Controversial Concepts">Category:Controversial
 Concepts</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Controversial_Publications" class="wikilink"
 title="Category:Controversial Publications">Category:Controversial
 Publications</a>

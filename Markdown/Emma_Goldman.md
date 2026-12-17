@@ -1042,8 +1042,6 @@ anarchists</a> <a href="Category:Russian_anarchists" class="wikilink"
 title="Category:Russian anarchists">Category:Russian anarchists</a>
 <a href="Category:Non-monogamous" class="wikilink"
 title="Category:Non-monogamous">Category:Non-monogamous</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: University of Illinois at Chicago, ['Biography of Emma
     Goldman'](http://www.uic.edu/depts/lib/specialcoll/services/rjd/findingaids/EGoldmanb.html),

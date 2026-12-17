@@ -1,3 +1,5 @@
+# Overview
+
 Condemned as heretics by Jewish authorities, the Karaite branch of
 Judaism rejected rabbinical rule and rejected the Talmud. In the eighth
 century CE, 'Anan b. David left the Babylonian rabbinical profession and

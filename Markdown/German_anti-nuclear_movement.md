@@ -91,6 +91,8 @@ cocktails. They pushed through police and arrived at the innermost fence
 around the site. Police came down from helicopters and cleared the site
 by using massive amounts of tear gas.[^10]
 
+## References
+
 <references/>
 
 [^1]: Klein, Naomi, *This Changes Everything: Capitalism vs the Climate*

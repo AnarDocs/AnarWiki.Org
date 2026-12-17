@@ -2,12 +2,6 @@
 
 # The Cherokee Tribe
 
-<figure>
-<img src="Cherokee_beadwork_sampler_1840_ohs.jpg"
-title="Cherokee_beadwork_sampler_1840_ohs.jpg" />
-<figcaption>Cherokee_beadwork_sampler_1840_ohs.jpg</figcaption>
-</figure>
-
 The Cherokees are an Indigenous nation that traditionally had a
 gender-egalitarian, stateless, and communist society. Their ancestral
 territory stretches through southern Appalachia, in what is now called
@@ -167,8 +161,6 @@ Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 <a href="Category:Matriarchy" class="wikilink"
 title="Category:Matriarchy">Category:Matriarchy</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Theda Perdue and Michael D. Green, *The Cherokee Nation and the
     Trail of Tears* (New York: Penguin Books, 2007), xiii, 8-9.

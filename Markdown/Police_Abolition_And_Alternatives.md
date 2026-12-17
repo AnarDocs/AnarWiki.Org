@@ -1,3 +1,5 @@
+# Overview
+
 > "Find out just what any people will quietly submit to and you have
 > found out the exact measure of injustice and wrong which will be
 > imposed upon them, and these will continue till they are resisted with
@@ -302,8 +304,8 @@ question is whether we have the courage to use them.
   in the United States, Joe Macaré, Maya Schenwar, and Alana Yu-lan
   Price](https://theanarchistlibrary.org/library/joe-macare-maya-schenwar-and-alana-yu-lan-price-who-do-you-serve-who-do-you-protect)
 
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Justice" class="wikilink"
 title="Category:Justice">Category:Justice</a>
 

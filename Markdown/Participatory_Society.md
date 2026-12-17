@@ -300,8 +300,8 @@ title="Category:Economics">Category:Economics</a>
 title="Category:Anarchist Economics">Category:Anarchist Economics</a>
 <a href="Category:Alternative_Economics" class="wikilink"
 title="Category:Alternative Economics">Category:Alternative
-Economics</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Economics</a> <a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Michael Albert, *Realizing Hope: Life Beyond Capitalism* (London:
     Zed Books, 2006), 35.

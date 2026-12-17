@@ -1,3 +1,5 @@
+# Overview
+
 **Patrick Joseph Read**(1899 - 1947) was an
 <a href="Anarchism" class="wikilink" title="anarchist">anarchist</a>,
 <a href="Military" class="wikilink" title="soldier">soldier</a>,
@@ -84,6 +86,8 @@ Worker, and died at age 48 on the 16th of November, 1947 after a
 cerebral hemorrhage.[^5]
 
 ## References
+
+<references/>
 
 <a href="Category:UK" class="wikilink"
 title="Category:UK">Category:UK</a>

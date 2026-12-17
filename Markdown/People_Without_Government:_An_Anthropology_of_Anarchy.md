@@ -265,5 +265,5 @@ title="Category:Books">Category:Books</a>
 title="Category:Anthropology">Category:Anthropology</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>

@@ -2,11 +2,6 @@
 
 # The Canela People
 
-<figure>
-<img src="Familienleben.jpg" title="Familienleben.jpg" />
-<figcaption>Familienleben.jpg</figcaption>
-</figure>
-
 The Canela people, in what's now "Maranhão, Brazil," traditionally
 relied on a mix of gathering, hunting and gardening. Anthropologists
 William Crocker and Jean Crocker describe their society as "relatively
@@ -89,8 +84,6 @@ Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 <a href="Category:Matriarchy" class="wikilink"
 title="Category:Matriarchy">Category:Matriarchy</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: William Crocker and Jean Crocker, *The Canela: Kinship, Ritual,
     and Sex in an Amazonian Tribe* (Nelson: Wadsworth/Thomson Learning,

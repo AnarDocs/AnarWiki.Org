@@ -1,7 +1,10 @@
-\<section begin="intro" /\> **Kurt Vonnegut** (11 November 1922 – 11
-April 2007) was an American novelist and essayist known for his
-satirical, darkly comic fiction, including
-*<a href="Slaughterhouse-Five" class="wikilink"
+\<section begin="intro" /\>
+
+# Overview
+
+**Kurt Vonnegut** (11 November 1922 – 11 April 2007) was an American
+novelist and essayist known for his satirical, darkly comic fiction,
+including *<a href="Slaughterhouse-Five" class="wikilink"
 title="Slaughterhouse-Five">Slaughterhouse-Five</a>*,
 *<a href="Cat&#39;s_Cradle" class="wikilink"
 title="Cat&#39;s Cradle">Cat's Cradle</a>* and
@@ -182,8 +185,6 @@ affected.
 title="Category:Anarchists">Category:Anarchists</a>
 <a href="Category:Notable_Anarchists" class="wikilink"
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Kurt Vonnegut, Wikipedia, retrieved 2026.
 

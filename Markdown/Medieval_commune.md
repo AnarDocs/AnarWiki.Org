@@ -2,12 +2,6 @@
 
 ## Overview
 
-<figure>
-<img src="280px-San_Gimignano_(1).jpg"
-title="280px-San_Gimignano_(1).jpg" />
-<figcaption>280px-San_Gimignano_(1).jpg</figcaption>
-</figure>
-
 Between the tenth and thirteenth centuries throughout western Europe,
 especially in Italy, merchants, artisans and professionals established
 communes with their own autonomous governments. Members of the commune
@@ -366,8 +360,7 @@ Without Government: An Anthropology of Anarchy</a>
 title="Category:Communes">Category:Communes</a>
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
-Communities</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Communities</a>
 
 [^1]: Janet Biehl,
     <a href="The_Politics_of_Social_Ecology:_Libertarian_Municipalism"

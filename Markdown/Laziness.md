@@ -214,8 +214,6 @@ free-riding and social collapse. Anarchist theorists respond that:
 Source: Adapted from [What About The
 Lazy?](https://peacefulrevolutionary.substack.com/p/what-about-the-lazy)
 
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 <a href="Category:FAQ" class="wikilink"
 title="Category:FAQ">Category:FAQ</a>
 <a href="Category:Introduction" class="wikilink"

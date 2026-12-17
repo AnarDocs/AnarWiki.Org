@@ -29,6 +29,10 @@ to ignore his manual wheelchair as he shot across busy roads.
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
 
+## References
+
+<references/>
+
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>
 <a href="Category:Journalists" class="wikilink"

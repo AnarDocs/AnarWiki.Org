@@ -1,3 +1,5 @@
+# Overview
+
 **Carles Fontseré** (1916
 <a href="March_9" class="wikilink" title="March 9">March 9</a> — 2007)
 was one of the important Catalan anarchist poster artists of the
@@ -24,6 +26,10 @@ researched accounts of his Civil War & exile experience.
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

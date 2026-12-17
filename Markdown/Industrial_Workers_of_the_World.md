@@ -533,8 +533,8 @@ Self-Management</a>
 title="Category:Anarcho-Syndicalism">Category:Anarcho-Syndicalism</a>
 <a href="Category:Syndicalism" class="wikilink"
 title="Category:Syndicalism">Category:Syndicalism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Feature" class="wikilink"
 title="Category:Feature">Category:Feature</a>
 <a href="Category:Organizations" class="wikilink"

@@ -1,12 +1,15 @@
-\<section begin="intro" /\> **Sophie Scott-Brown** is an English
-intellectual historian and philosopher whose work centres on the history
-of British anarchism, post-war left politics and the practice of
-intellectual biography.[^1] She is a self-described anarchist whose
-scholarship and public commentary argue that anarchism has shaped
-political life more deeply than is generally recognised, and that its
-insights remain directly applicable to contemporary democratic societies
-rather than confined to historical movements or subcultures.[^2]
-\<section end="intro" /\>
+\<section begin="intro" /\>
+
+# Overview
+
+**Sophie Scott-Brown** is an English intellectual historian and
+philosopher whose work centres on the history of British anarchism,
+post-war left politics and the practice of intellectual biography.[^1]
+She is a self-described anarchist whose scholarship and public
+commentary argue that anarchism has shaped political life more deeply
+than is generally recognised, and that its insights remain directly
+applicable to contemporary democratic societies rather than confined to
+historical movements or subcultures.[^2] \<section end="intro" /\>
 
 ## Academic Career
 

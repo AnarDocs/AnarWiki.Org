@@ -1,9 +1,4 @@
-<figure>
-<img
-src="PeiligangCulture-RedPotWithTwoEars-ShanghaiMuseum-May27-08.jpg"
-title="PeiligangCulture-RedPotWithTwoEars-ShanghaiMuseum-May27-08.jpg" />
-<figcaption>PeiligangCulture-RedPotWithTwoEars-ShanghaiMuseum-May27-08.jpg</figcaption>
-</figure>
+# Overview
 
 In China's Henan province, there are about 100 known sites from the
 ancient Peiligang culture from about 7000 to 5000 BCE. Their arrangement

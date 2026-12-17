@@ -1,11 +1,15 @@
-\<section begin="intro" /\> **Benjamin Zephaniah** (15 April 1958 – 7
-December 2023) was an English dub poet, novelist, playwright, actor and
-musician, and a self-identified anarchist whose politics grew directly
-out of his own experience of racism and police violence rather than from
-formal political theory.[^1] Asked in a 2018 interview why reform had
-failed to change the institutions he had spent his career fighting, he
-answered simply: reforming does nothing, that's why I'm an
-anarchist.[^2] \<section end="intro" /\>
+\<section begin="intro" /\>
+
+# Overview
+
+**Benjamin Zephaniah** (15 April 1958 – 7 December 2023) was an English
+dub poet, novelist, playwright, actor and musician, and a
+self-identified anarchist whose politics grew directly out of his own
+experience of racism and police violence rather than from formal
+political theory.[^1] Asked in a 2018 interview why reform had failed to
+change the institutions he had spent his career fighting, he answered
+simply: reforming does nothing, that's why I'm an anarchist.[^2]
+\<section end="intro" /\>
 
 ## Family
 
@@ -152,8 +156,6 @@ title="Category:Anarchists">Category:Anarchists</a>
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
 <a href="Category:Poets" class="wikilink"
 title="Category:Poets">Category:Poets</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Benjamin Zephaniah, Wikipedia, retrieved 2026.
 

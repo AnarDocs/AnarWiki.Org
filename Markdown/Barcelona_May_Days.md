@@ -43,6 +43,8 @@ socialists Ture Nerman and August Spångberg were also present in
 Barcelona, and they both write about their experiences in their
 autobiographies.== References ==
 
+## References
+
 <references/>
 
 ## External links

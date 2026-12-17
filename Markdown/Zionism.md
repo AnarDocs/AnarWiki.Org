@@ -1,5 +1,6 @@
 ## Overview
 
+![](Palestine_with_the_Hauran_and_the_adjacent_districts,_William_Hughes_1843.jpg "Palestine_with_the_Hauran_and_the_adjacent_districts,_William_Hughes_1843.jpg")
 **Zionism** or **Jewish Nationalism** is a political ideology which says
 that <a href="Judaism" class="wikilink" title="Jewish people">Jewish
 people</a> have a right to a nation in part of or all of the holy land
@@ -242,5 +243,5 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 title="Category:Ideologies">Category:Ideologies</a>
 <a href="Category:Zionism" class="wikilink"
 title="Category:Zionism">Category:Zionism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>

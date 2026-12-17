@@ -224,8 +224,7 @@ Societies</a> <a href="Category:20th_Century" class="wikilink"
 title="Category:20th Century">Category:20th Century</a>
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
-Communities</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Communities</a>
 
 [^1]: Bosteels, Bruno (2014). "The Mexican Commune". In Shannon Brincat
     (ed.). Communism in the 21st Century. Vol. 2. pp. 161–189

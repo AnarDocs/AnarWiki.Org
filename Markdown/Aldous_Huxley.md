@@ -1,6 +1,9 @@
-\<section begin="intro" /\> **Aldous Huxley** (26 July 1894 – 22
-November 1963) was an English novelist, essayist and pacifist best known
-for the dystopian novel
+\<section begin="intro" /\>
+
+# Overview
+
+**Aldous Huxley** (26 July 1894 – 22 November 1963) was an English
+novelist, essayist and pacifist best known for the dystopian novel
 *<a href="Brave_New_World" class="wikilink" title="Brave New World">Brave
 New World</a>* (1932) and, at the end of his life, for the utopian novel
 *<a href="Island" class="wikilink" title="Island">Island</a>* (1962), a
@@ -234,8 +237,6 @@ most anarchist readers have found impossible simply to set aside.
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Aldous Huxley, Wikipedia, retrieved 2026.
 

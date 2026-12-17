@@ -314,6 +314,8 @@ is no evidence that Minoan Civilization engaged in war with other
 societies. There is limited evidence of fighting occurring between
 citizens, but this was likely for sports and festivals.[^43]
 
+## References
+
 <references/>
 
 <a href="Category:Societies" class="wikilink"
@@ -342,8 +344,8 @@ title="Category:Europe">Category:Europe</a>
 title="Category:Before Common Era">Category:Before Common Era</a>
 <a href="Category:Matriarchy" class="wikilink"
 title="Category:Matriarchy">Category:Matriarchy</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: <a href="Wikipedia" class="wikilink" title="Wikipedia">Wikipedia</a> -
     <https://en.wikipedia.org/wiki/Minoan_civilization>

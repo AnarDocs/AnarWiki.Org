@@ -1,3 +1,5 @@
+# Overview
+
 **Ludovic Masse** (1900
 <a href="January_7" class="wikilink" title="January 7">January 7</a>
 (Roussillon,
@@ -22,6 +24,10 @@ vigneronnes revolts) (1945), and many others such as Le mas des Oubells
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

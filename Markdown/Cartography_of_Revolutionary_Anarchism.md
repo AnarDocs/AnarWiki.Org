@@ -228,8 +228,8 @@ title="Category:Anarchist books">Category:Anarchist books</a>
 title="Category:Books">Category:Books</a>
 <a href="Category:Controversial_Publications" class="wikilink"
 title="Category:Controversial Publications">Category:Controversial
-Publications</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Publications</a> <a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: [About Schmidt: How a White Nationalist Seduced Anarchists Around
     the World (Chapter

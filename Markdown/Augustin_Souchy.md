@@ -1,5 +1,6 @@
-![](Souchyphoto.jpg "Souchyphoto.jpg") **Augustin Souchy** (August 28,
-1892— January 1, 1984) was a German
+# Overview
+
+**Augustin Souchy** (August 28, 1892— January 1, 1984) was a German
 <a href="Anarchism" class="wikilink" title="anarchist">anarchist</a>,
 antimilitarist, and journalist.
 
@@ -111,6 +112,10 @@ grave, his body was donated to science.
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

@@ -4,6 +4,8 @@ title="024.Jacob_Wrestles_with_the_Angel.jpg" />
 <figcaption>024.Jacob_Wrestles_with_the_Angel.jpg</figcaption>
 </figure>
 
+# Overview
+
 Rebelling against bureaucratic city-states, early Israelites established
 a tribal, pastoral society that, while patriarchal and theologically
 repressive, resisted statehood for about three hundred years until they
@@ -179,8 +181,8 @@ rulers, in short for all authority."[^22]
 
 <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Laurel A. Dyksta, *Set Them Free: The Other Side of Exodus*
     (Maryknoll, New York: Orbis Books, 2002), 8.

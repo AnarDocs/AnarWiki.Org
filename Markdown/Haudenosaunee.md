@@ -1,13 +1,5 @@
 \<section begin="intro" /\>
 
-# Haudenosaunee Iriquois Confederacy
-
-<figure>
-<img src="Flag_of_the_Iroquois_Confederacy.svg.png"
-title="Flag_of_the_Iroquois_Confederacy.svg.png" />
-<figcaption>Flag_of_the_Iroquois_Confederacy.svg.png</figcaption>
-</figure>
-
 <figure>
 <img src="Atotarhoreceivingtwomohawkchieftains.png"
 title="Atotarhoreceivingtwomohawkchieftains.png" />

@@ -1,3 +1,5 @@
+# Overview
+
 **Jean Grave** (died 1939
 <a href="December_8" class="wikilink" title="December 8">December 8</a>
 in <a href="France" class="wikilink" title="France">France</a>) was an
@@ -22,6 +24,10 @@ WWI), Jean Grave incurred the wrath of antiwar anarchists.
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

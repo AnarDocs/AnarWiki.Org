@@ -1,3 +1,5 @@
+# Overview
+
 **Ono Tozaburo** (1903 - 1996) was an
 <a href="Anarchism" class="wikilink" title="anarchist">anarchist</a>,
 <a href="Poetry" class="wikilink" title="poet">poet</a> and school
@@ -39,6 +41,8 @@ running courses on novels, poetry and children's literature, he also
 took a role in the anti-war movements of Japan.[^1]
 
 ## References
+
+<references/>
 
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>

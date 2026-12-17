@@ -1,3 +1,5 @@
+# Overview
+
 ***The Anarchist Library*** is an online anarchist library and archive
 founded around 2007 by Aragorn!, Marco and other anarchists. The project
 is donation driven, volunteer run and no element of the site is
@@ -116,8 +118,8 @@ of addressing them often falls on under-resourced communities.[^47]
   (PDF), Bloomsbury Academic, ISBN
   [978-1-4411-7212-9](https://en.wikipedia.org/wiki/Special:BookSources/978-1-4411-7212-9)*
 
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: ["The Anarchist Library talk at 2020 London Anarchist
     Bookfair"](https://bookshelf.theanarchistlibrary.org/library/librarian-the-anarchist-library-talk-at-2020-london-anarchist-bookfair-en)

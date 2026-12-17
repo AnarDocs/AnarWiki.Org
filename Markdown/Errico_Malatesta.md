@@ -301,8 +301,7 @@ title="Category:Anarcho-Communists">Category:Anarcho-Communists</a>
 title="Category:Italian anarchists">Category:Italian anarchists</a>
 <a href="Category:Libertarian_Socialism" class="wikilink"
 title="Category:Libertarian Socialism">Category:Libertarian
-Socialism</a> <a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
+Socialism</a>
 
 [^1]: Guérin, Daniel. *No Gods, No Masters*, Volume 1–4. AK Press, 2005.
     p. 349

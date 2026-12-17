@@ -2,6 +2,13 @@
 
 # Golden Rule and Platinum Rule
 
+<figure>
+<img
+src="Golden_rule_sign_-_DPLA_-_49f451158847e00398bdb30ef4bf667f.jpg"
+title="Golden_rule_sign_-_DPLA_-_49f451158847e00398bdb30ef4bf667f.jpg" />
+<figcaption>Golden_rule_sign_-_DPLA_-_49f451158847e00398bdb30ef4bf667f.jpg</figcaption>
+</figure>
+
 The **Golden Rule** and **Platinum Rule** represent two related but
 distinct ethical principles that have significant implications for
 <a href="anarchism" class="wikilink" title="anarchist">anarchist</a>

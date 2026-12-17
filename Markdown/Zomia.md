@@ -247,8 +247,6 @@ title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 title="Category:Current Anarchist Societies">Category:Current Anarchist
 Societies</a> <a href="Category:Anarchist_Societies" class="wikilink"
 title="Category:Anarchist Societies">Category:Anarchist Societies</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: James C. Scott, *The Art of Not Being Governed: An Anarchist
     History of Upland Southeast Asia* (New Haven: Yale University Press,

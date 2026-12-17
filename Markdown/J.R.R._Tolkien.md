@@ -1,6 +1,9 @@
-\<section begin="intro" /\> **J. R. R. Tolkien** (3 January 1892 – 2
-September 1973) was an English writer, philologist and Oxford academic
-best known as the author of
+\<section begin="intro" /\>
+
+# Overview
+
+**J. R. R. Tolkien** (3 January 1892 – 2 September 1973) was an English
+writer, philologist and Oxford academic best known as the author of
 *<a href="The_Hobbit" class="wikilink" title="The Hobbit">The Hobbit</a>*
 (1937) and *<a href="The_Lord_of_the_Rings" class="wikilink"
 title="The Lord of the Rings">The Lord of the Rings</a>*
@@ -173,8 +176,6 @@ title="Category:Anarchists">Category:Anarchists</a>
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
 <a href="Category:Poets" class="wikilink"
 title="Category:Poets">Category:Poets</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: J. R. R. Tolkien, Wikipedia, retrieved 2026.
 

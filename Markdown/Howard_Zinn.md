@@ -198,8 +198,6 @@ revolution.
 title="Category:Anarchists">Category:Anarchists</a>
 <a href="Category:Notable_Anarchists" class="wikilink"
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Howard Zinn, Wikipedia, retrieved 2026.
 

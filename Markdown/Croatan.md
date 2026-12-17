@@ -1,11 +1,5 @@
 # Croatan
 
-<figure>
-<img src="North_carolina_algonkin-dorf.jpg"
-title="North_carolina_algonkin-dorf.jpg" />
-<figcaption>North_carolina_algonkin-dorf.jpg</figcaption>
-</figure>
-
 The **Croatan** were an indigenous people in what is now called "North
 Carolina" who may have once been a part of the
 <a href="Roanoke" class="wikilink" title="Roanoke">Roanoke</a> people.

@@ -769,8 +769,8 @@ title="Category:Anarcha-Feminism">Category:Anarcha-Feminism</a>
 title="Category:Queer Anarchism">Category:Queer Anarchism</a>
 <a href="Category:Non-monogamous" class="wikilink"
 title="Category:Non-monogamous">Category:Non-monogamous</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Concepts" class="wikilink"
 title="Category:Concepts">Category:Concepts</a>
 <a href="Category:Controversial_Concepts" class="wikilink"

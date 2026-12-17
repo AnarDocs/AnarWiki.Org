@@ -188,6 +188,8 @@ say, the Russian Revolution"[^2]:
 > utopia. But we already knew that. The question is why we never noticed
 > our victories.[^3]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

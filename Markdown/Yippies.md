@@ -40,6 +40,8 @@ themselves the Zippies. Gathered in Miami to protest the Democratic and
 Republican Party conventions, the Zippies made a point to visit
 Hoffman's hotel and throw him in the pool.[^7]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

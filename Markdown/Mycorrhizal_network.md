@@ -34,6 +34,8 @@ for example, spend at least some of their youth taking from the network
 without giving anything back. About ten percent of plant species behave
 this way their whole lives.[^4]
 
+## References
+
 <references/>
 
 [^1]: Ferris Jabr, "The Social Life of Forests," *New York Times*, 2

@@ -1,10 +1,6 @@
 \<section begin="intro" /\>
 
-# El Alto Neighbourhood Councils (FEJUVE)
-
 ## History
-
-### Origins
 
 Over a million people[^1] live in the Bolivian city of
 <a href="El_Alto" class="wikilink" title="El Alto">El Alto</a>, mostly
@@ -370,8 +366,6 @@ title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 title="Category:21st Century">Category:21st Century</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: William Neuman, "A Colorful Bolivian Bastion, Floating Above it
     All", *New York Times*, 13 May 2013,

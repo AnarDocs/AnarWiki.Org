@@ -85,8 +85,6 @@ title="Category:Utopian Fiction">Category:Utopian Fiction</a>
 title="Category:Anarchist Fiction">Category:Anarchist Fiction</a>
 <a href="Category:Anarchist_Utopias" class="wikilink"
 title="Category:Anarchist Utopias">Category:Anarchist Utopias</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
 Communities</a>

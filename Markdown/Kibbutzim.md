@@ -1,7 +1,9 @@
 <figure>
-<img src="Livingrevolution.jpg" title="Livingrevolution.jpg" />
-<figcaption>Livingrevolution.jpg</figcaption>
+<img src="Kfar_Masaryk_6699.JPG" title="Kfar_Masaryk_6699.JPG" />
+<figcaption>Kfar_Masaryk_6699.JPG</figcaption>
 </figure>
+
+# Overview
 
 Starting in the early 20th century, Jewish settlers in Palestine
 established horizontally-managed communities called kibbutzim. The Romni
@@ -409,8 +411,8 @@ the territories captured by Israel in the June War of 1967."[^44]
 
 <references/>
 
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: James Horrox, *A Living Revolution: Anarchism in the Kibbutz
     Movement* (Oakland: AK Press, 2009), 62-3.

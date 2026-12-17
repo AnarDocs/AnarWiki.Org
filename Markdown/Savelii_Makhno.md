@@ -1,5 +1,12 @@
 # Savelii Makhno
 
+<figure>
+<img
+src="Etat_major_de_l&#39;armée_insurrectionnelle_Victor_Belach,_Galina_Andreievna,_Makhno_et_ses_deux_frères_Savelli_et_Grigori.jpg"
+title="Etat_major_de_l&#39;armée_insurrectionnelle_Victor_Belach,_Galina_Andreievna,_Makhno_et_ses_deux_frères_Savelli_et_Grigori.jpg" />
+<figcaption>Etat_major_de_l'armée_insurrectionnelle_Victor_Belach,_Galina_Andreievna,_Makhno_et_ses_deux_frères_Savelli_et_Grigori.jpg</figcaption>
+</figure>
+
 **Savelii Ivanovych Makhno** (nicknamed Savva; 1872 – 21 February 1920)
 was a Ukrainian anarcho-communist, member of the
 <a href="Makhnovshchina" class="wikilink"

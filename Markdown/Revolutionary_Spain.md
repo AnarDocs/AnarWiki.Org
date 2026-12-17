@@ -1,5 +1,9 @@
-\<section begin="intro" /\> **Revolutionary Spain** was the period
-during the <a href="Spanish_Civil_War" class="wikilink"
+\<section begin="intro" /\>
+
+# Overview
+
+**Revolutionary Spain** was the period during the
+<a href="Spanish_Civil_War" class="wikilink"
 title="Spanish Civil War">Spanish Civil War</a> when much of eastern
 <a href="Spain" class="wikilink" title="Spain">Spain</a> began
 experimenting with
@@ -422,8 +426,8 @@ title="Category:Spain">Category:Spain</a>
 title="Category:Anarchist Societies">Category:Anarchist Societies</a>
 <a href="Category:Past_Anarchist_Societies" class="wikilink"
 title="Category:Past Anarchist Societies">Category:Past Anarchist
-Societies</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Societies</a> <a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:20th_Century" class="wikilink"
 title="Category:20th Century">Category:20th Century</a>
 <a href="Category:Anarcho-Syndicalism" class="wikilink"

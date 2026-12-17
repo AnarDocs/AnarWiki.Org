@@ -1,3 +1,5 @@
+# Overview
+
 **Peter Gelderloos** (born 1982) is an
 <a href="Anarchism" class="wikilink" title="anarchist">anarchist</a>
 philosopher and historian.
@@ -34,6 +36,10 @@ Harrisonburg, Virginia, but dropped out without completing a degree.
 - 2007: <a href="Fascists_are_Tools_of_the_State" class="wikilink"
   title="Fascists are Tools of the State">Fascists are Tools of the
   State</a>
+
+## References
+
+<references/>
 
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>

@@ -15,6 +15,8 @@ title="Anarchy in Action">Anarchy in Action</a>:
 > own efforts. And why not? The result is neither poverty nor chaos.
 > [^1]
 
+## References
+
 <references/>
 
 <a href="Category:Europe" class="wikilink"

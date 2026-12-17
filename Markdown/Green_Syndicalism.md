@@ -44,6 +44,8 @@ workers refuse to make the stuff, it is only when the loggers refuse to
 cut the ancient trees, that we can ever hope for real and lasting
 change."[^4]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

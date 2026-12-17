@@ -331,8 +331,6 @@ title="Category:Before Common Era">Category:Before Common Era</a>
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: A. Nigel Goring-Morris and Anna Belfer-Cohen, "Neolithization
     Processes in the Levant: The Outer Envelope", Current Anthropology,

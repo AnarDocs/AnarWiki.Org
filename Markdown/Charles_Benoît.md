@@ -1,3 +1,5 @@
+# Overview
+
 **Charles Benoît** (died 1950
 <a href="March_19" class="wikilink" title="March 19">March 19</a> in
 Paris, <a href="France" class="wikilink" title="France">France</a>) was
@@ -26,6 +28,10 @@ who fled in 1913 to Morocco with Ernst Jünger?)
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

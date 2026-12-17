@@ -1,3 +1,5 @@
+# Overview
+
 The **British Miners' Strike of 1972** was a nationwide (although not
 <a href="General_Strike" class="wikilink" title="general">general</a>)
 <a href="List_of_Strikes" class="wikilink" title="strike">strike</a> by
@@ -98,5 +100,5 @@ title="Category:Europe">Category:Europe</a>
 title="Category:UK">Category:UK</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>

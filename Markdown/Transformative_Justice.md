@@ -232,8 +232,8 @@ title="Category:Prison Abolition">Category:Prison Abolition</a>
 title="Category:Anti-Authoritarianism">Category:Anti-Authoritarianism</a>
 <a href="Category:Social_Movements" class="wikilink"
 title="Category:Social Movements">Category:Social Movements</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Cossman, Brenda. "Regulating Reparatively". In *The New Sex Wars*,
     163-196. New York: New York University Press, 2021.

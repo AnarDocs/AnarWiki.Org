@@ -1,3 +1,5 @@
+# Overview
+
 **Eliezer Herszauge** (Yiddish אליעזר הירשאַוגע, English Eliezer
 Hirschauge), pseud. *'Goral*, born 1911 in Warsaw, died May 8 1954 in
 Tel Aviv e) - Polish and Jewish <a href="anarchism" class="wikilink"

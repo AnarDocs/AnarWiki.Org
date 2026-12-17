@@ -1,8 +1,4 @@
-<figure>
-<img src="Levellers_declaration_and_standard.gif"
-title="Levellers_declaration_and_standard.gif" />
-<figcaption>Levellers_declaration_and_standard.gif</figcaption>
-</figure>
+# Overview
 
 The
 <a href="Wikipedia:Diggers" class="wikilink" title="Diggers">Diggers</a>

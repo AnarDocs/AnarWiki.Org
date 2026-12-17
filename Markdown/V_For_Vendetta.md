@@ -314,8 +314,8 @@ title="Category:Anarchist Fiction">Category:Anarchist Fiction</a>
 title="Category:Anarchist books">Category:Anarchist books</a>
 <a href="Category:Movies_Featuring_Anarchists" class="wikilink"
 title="Category:Movies Featuring Anarchists">Category:Movies Featuring
-Anarchists</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Anarchists</a> <a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Shantz, Jeff. *Specters of Anarchy: Literature and the Anarchist
     Imagination*. Algora Publishing, 2015, p. 223.

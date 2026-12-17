@@ -135,8 +135,8 @@ title="Category:Anarchist Concepts">Category:Anarchist Concepts</a>
 title="Category:Concepts">Category:Concepts</a>
 <a href="Category:Wikipedia" class="wikilink"
 title="Category:Wikipedia">Category:Wikipedia</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Critiques_of_Capitalism" class="wikilink"
 title="Category:Critiques of Capitalism">Category:Critiques of
 Capitalism</a> <a href="Category:Property" class="wikilink"

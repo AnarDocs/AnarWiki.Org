@@ -1,8 +1,4 @@
-<figure>
-<img src="Lucia_Sanchez_Saornil.jpg"
-title="Lucia_Sanchez_Saornil.jpg" />
-<figcaption>Lucia_Sanchez_Saornil.jpg</figcaption>
-</figure>
+# Overview
 
 **Lucía Sánchez Saornil** (born
 <a href="December_13" class="wikilink" title="December 13">December
@@ -101,6 +97,8 @@ Lucía's tombstone epitaph reads, "But is it true that hope has died?"
 - Mujeres Libres Anthem
 
 ## References
+
+<references/>
 
 - Ackelsberg, Martha A. Free Women of Spain: Anarchism and the Struggle
   for the Emancipation of Women. Bloomington, IN: Indiana University

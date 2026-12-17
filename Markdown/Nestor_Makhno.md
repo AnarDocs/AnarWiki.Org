@@ -243,6 +243,10 @@ merely alludes to him. Also note that these cannot be unscripted
 responses, due to the nature of pause-and-respond type videos being
 inherently kinda dishonest
 
+## References
+
+<references/>
+
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
 <a href="Category:Ukrainian_anarchists" class="wikilink"
@@ -251,5 +255,3 @@ title="Category:Ukrainian anarchists">Category:Ukrainian anarchists</a>
 title="Category:Anarchists">Category:Anarchists</a>
 <a href="Category:Black_Army_(Ukraine)" class="wikilink"
 title="Category:Black Army (Ukraine)">Category:Black Army (Ukraine)</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>

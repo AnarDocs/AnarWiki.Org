@@ -41,6 +41,8 @@ title="Anarchy in Action">Anarchy in Action</a>:
 > > ideas popped up for joint projects. By the time a fresh supply of
 > > lumber arrived a community had been born.[^2]
 
+## References
+
 <references/>
 
 [^1]: Chris Steller. "When ‘The Yard’ was Minnesota’s most radical

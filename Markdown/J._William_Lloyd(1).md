@@ -1,3 +1,5 @@
+# Overview
+
 **J. William Lloyd** (June 4, 1857 – October 23, 1940) was an American
 <a href="Individualist_anarchism" class="wikilink"
 title="individualist anarchist">individualist anarchist</a>, mystic and

@@ -441,8 +441,6 @@ title="Category:Anti-Capitalism">Category:Anti-Capitalism</a>
 title="Category:United States">Category:United States</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Joel Olson, "Between infoshops and insurrection: US anarchism,
     movement building, and the racial order."

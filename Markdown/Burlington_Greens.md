@@ -83,6 +83,8 @@ social victories in the coming years.
 > minorities. Burlington has won numerous accolades for its social and
 > ecological liveliness...[^7]
 
+## References
+
 <references/>
 
 [^1]: Janet Biehl, *Ecology or Catastrophe: The Life of Murray Bookchin*

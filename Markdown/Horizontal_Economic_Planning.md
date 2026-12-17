@@ -1,3 +1,5 @@
+# Overview
+
 **Horizontal Economic Planning** or **Decentralized Economic Planning**
 is is a type of economy in which the investment and allocation of
 resources and goods is done accordingly to an economy-wide plan built
@@ -959,8 +961,8 @@ title="Category:Economics">Category:Economics</a>
 title="Category:Anarchist Economics">Category:Anarchist Economics</a>
 <a href="Category:Alternative_Economics" class="wikilink"
 title="Category:Alternative Economics">Category:Alternative
-Economics</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Economics</a> <a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Bakunin on Anarchism, pp. 366
 

@@ -1,3 +1,5 @@
+# Overview
+
 The <a href="Wikipedia:Situationist_International" class="wikilink"
 title="Situationist International">Situationist International</a> was a
 libertarian Marxist group, based primarily in France from 1957 to 1972,
@@ -148,8 +150,8 @@ The Situationists have been incredibly influential
 title="Category:Libertarian Marxism">Category:Libertarian Marxism</a>
 <a href="Category:France" class="wikilink"
 title="Category:France">Category:France</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Situationist International, "The Beginning of An Era", originally
     published in French in 1969, translated by Ken Knabb,

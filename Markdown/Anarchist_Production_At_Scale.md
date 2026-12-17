@@ -544,8 +544,6 @@ title="Category:Anarchist Transition">Category:Anarchist Transition</a>
 title="Category:AnarWiki">Category:AnarWiki</a>
 <a href="Category:FAQ" class="wikilink"
 title="Category:FAQ">Category:FAQ</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Harvey, David (2005). *A Brief History of Neoliberalism*. Oxford
     University Press.

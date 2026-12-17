@@ -88,6 +88,8 @@ more radical elements would be co-opted, crushing the openings that we
 had created, or that they would wither as the masses of volunteers moved
 on.[^8]
 
+## References
+
 <references/>
 
 [^1]: scott crow, *Black Flags and Windmills: Hope, Anarchy, and the

@@ -1,5 +1,6 @@
 ## Overview
 
+![](House_of_Commons_2010.jpg "House_of_Commons_2010.jpg")
 Representative democracy (also indirect democracy, representative
 government or psephocracy) is a type of
 <a href="democracy" class="wikilink" title="democracy">democracy</a>
@@ -352,8 +353,8 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 title="Category:Democracy">Category:Democracy</a>
 <a href="Category:Concepts" class="wikilink"
 title="Category:Concepts">Category:Concepts</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Controversial_Concepts" class="wikilink"
 title="Category:Controversial Concepts">Category:Controversial
 Concepts</a>

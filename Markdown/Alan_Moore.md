@@ -1,5 +1,9 @@
-\<section begin="intro" /\> **Alan Moore** (born 18 November 1953) is an
-English writer best known for his work in
+\<section begin="intro" /\>
+
+# Overview
+
+**Alan Moore** (born 18 November 1953) is an English writer best known
+for his work in
 <a href="comics" class="wikilink" title="comics">comics</a>, including
 *<a href="Watchmen" class="wikilink" title="Watchmen">Watchmen</a>*,
 *<a href="V_for_Vendetta" class="wikilink" title="V for Vendetta">V for
@@ -216,8 +220,6 @@ Gentlemen* (1999–2019) and the novels *Voice of the Fire* (1996),
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 <a href="Category:Notable_Anarchists" class="wikilink"
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
 

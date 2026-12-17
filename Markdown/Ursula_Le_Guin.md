@@ -1,7 +1,11 @@
-\<section begin="intro" /\> **Ursula K. Le Guin** (21 October 1929 – 22
-January 2018) was an American writer of speculative fiction, best known
-for the Earthsea series and for novels set in her Hainish universe,
-including *<a href="The_Left_Hand_of_Darkness" class="wikilink"
+\<section begin="intro" /\>
+
+# Overview
+
+**Ursula K. Le Guin** (21 October 1929 – 22 January 2018) was an
+American writer of speculative fiction, best known for the Earthsea
+series and for novels set in her Hainish universe, including
+*<a href="The_Left_Hand_of_Darkness" class="wikilink"
 title="The Left Hand of Darkness">The Left Hand of Darkness</a>* and the
 explicitly anarchist utopian novel
 *<a href="The_Dispossessed" class="wikilink" title="The Dispossessed">The
@@ -164,8 +168,6 @@ herself.
 title="Category:Anarchists">Category:Anarchists</a>
 <a href="Category:Notable_Anarchists" class="wikilink"
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Ursula K. Le Guin, Wikipedia, retrieved 2026.
 

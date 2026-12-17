@@ -296,8 +296,8 @@ title="Category:20th Century">Category:20th Century</a>
 title="Category:21st Century">Category:21st Century</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Emily Achtenberg (2009) "Community Organizing, Rebellion, and the
     Progressive State: Neighborhood Councils in El Alto, Bolivia"

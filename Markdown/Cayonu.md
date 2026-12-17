@@ -241,8 +241,6 @@ title="Category:Turkey">Category:Turkey</a>
 title="Category:Western Asia">Category:Western Asia</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Andrew Collins, *Gobekli Tepe: Genesis of the Gods: The Temple of
     the Watchers and the Discovery of Eden* (Simon and Schuster, 2014),

@@ -2,6 +2,11 @@
 
 # Kronstadt Rebellion
 
+<figure>
+<img src="Kronstadt_attack.JPG" title="Kronstadt_attack.JPG" />
+<figcaption>Kronstadt_attack.JPG</figcaption>
+</figure>
+
 In 1921, the sailors, soldiers and workers of Russia's Kronstadt naval
 fortress proclaimed a libertarian-leaning "third revolution", following
 the February 1917 revolution that overthrew the Tsar and the October
@@ -333,8 +338,6 @@ Self-Management</a>
 title="Category:Counter-Revolution">Category:Counter-Revolution</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Voline, *The Unknown Revolution, 1917-1921. Book Three. The
     Struggle for the Real Social Revolution.*

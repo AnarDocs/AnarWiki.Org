@@ -157,8 +157,8 @@ title="Category:Feminism">Category:Feminism</a>
 title="Category:Matriarchy">Category:Matriarchy</a>
 <a href="Category:Anarcha-Feminism" class="wikilink"
 title="Category:Anarcha-Feminism">Category:Anarcha-Feminism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Controversial_Concepts" class="wikilink"
 title="Category:Controversial Concepts">Category:Controversial
 Concepts</a>

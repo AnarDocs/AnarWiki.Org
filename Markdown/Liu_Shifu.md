@@ -1,9 +1,10 @@
-![](Liu_Shi-fu.jpg "Liu_Shi-fu.jpg") **Liu Shifu** (劉師復) (1884-1915)
-was an influential figure in the Chinese revolutionary movement in the
-early twentieth century, and in the Chinese Anarchist movement in
-particular. He was a key figure in the movement, particularly in Canton
-province, and one of the most important organizers in the Chinese
-Anarchist tradition.
+# Overview
+
+**Liu Shifu** (劉師復) (1884-1915) was an influential figure in the
+Chinese revolutionary movement in the early twentieth century, and in
+the Chinese Anarchist movement in particular. He was a key figure in the
+movement, particularly in Canton province, and one of the most important
+organizers in the Chinese Anarchist tradition.
 
 He began his radical career as a member of the China Assassination
 Corps, an anti-colonial movement which was strongly influenced by the
@@ -74,6 +75,10 @@ which he used the pseudonym **Sifo**.
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

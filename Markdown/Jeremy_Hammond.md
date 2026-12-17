@@ -1,3 +1,5 @@
+# Overview
+
 **Jeremy Hammond** is an
 <a href="anarchism" class="wikilink" title="anarchist">anarchist</a> and
 founder of the website Hack this Site and co-founder of Root this Box
@@ -75,6 +77,8 @@ the Vietnam War. Hammond was charged with Mob Action, Criminal Damage To
 Property, and Resisting/Obstructing a Peace Officer.
 
 ## References
+
+<references/>
 
 - Chicago Reader article: ["But Can He Hack
   Prison?"](http://www.chicagoreader.com/pdf/050819/050819_cover.pdf),

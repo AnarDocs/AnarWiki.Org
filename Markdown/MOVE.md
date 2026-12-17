@@ -2,11 +2,6 @@
 
 # MOVE
 
-<figure>
-<img src="Move.jpeg" title="Move.jpeg" />
-<figcaption>Move.jpeg</figcaption>
-</figure>
-
 Founded in 1972 in Philadelphia by John Africa, MOVE was an
 anti-authoritarian collective that advocated Black liberation, armed
 self-defense, animal and Earth liberation, and a back-to-nature
@@ -133,9 +128,7 @@ and is being supported by MOVE.[^19]
 
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
-Communities</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
-<a href="Category:Black_Anarchism" class="wikilink"
+Communities</a> <a href="Category:Black_Anarchism" class="wikilink"
 title="Category:Black Anarchism">Category:Black Anarchism</a>
 <a href="Category:Black_Anarchists" class="wikilink"
 title="Category:Black Anarchists">Category:Black Anarchists</a>

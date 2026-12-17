@@ -1,3 +1,5 @@
+# Overview
+
 In Venezuela, hundreds of thousands of people live in (as of 2016) more
 than 1,500 participatory communes.[^1] The communes' locally-managed
 workplaces produce "millions of tons of coffee, corn, plantains, and

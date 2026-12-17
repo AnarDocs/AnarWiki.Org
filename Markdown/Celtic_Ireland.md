@@ -354,8 +354,7 @@ title="Category:Before Common Era">Category:Before Common Era</a>
 title="Category:Medieval Period">Category:Medieval Period</a>
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
-Communities</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Communities</a>
 
 [^1]: Peace Requires Anarchy. "Stateless Societies: Ancient Ireland."
     December 30, 2012.

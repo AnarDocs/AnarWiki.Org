@@ -192,7 +192,7 @@ title="Category:Ideologies">Category:Ideologies</a>
 title="Category:Concepts">Category:Concepts</a>
 <a href="Category:Anarchopedia_Import" class="wikilink"
 title="Category:Anarchopedia Import">Category:Anarchopedia Import</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: <https://theanarchistlibrary.org/library/andrewism-how-anarchy-works>

@@ -68,6 +68,8 @@ Works</a>:
 > thousands of troops and police deputies, coupled with pressure from
 > the union leadership.[^4]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

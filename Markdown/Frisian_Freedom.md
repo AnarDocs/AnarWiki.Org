@@ -245,8 +245,6 @@ title="Category:Stateless Societies">Category:Stateless Societies</a>
 title="Category:Direct Democracy">Category:Direct Democracy</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Vries, Oebele. "Frisonica libertas: Frisian freedom as an instance
     of medieval liberty." *Journal of Medieval History* 41, no. 2

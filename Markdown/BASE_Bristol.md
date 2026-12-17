@@ -270,8 +270,6 @@ title="Category:21st Century">Category:21st Century</a>
 title="Category:20th Century">Category:20th Century</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: <https://basebristol.org/ourstory/>
 

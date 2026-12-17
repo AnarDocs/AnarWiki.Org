@@ -184,8 +184,8 @@ title="Category:20th Century">Category:20th Century</a>
 title="Category:Social Movements">Category:Social Movements</a>
 <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Kuhn, ‘’All Power’’, xii.
 

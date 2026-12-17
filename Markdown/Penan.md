@@ -1,8 +1,4 @@
-<figure>
-<img src="Borneo_Penan_Elders_(6331744398).jpg"
-title="Borneo_Penan_Elders_(6331744398).jpg" />
-<figcaption>Borneo_Penan_Elders_(6331744398).jpg</figcaption>
-</figure>
+# Overview
 
 The Penan are an egalitarian and historically hunter-gatherer society on
 the island of Borneo (mainly the Malaysian part). Though most live in
@@ -39,6 +35,8 @@ always in a light-hearted way. They have no sense of age and they don’t
 seem to care what they look like.” Yu observes, “For the Penan who still
 live in the forest, the land is most important thing in their lives and
 an extension of themselves.”[^5]
+
+## References
 
 <references/>
 

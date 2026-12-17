@@ -1,7 +1,4 @@
-<figure>
-<img src="Waldenser-Wappen.jpg" title="Waldenser-Wappen.jpg" />
-<figcaption>Waldenser-Wappen.jpg</figcaption>
-</figure>
+# Overview
 
 Around 1170, a merchant named Peter Waldo sold his possessions and
 devoted his life to preaching. His preaching sparked a broad movement in

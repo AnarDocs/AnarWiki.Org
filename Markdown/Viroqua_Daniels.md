@@ -8,7 +8,7 @@ title="anarchist-communist">anarchist-communist</a> writer and theorist
 whose incisive critiques challenged the foundations of capitalist
 society, state power, and patriarchal domination in the United States.
 
-![](Viroqua_family.jpg "Viroqua_family.jpg") \<section end="intro" /\>
+\<section end="intro" /\>
 
 ## Early Life and Radicalization
 
@@ -148,8 +148,6 @@ communist writers</a>
 title="Category:Anarcha-Feminists">Category:Anarcha-Feminists</a>
 <a href="Category:Anarchist_Women" class="wikilink"
 title="Category:Anarchist Women">Category:Anarchist Women</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Flynn, T., & Dawkins, R. The New Encyclopedia of Unbelief.
     Prometheus, 2007, p. 224.

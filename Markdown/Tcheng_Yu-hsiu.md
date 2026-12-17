@@ -178,16 +178,12 @@ title="Category:Eastern Asia">Category:Eastern Asia</a>
 title="Category:Anarcha-Feminists">Category:Anarcha-Feminists</a>
 <a href="Category:Anarchist_Women" class="wikilink"
 title="Category:Anarchist Women">Category:Anarchist Women</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 <a href="Category:1891_births" class="wikilink"
 title="Category:1891 births">Category:1891 births</a>
 <a href="Category:1959_deaths" class="wikilink"
 title="Category:1959 deaths">Category:1959 deaths</a>
 <a href="Category:20th_Century" class="wikilink"
 title="Category:20th Century">Category:20th Century</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 <a href="Category:AI_assisted_articles" class="wikilink"
 title="Category:AI assisted articles">Category:AI assisted articles</a>
 

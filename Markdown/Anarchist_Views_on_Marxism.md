@@ -19,8 +19,6 @@ end="intro" /\>
 
 ## Origins
 
-### Early Interactions
-
 Anarchism and Marxism both grew out of 19th-century movements for
 democracy, socialism, and working-class liberation. As Wayne Price put
 it, the two traditions "drank at the same proletarian spring" and

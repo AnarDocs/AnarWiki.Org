@@ -1,7 +1,5 @@
 \<section begin="intro" /\>
 
-# Anarchist Solutions to Climate Change
-
 ## Overview
 
 The ecological crisis facing humanity is unprecedented in scale and
@@ -424,8 +422,6 @@ title="Category:Climate Change">Category:Climate Change</a>
 title="Category:Direct Action">Category:Direct Action</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 <a href="Category:FAQ" class="wikilink"
 title="Category:FAQ">Category:FAQ</a>
 

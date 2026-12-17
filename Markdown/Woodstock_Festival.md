@@ -32,6 +32,8 @@ Colin Ward, Anarchy in Action[^4]:
 > cities in size alone, and certainly a unique one in the principles by
 > which its citizens conducted themselves.'\[20\]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

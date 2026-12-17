@@ -2,11 +2,6 @@
 
 ## Overview
 
-<figure>
-<img src="Anarres.jpeg" title="Anarres.jpeg" />
-<figcaption>Anarres.jpeg</figcaption>
-</figure>
-
 Anarres is the anarchist-run planet in
 <a href="Ursula_K._Le_Guin" class="wikilink"
 title="Ursula K. Le Guin">Ursula K. Le Guin</a>'s novel
@@ -323,8 +318,6 @@ title="Category:Anarchist books">Category:Anarchist books</a>
 title="Category:Anarchist Utopias">Category:Anarchist Utopias</a>
 <a href="Category:Books" class="wikilink"
 title="Category:Books">Category:Books</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
 Communities</a>

@@ -145,8 +145,8 @@ languages, usually English and Spanish.[^20]
 
 <a href="Category:Utopian_Fiction" class="wikilink"
 title="Category:Utopian Fiction">Category:Utopian Fiction</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Octavia Butler, *Parable of the Sower* (London: Headline
     Publishing Group 2019), 184.

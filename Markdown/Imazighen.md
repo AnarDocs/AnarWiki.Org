@@ -157,6 +157,8 @@ Harold Barclay, People Without Government[^1]:
 > improved military technology, have brought all Imazighen much more
 > under the direct control of central governments.
 
+## References
+
 <references/>
 
 [^1]: <a href="People_Without_Government:_An_Anthropology_of_Anarchy"

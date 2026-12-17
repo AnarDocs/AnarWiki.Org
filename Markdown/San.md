@@ -2,11 +2,6 @@
 
 # San People
 
-<figure>
-<img src="BushmenSan.jpg" title="BushmenSan.jpg" />
-<figcaption>BushmenSan.jpg</figcaption>
-</figure>
-
 The San are a cluster of indigenous peoples who live in southern Africa,
 speak a click language, and have a hunter-gatherer tradition rooted in
 statelessness and gender and age egalitarianism. Most San are no longer
@@ -360,6 +355,8 @@ title="People_Without_Government:_An_Anthropology_of_Anarchy">People_Without_Gov
 > resistance or hostility towards their parents, the group, or each
 > other are very much the exception" (Marshall, 264).
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"
@@ -368,8 +365,6 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
 Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Mathias Guenther, *Tricksters & Trancers: Bushman Religion and
     Society* (Bloomington: Indiana University Press, 1999),41, 51.

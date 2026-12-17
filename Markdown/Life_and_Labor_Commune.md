@@ -8,6 +8,8 @@ From Peter Gelderloos, Anarchy Works[^1]:
 > in 1930; but during its existence, the participants created a large
 > self-organized community in peace and resistance.
 
+## References
+
 <references/>
 
 [^1]: <a href="Anarchy_Works" class="wikilink" title="Anarchy Works">Anarchy

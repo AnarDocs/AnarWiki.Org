@@ -44,6 +44,8 @@ Eva Jablonka and Marion Lamb:
 > major transitions,” *Journal of Theoretical Biology* 239 (2006):
 > 236-246.
 
+## References
+
 <references/>
 
 [^1]: David Quammen, *The Tangled Tree: A Radical New History of Life*

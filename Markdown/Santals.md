@@ -1,3 +1,5 @@
+# Overview
+
 From Harold Barclay,
 <a href="People_Without_Government:_An_Anthropology_of_Anarchy"
 class="wikilink"
@@ -108,6 +110,8 @@ Without Government: An Anthropology of Anarchy</a>:
 > councils have apparently not acted among the Santai since 1947 and
 > local headmen are now responsible to authorities of the central
 > government.
+
+## References
 
 <references>
 

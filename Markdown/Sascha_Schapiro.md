@@ -1,3 +1,5 @@
+# Overview
+
 **Alexander "Sascha" Schapiro** (1890 - 1942) was an
 <a href="Anarchism" class="wikilink" title="anarchist">anarchist</a> and
 soldier in the <a href="Russian_Revolution" class="wikilink"
@@ -110,6 +112,8 @@ concentration camp in 1942, where he was killed.[^1]
   title="Alexander Schapiro">Alexander Schapiro</a>
 
 ## References
+
+<references/>
 
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>

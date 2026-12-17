@@ -1,3 +1,6 @@
+# Overview
+
+![](Quinnipiac-River-Connecticut.jpg "Quinnipiac-River-Connecticut.jpg")
 “Quinnipiac,” meaning “Long Water Land” refers to one part of the land
 of "Quiripi" belonging to an Algonquian-speaking indigenous people who
 variously call themselves the Quinnipiac, Quiripi, and Renapi.
@@ -152,8 +155,8 @@ dispossessing and converting Indians as a “Trail of Heartaches.”[^28]
 title="Category:USA">Category:USA</a>
 <a href="Category:North_America" class="wikilink"
 title="Category:North America">Category:North America</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Iron Thunderhorse, “Setting the Record Straight,” 2007,
     <https://web-beta.archive.org/web/20160205190427/http://acqtc.org/Articles/SettingTheRecordStraight>.

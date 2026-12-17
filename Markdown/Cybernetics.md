@@ -2,7 +2,8 @@
 
 ## Overview
 
-**Anarchist Cybernetics** is a theoretical framework connecting
+![](Cybernetics.jpg "Cybernetics.jpg") **Anarchist Cybernetics** is a
+theoretical framework connecting
 <a href="anarchism" class="wikilink" title="anarchism">anarchism</a>
 with cybernetics, the science of self-organization, control, and
 communication in systems. The approach demonstrates how anarchist

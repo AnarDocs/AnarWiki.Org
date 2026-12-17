@@ -203,6 +203,8 @@ underground activities. Rudd later regretted the decision:
 > ourselves. For decades I’ve been contemplating the wonder of this
 > fact.[^21]
 
+## References
+
 <references/>
 
 [^1]: Andrew Cornel, *Unruly Equality: U.S. Anarchism in the Twentieth

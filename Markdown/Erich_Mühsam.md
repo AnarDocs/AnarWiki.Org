@@ -1,3 +1,5 @@
+# Overview
+
 **Erich Mühsam** (1878 – 1934) was a German-Jewish
 <a href="anarchism" class="wikilink" title="anarchist">anarchist</a>
 essayist, poet and playwright. He emerged at the end of
@@ -130,7 +132,6 @@ be detained until just before the war's end in November 1918.
 
 ### Weimar years: 1918-1933
 
-![](Bundesarchiv_Bild_146-1981-003-08,_Erich_Mühsam.jpg "Bundesarchiv_Bild_146-1981-003-08,_Erich_Mühsam.jpg")
 When Erich Mühsam was released in late 1918, he returned to Munich.
 Within days, Kaiser Wilhelm II of Germany abdicated as did King Ludwig
 III who had semi-autonomous rule in Bavaria, and Munich was in the

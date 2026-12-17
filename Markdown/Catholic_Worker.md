@@ -5,8 +5,6 @@
 
 ## History
 
-### Origins
-
 The **Catholic Worker Movement** is a collection of autonomous
 communities founded by
 <a href="Dorothy_Day" class="wikilink" title="Dorothy Day">Dorothy
@@ -210,8 +208,6 @@ Societies</a> <a href="Category:Anarchist_Societies" class="wikilink"
 title="Category:Anarchist Societies">Category:Anarchist Societies</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: <http://www.catholicworker.org/cw-aims-and-means.html>
 

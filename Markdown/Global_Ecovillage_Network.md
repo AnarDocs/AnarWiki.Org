@@ -1,3 +1,5 @@
+# Overview
+
 From Peter Gelderloos,
 <a href="Anarchy_Works" class="wikilink" title="Anarchy Works">Anarchy
 Works</a>:
@@ -39,6 +41,8 @@ Works</a>:
 > attitude, which capitalist ideology would dismiss as sentimental and
 > inefficient, is exactly what could prevent destruction of the
 > environment in an anarchist society.
+
+## References
 
 <references>
 

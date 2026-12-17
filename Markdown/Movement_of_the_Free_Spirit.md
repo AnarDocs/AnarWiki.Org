@@ -1,11 +1,5 @@
 ## Overview
 
-<figure>
-<img src="Margarete_Porete,_fol._38.jpg"
-title="Margarete_Porete,_fol._38.jpg" />
-<figcaption>Margarete_Porete,_fol._38.jpg</figcaption>
-</figure>
-
 The Movement of the Free Spirit was a thirteenth- and fourteenth-century
 Christian heresy that spread across an area from present day Czech
 Republic to France. Involving a disproportionate number of women, they

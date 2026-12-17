@@ -166,8 +166,8 @@ title="Category:Utopian Fiction">Category:Utopian Fiction</a>
 title="Category:Movies Featuring Anarchists">Category:Movies Featuring
 Anarchists</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Hiraldo Lopez-Alonso, Rocio. "Turning Modernity Upside Down: La
     Belle Verte, Island and the Making of Non-capitalist Ecologies"

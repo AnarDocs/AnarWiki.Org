@@ -2,12 +2,6 @@
 
 # Seminole People
 
-<figure>
-<img src="Black-sem-detail-1st-war.jpg"
-title="Black-sem-detail-1st-war.jpg" />
-<figcaption>Black-sem-detail-1st-war.jpg</figcaption>
-</figure>
-
 The Seminole nation was formed as Creeks and other Indigenous people
 fled English colonists and migrated to Florida in the eighteenth
 century. They mixed with African maroons from very early times and
@@ -233,6 +227,8 @@ joined up with
 First!</a> and other groups to stop a proposed power plant by Florida
 Power and Light.[^28]
 
+## References
+
 <references/>
 
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
@@ -241,8 +237,6 @@ Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 <a href="Category:Matriarchy" class="wikilink"
 title="Category:Matriarchy">Category:Matriarchy</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Russell Maroon Shoatz,
     <a href="Maroon&#39;s_Collected_Writings" class="wikilink"

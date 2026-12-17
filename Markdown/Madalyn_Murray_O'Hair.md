@@ -1,10 +1,14 @@
-\<section begin="intro" /\> **Madalyn Murray O'Hair** (13 April 1919 –
-29 September 1995) was an American activist best known as the founder of
-American Atheists and as the plaintiff behind *Murray v. Curlett*, the
-case that, consolidated with *Abington School District v. Schempp*, led
-the US Supreme Court to rule mandatory Bible-reading in public schools
-unconstitutional in 1963.[^1] Asked by *Playboy* in 1965 to describe her
-politics, O'Hair said plainly, I'm an atheist, but I'm also an
+\<section begin="intro" /\>
+
+# Overview
+
+**Madalyn Murray O'Hair** (13 April 1919 – 29 September 1995) was an
+American activist best known as the founder of American Atheists and as
+the plaintiff behind *Murray v. Curlett*, the case that, consolidated
+with *Abington School District v. Schempp*, led the US Supreme Court to
+rule mandatory Bible-reading in public schools unconstitutional in
+1963.[^1] Asked by *Playboy* in 1965 to describe her politics, O'Hair
+said plainly, I'm an atheist, but I'm also an
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a>,
 and a <a href="Feminism" class="wikilink" title="feminist">feminist</a>,
 and an integrationist,[^2] and in a 1989 interview she named the three

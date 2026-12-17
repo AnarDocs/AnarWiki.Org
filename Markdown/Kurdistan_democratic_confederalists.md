@@ -7,6 +7,8 @@ title="Flag_of_Syrian_Kurdistan.svg" />
 <figcaption>Flag_of_Syrian_Kurdistan.svg</figcaption>
 </figure>
 
+# Overview
+
 With a population of 30 million, the Kurds are the world's largest
 stateless people. They form the majority of Kurdistan, a region in
 Turkey, Iran, Syria and Iraq. Since 1999, their struggle for
@@ -447,8 +449,8 @@ regardless of their position or rank."[^59]
 
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Constitution of the Rojava Cantons,
     <http://civiroglu.net/the-constitution-of-the-rojava-cantons/>

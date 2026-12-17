@@ -2,12 +2,6 @@
 
 # Nishnaabeg People
 
-<figure>
-<img src="Anishinaabe-Anishinini_Distribution_Map.svg"
-title="Anishinaabe-Anishinini_Distribution_Map.svg" />
-<figcaption>Anishinaabe-Anishinini_Distribution_Map.svg</figcaption>
-</figure>
-
 The Nishnaabeg (or Anishaabeg), meaning "the people," refers to an
 indigenous nation encompassing the Ojibwe, Odawa, Potawatomi,
 Mississauga, Saulteaux, and Omàmìwinini. At different points in history,
@@ -147,14 +141,14 @@ treaty said that neither party could abuse the landbase, and Nishnabeeg
 and Haudennosaunne delegates were required to regularly gather for
 meetings and rituals.[^16]
 
+## References
+
 <references/>
 
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
 Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Leanne Simpson, "Looking after Gdoo-naaganinaa: Precolonial
     Nishnaabeg Diplomatic and Treaty Relationships" in *Native

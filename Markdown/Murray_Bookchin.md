@@ -20,7 +20,6 @@ finally abandoned the anarchist label to develop
 title="Communalism">Communalism</a> as a distinct philosophy.\<section
 end="intro" /\>
 
-![](Murray_Bookchin,_Burlington_Vermont,_1990.jpg "Murray_Bookchin,_Burlington_Vermont,_1990.jpg")
 Influenced by
 <a href="Hegel" class="wikilink" title="G. W. F. Hegel">G. W. F.
 Hegel</a>,
@@ -480,6 +479,8 @@ pointed at.[^15]
 
 ## References
 
+<references/>
+
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
 <a href="Category:Libertarian_Socialism" class="wikilink"
@@ -500,8 +501,6 @@ title="Category:Environmentalism">Category:Environmentalism</a>
 title="Category:Social Ecology">Category:Social Ecology</a>
 <a href="Category:Wikipedia" class="wikilink"
 title="Category:Wikipedia">Category:Wikipedia</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Bookchin, Murray. *The Ecology of Freedom; The Emergence and
     Dissolution of Hierarchy*, AK Press, Chico, California, January

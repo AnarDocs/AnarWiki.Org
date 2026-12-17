@@ -97,6 +97,8 @@ Without Government: An Anthropology of Anarchy</a>:
 > Norway, Finland and the Soviet Union have instituted formalised
 > techniques to foster more direct control over Samek social affairs.
 
+## References
+
 <references/>
 
 [^1]: <https://en.wikipedia.org/wiki/Sami_people>

@@ -2,11 +2,6 @@
 
 # Revolutionary Ukraine
 
-<figure>
-<img src="Makhnovia.svg" title="Makhnovia.svg" />
-<figcaption>Makhnovia.svg</figcaption>
-</figure>
-
 ![](Makhno_group.jpg "Makhno_group.jpg")\]\]
 
 *For a broader article, see
@@ -266,8 +261,6 @@ other contexts.
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
 Communities</a> <a href="Category:Anarchist_Societies" class="wikilink"
 title="Category:Anarchist Societies">Category:Anarchist Societies</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: *An Anarchist FAQ,* “Why does the Makhnovist movement show there
     is an alternative to Bolshevism: Were the Makhnovists nationalists”

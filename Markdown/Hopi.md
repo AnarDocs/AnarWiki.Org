@@ -2,11 +2,6 @@
 
 # Hopi Tribe
 
-<figure>
-<img src="1280px-Oraibi1.jpg" title="1280px-Oraibi1.jpg" />
-<figcaption>1280px-Oraibi1.jpg</figcaption>
-</figure>
-
 The Hopi are an Indigenous, agricultural people in present-day "Arizona"
 with a tradition of egalitarian power-sharing, gender equality and
 usufruct. In 1960, there were about 3,500 Hopis, about 300 per
@@ -213,6 +208,8 @@ Valuing peace, the Hopi "have taken up arms only in exceptional cases,
 in order to defend themselves. In their own words, they 'would rather
 die of hunger than in war.'"[^32]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"
@@ -223,8 +220,6 @@ Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 <a href="Category:Matriarchy" class="wikilink"
 title="Category:Matriarchy">Category:Matriarchy</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Eggan, Fred, *Social Organization of the Western Pueblos*
     (Chicago: University of Chicago Press, 1960), 18.

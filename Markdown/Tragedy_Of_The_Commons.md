@@ -395,8 +395,8 @@ title="Category:Commons">Category:Commons</a>
 title="Category:Property">Category:Property</a>
 <a href="Category:Propertarianism" class="wikilink"
 title="Category:Propertarianism">Category:Propertarianism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Controversial_Concepts" class="wikilink"
 title="Category:Controversial Concepts">Category:Controversial
 Concepts</a> <a href="Category:Critiques_of_Capitalism" class="wikilink"

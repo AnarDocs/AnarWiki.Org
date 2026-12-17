@@ -2,11 +2,6 @@
 
 # Piaroa People
 
-<figure>
-<img src="Piaroa_Indianer.JPG" title="Piaroa_Indianer.JPG" />
-<figcaption>Piaroa_Indianer.JPG</figcaption>
-</figure>
-
 With a population of around 14,000, the Huottüją or De'aruhua people
 live in and around the tropical forests around Venezuela's Orinoco
 River. They were formerly shifting cultivators but now mostly live in
@@ -178,14 +173,14 @@ As noted above, murder is "unheard of."[^13]
 > but also outsiders. The Piaroa have had a mostly peaceful history of
 > relations with their neighboring societies.[^14]
 
+## References
+
 <references/>
 
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
 Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Bruce Bonta, "Piaroa Leaders Assert their Peacefulness," *Peaceful
     Societies*, 28 November 2013,

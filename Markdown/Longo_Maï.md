@@ -1,3 +1,5 @@
+# Overview
+
 From Peter Gelderloos,
 <a href="Anarchy_Works" class="wikilink" title="Anarchy Works">Anarchy
 Works</a>:
@@ -63,6 +65,8 @@ Works</a>:
 > > capitalist world. We can find enough space in the economically and
 > > socially depressed areas, where the youth depart in growing numbers,
 > > and only those stay behind who have no other choice.[^1]
+
+## References
 
 <references/>
 

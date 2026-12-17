@@ -1,4 +1,3 @@
-![](Ejército_Zapatista_de_Liberación_Nacional,_Flag.svg "Ejército_Zapatista_de_Liberación_Nacional,_Flag.svg")
 \<section begin="intro" /\> ![](Organigrama.png "Organigrama.png")
 
 ## Overview
@@ -637,8 +636,6 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
 Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: John Vidal, "Mexico’s Zapatista rebels, 24 years on and defiant in
     mountain strongholds," *The Guardian*, 17 February 2018,

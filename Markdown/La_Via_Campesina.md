@@ -353,8 +353,6 @@ title="Category:Workers&#39; Self-Management">Category:Workers'
 Self-Management</a>
 <a href="Category:Anarchist_Societies" class="wikilink"
 title="Category:Anarchist Societies">Category:Anarchist Societies</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: [**Members of La Via Campesina** as of
     2018](https://viacampesina.org/en/wp-content/uploads/sites/2/2018/03/List-of-members.pdf)

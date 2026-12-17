@@ -76,6 +76,8 @@ From Harold Barclay, People Without Government [^1]:
 > force and most social control mechanisms were clearly of a diffuse or
 > religious nature.
 
+## References
+
 <references/>
 
 [^1]: <a href="People_Without_Government:_An_Anthropology_of_Anarchy"

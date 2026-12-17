@@ -204,8 +204,6 @@ title="Category:Anarchists">Category:Anarchists</a>
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
 <a href="Category:Christian_Anarchists" class="wikilink"
 title="Category:Christian Anarchists">Category:Christian Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Dorothy Day, Wikipedia, retrieved 2026.
 

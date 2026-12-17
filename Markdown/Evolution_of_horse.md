@@ -46,6 +46,8 @@ mutual aid:
 > under a climate as bad as that of the Arctic regions, but in a region
 > inaccessible to man.
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

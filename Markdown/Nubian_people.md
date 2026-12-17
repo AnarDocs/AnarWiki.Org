@@ -36,6 +36,8 @@ Works</a>:
 > presided over by an elder kinsman, but the goal is to reach consensus
 > and get the disputants to reconcile.
 
+## References
+
 <references/>
 
 [^1]: Robert Fernea, “Putting a Stone in the Middle: the Nubians of

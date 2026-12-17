@@ -1,3 +1,5 @@
+# Overview
+
 **Lorenzo Kom'boa Ervin**(1947) is an
 <a href="Anarchism" class="wikilink" title="anarchist">anarchist</a> and
 <a href="Autonomism" class="wikilink" title="autonomist">autonomist</a>
@@ -64,6 +66,10 @@ title="Black Panther Party">Black Panther Party</a>.
   title="It’s Racism Stupid!">It’s Racism Stupid!</a>
 - <a href="White_on_White_Crime" class="wikilink"
   title="White on White Crime">White on White Crime</a>
+
+## References
+
+<references/>
 
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>

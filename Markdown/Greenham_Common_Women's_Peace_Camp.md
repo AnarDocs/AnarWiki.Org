@@ -1,4 +1,5 @@
-![](Embracing_the_base,_Greenham_Common_December_1982_-_geograph.org.uk_-_759090.jpg "Embracing_the_base,_Greenham_Common_December_1982_-_geograph.org.uk_-_759090.jpg")
+# Overview
+
 From Peter Gelderloos, Anarchy Works[^1]:
 
 > In September 1981, a group of Welsh women formed a similar camp \[to
@@ -10,9 +11,9 @@ From Peter Gelderloos, Anarchy Works[^1]:
 > removed. The camp remained until 2000, when the women won permission
 > to set up a commemorative memorial.
 
-<references/>
-
 ## References
+
+<references/>
 
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian

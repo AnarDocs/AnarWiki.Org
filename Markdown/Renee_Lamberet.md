@@ -1,3 +1,5 @@
+# Overview
+
 **Renee Lamberet** (born 1901
 <a href="October_4" class="wikilink" title="October 4">October 4</a> in
 Paris, <a href="France" class="wikilink" title="France">France</a>) was
@@ -22,6 +24,10 @@ dictionary.
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

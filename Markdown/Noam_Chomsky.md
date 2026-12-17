@@ -1,8 +1,4 @@
-<figure>
-<img src="Noam_Chomsky_portrait_2017_retouched.jpg"
-title="Noam_Chomsky_portrait_2017_retouched.jpg" />
-<figcaption>Noam_Chomsky_portrait_2017_retouched.jpg</figcaption>
-</figure>
+# Overview
 
 **Avram Noam Chomsky** (born December 7, 1928) is an American linguist,
 <a href="Science" class="wikilink" title="cognitive scientist">cognitive
@@ -395,8 +391,6 @@ title="Category:North America">Category:North America</a>
 title="Category:Philosophers">Category:Philosophers</a>
 <a href="Category:Wikipedia" class="wikilink"
 title="Category:Wikipedia">Category:Wikipedia</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: <a href="Wikipedia" class="wikilink" title="Wikipedia">Wikipedia</a> -
     <https://en.wikipedia.org/wiki/William_Chomsky>

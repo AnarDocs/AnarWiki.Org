@@ -110,8 +110,8 @@ title="Category:China">Category:China</a>
 title="Category:Matriarchy">Category:Matriarchy</a>
 <a href="Category:Feminism" class="wikilink"
 title="Category:Feminism">Category:Feminism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Lamu Gatusa, "Matriarchal Marriage Patterns of the Mosuo People of
     China," *Societies of Peace*,

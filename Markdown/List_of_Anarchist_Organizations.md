@@ -613,6 +613,9 @@ title="libertarian socialism">libertarian socialism</a>.
   Workers Brotherhood</a> (PPAS) – <https://ppas.wordpress.com/>
 - Indonesian Anarchist Federation –
   <https://indonesiaanarchist.wordpress.com/>
+- Archipelago Anarchist Archive – <https://app.anarbib.org/catalogo/aaa>
+- Perpustakaan Anarkis –
+  <https://id.anarchistlibraries.net/special/index>
 
 ### Iran
 

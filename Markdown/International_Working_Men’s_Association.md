@@ -164,6 +164,8 @@ anti-authoritarian International to pursue Social Democratic projects.
 The Russian anarcho-syndicalist Vadim Damier contends, “The desire for
 compromise with the reformists killed the IWMA.”[^22]
 
+## References
+
 <references/>
 
 [^1]: Marcello Musto, "Introduction" in *The International 150 Years

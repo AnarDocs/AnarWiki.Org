@@ -1,3 +1,5 @@
+# Overview
+
 **Dora Marsden** (1882
 <a href="March_5" class="wikilink" title="March 5">March 5</a> — 1960)
 is a British individualist anarchist and militant suffragette. Founded a
@@ -20,6 +22,10 @@ Bernd A. Laska: [Dora Marsden - "The Stirner of Feminism"
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

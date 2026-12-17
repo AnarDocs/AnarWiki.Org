@@ -22,6 +22,8 @@ It has been claimed that from 1921 to 1923, "the entire city was run as
 an anarchist commune"[^5] and "the entire city of Guangzhou in China"
 was "an anarchist commune for a year."[^6]
 
+## References
+
 <references/>
 
 [^1]: Afir Dirlik, "Anarchism and the Question of Place: Thoughts from

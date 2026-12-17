@@ -73,6 +73,8 @@ jointly claimed with the
 <a href="Earth_Liberation_Front" class="wikilink"
 title="Earth Liberation Front">Earth Liberation Front</a>.
 
+## References
+
 <references/>
 
 [^1]: Informal Anarchist Federation, "Open Letter to the Anarchist &

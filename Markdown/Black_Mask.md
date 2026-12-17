@@ -65,6 +65,8 @@ incarceration they found themselves becoming trapped in."[^8] Cornell
 notes that UAW/MF was "an overwhelmingly male group whose members
 evinced a swaggering macho posture."[^9]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

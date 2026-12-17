@@ -176,6 +176,8 @@ example, see
 First!</a> and <a href="Earth_Liberation_Front" class="wikilink"
 title="Earth Liberation Front">Earth Liberation Front</a>.
 
+## References
+
 <references/>
 
 [^1]: Lynn Margulis and James Lovelock, "Biological Modulation of the

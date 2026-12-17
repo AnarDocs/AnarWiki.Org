@@ -2,6 +2,12 @@
 
 # Healthcare Under Anarchism
 
+<figure>
+<img src="Physicians-per-1000-people.svg"
+title="Physicians-per-1000-people.svg" />
+<figcaption>Physicians-per-1000-people.svg</figcaption>
+</figure>
+
 Anarchist thought offers a profound critique of existing healthcare
 systems and proposes alternative models based on principles of direct
 action, mutual aid, and self-governance. This approach fundamentally

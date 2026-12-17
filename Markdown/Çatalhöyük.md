@@ -2,12 +2,6 @@
 
 # Çatalhöyük
 
-<figure>
-<img src="MUFT_-_Catal_Höyük_Modell.jpg"
-title="MUFT_-_Catal_Höyük_Modell.jpg" />
-<figcaption>MUFT_-_Catal_Höyük_Modell.jpg</figcaption>
-</figure>
-
 Çatalhöyük was a proto-city in Anatolia founded around 7500 BCE with a
 population of as many as 8,000 people living on 34 acres.[^1] Ian
 Hodder, a Stanford archeologist who has led the excavation of the site
@@ -244,6 +238,8 @@ apparently egalitarian society more similar to Çatalhöyük.
 However, Çatalhöyük's buildings and artifacts remained exceptionally
 well-preserved compared to the neighboring cities and towns.[^33]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"
@@ -258,8 +254,6 @@ title="Category:Anarchist Societies">Category:Anarchist Societies</a>
 title="Category:Past Anarchist Societies">Category:Past Anarchist
 Societies</a> <a href="Category:Before_Common_Era" class="wikilink"
 title="Category:Before Common Era">Category:Before Common Era</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Jennifer Jennifer Hattam, "What Happened to Turkey's Ancient
     Utopia?", *Discover Magazine*, 27 July 2016,

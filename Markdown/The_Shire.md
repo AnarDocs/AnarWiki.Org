@@ -4,6 +4,8 @@ title="Hobbiton,_New_Zealand.jpg" />
 <figcaption>Hobbiton,_New_Zealand.jpg</figcaption>
 </figure>
 
+# Overview
+
 The Shire is a region populated by festive humanoid creatures called
 hobbits in J.R.R. Tolkien's fantasy novels *The Lord of the Rings* and
 *The Hobbit*. In the prologue to the first book of *Lord of the Rings*,
@@ -77,8 +79,8 @@ title="Category:Anarchist Utopias">Category:Anarchist Utopias</a>
 title="Category:Utopian Fiction">Category:Utopian Fiction</a>
 <a href="Category:Movies_Featuring_Anarchists" class="wikilink"
 title="Category:Movies Featuring Anarchists">Category:Movies Featuring
-Anarchists</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Anarchists</a> <a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: J.R.R. Tolkien, prologue of *The Fellowship of the Ring*,
     <https://malikammar.files.wordpress.com/2014/05/j-r-r-tolkien-lord-of-the-rings-01-the-fellowship-of-the-ring-retail-pdf.pdf>.

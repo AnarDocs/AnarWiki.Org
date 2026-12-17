@@ -184,8 +184,8 @@ replace the military and police forces.
 
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Peter Marshall,
     <a href="[[Demanding_the_Impossible:_A_History_of_Anarchism"

@@ -23,6 +23,8 @@ Works</a>:
 > systemic ravagers of the environment as well as the structural
 > barriers that currently impede popular action in defense of nature.
 
+## References
+
 <references/>
 
 [^1]: The ten percent figure and mention of the two attacks in Germany

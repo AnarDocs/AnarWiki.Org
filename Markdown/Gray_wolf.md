@@ -185,6 +185,8 @@ the Obama Administration are in cahoots in an effort that promises to
 wipe wolves clean off the planet. And in that case, we choose to be
 saboteurs for the wild." [^22]
 
+## References
+
 <references/>
 
 [^1]: Freddy Perlman, *Against His-story, Against Leviathan*, *Anarchist

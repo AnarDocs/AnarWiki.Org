@@ -1,3 +1,5 @@
+# Overview
+
 <a href="Sidney_Solomon" class="wikilink" title="Sidney Solomon">Sidney
 Solomon</a> (died 2004
 <a href="March_1" class="wikilink" title="March 1">March 1</a> age of
@@ -20,6 +22,10 @@ of Labor.)\]
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

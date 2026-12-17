@@ -1,3 +1,5 @@
+# Overview
+
 **Robert Charles Black Jr.** (born 4 January 1951), known as **Bob
 Black**, is an American anarchist writer and lawyer. He is best known
 for the 1985 essay *<a href="The_Abolition_of_Work" class="wikilink"

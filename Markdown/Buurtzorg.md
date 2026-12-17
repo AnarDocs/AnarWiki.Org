@@ -243,8 +243,6 @@ title="Category:Healthcare">Category:Healthcare</a>
 title="Category:Netherlands">Category:Netherlands</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Home Care by Self-Governing Nursing Teams: The Netherlands'
     Buurtzorg Model, Commonwealth Fund, 29 May 2015

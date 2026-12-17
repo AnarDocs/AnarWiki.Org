@@ -149,8 +149,7 @@ title="Category:USA">Category:USA</a>
 title="Category:North America">Category:North America</a>
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
-Communities</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Communities</a>
 
 [^1]: William A. Starna, “Pequots in the Early Seventeenth Century” in
     ed. Laurence M. Hauptman and James D. Wherry, *The Pequots in

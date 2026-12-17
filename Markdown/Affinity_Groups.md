@@ -1,5 +1,7 @@
 \<section begin="intro" /\>
 
+# Overview
+
 An **affinity group** is a small autonomous collective of individuals
 who organize together based on shared politics, trust, and friendship to
 engage in direct action and mutual support. Affinity groups function as

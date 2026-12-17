@@ -128,6 +128,8 @@ globally. ‘’The Nation’’ summarized:
 > compulsory licensing and parallel imports of drugs to South
 > Africa.[^16]
 
+## References
+
 <references/>
 
 [^1]: Vicky Osterweil,"What the Record Doesn't Show," *Jewish Currents*,

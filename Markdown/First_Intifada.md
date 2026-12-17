@@ -3,6 +3,8 @@
 <figcaption>First_int.jpg</figcaption>
 </figure>
 
+# Overview
+
 From November 1987 to October 1991, Palestinians carried out the
 Al-Hijara Intifada, which means the “Uprising of the Stones”. The
 unarmed, popular uprising cost Israel \$2 billion and lent the
@@ -127,8 +129,8 @@ title="Category:Israel">Category:Israel</a>
 title="Category:Uprisings">Category:Uprisings</a>
 <a href="Category:Zionism" class="wikilink"
 title="Category:Zionism">Category:Zionism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Mazin Qumsiyeh, Popular Resistance in Palestine: A History of Hope
     and Empowerment (New York: Pluto Press, 2011) Chapter 11.

@@ -259,8 +259,8 @@ title="Category:North America">Category:North America</a>
 title="Category:Direct Action">Category:Direct Action</a>
 <a href="Category:Uprisings" class="wikilink"
 title="Category:Uprisings">Category:Uprisings</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Paul Krugman, "Oligarchy, American Style," *New York Times*, 3
     November 2011,

@@ -1,9 +1,4 @@
-<figure>
-<img
-src="Seated_figure_grom_Mali,_13th_century,_Djenné_peoples,_Metropolitan_Museum_of_Art,_1981.218.JPG"
-title="Seated_figure_grom_Mali,_13th_century,_Djenné_peoples,_Metropolitan_Museum_of_Art,_1981.218.JPG" />
-<figcaption>Seated_figure_grom_Mali,_13th_century,_Djenné_peoples,_Metropolitan_Museum_of_Art,_1981.218.JPG</figcaption>
-</figure>
+# Overview
 
 Located in the inland Niger Delta of modern-day Mali from 250 BCE to
 1400 CE, the Jenne-jeno (meaning ancient Jenne) civilization was

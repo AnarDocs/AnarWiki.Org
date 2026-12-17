@@ -1,11 +1,5 @@
 ## The 1956 Hungarian Revolution
 
-<figure>
-<img src="Szétlőtt_harckocsi_a_Móricz_Zsigmond_körtéren.jpg"
-title="Szétlőtt_harckocsi_a_Móricz_Zsigmond_körtéren.jpg" />
-<figcaption>Szétlőtt_harckocsi_a_Móricz_Zsigmond_körtéren.jpg</figcaption>
-</figure>
-
 The Hungarian Revolution of 1956 or Hungarian Uprising of 1956
 (Hungarian: 1956-os forradalom or felkelés) was a spontaneous nationwide
 revolt against the government of the Hungarian People's Republic and its

@@ -1,3 +1,5 @@
+# Overview
+
 This is a list of people who believed in and fought for
 <a href="Libertarian_Socialism" class="wikilink"
 title="Libertarian Socialism">Libertarian Socialism</a> (mainly

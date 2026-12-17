@@ -3,6 +3,8 @@
 <figcaption>Magon.png</figcaption>
 </figure>
 
+# Overview
+
 On 1 July 1906, the Partido Liberal Mexicano (PLM, Mexican Liberal
 Party) issued a platform. Contrary to what the PLM’s name suggested, the
 organization held Anarchist politics opposed to the state, capitalism,
@@ -266,8 +268,8 @@ COM, and the Anarchist movement deteriorated after 1920.
 title="Category:Anarchist Organizations">Category:Anarchist
 Organizations</a> <a href="Category:Mexico" class="wikilink"
 title="Category:Mexico">Category:Mexico</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: “Program of the Liberal Party (PLM), 1906” in James D. Cockcroft,
     *Intellectual Precursors of the Mexican Revolution, 1900-1913*

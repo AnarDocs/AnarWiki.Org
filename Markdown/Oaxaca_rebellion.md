@@ -160,6 +160,8 @@ Works</a>:
 > many people thought they could live more richly as masters of their
 > own lives, even if it meant greater material poverty.
 
+## References
+
 <references/>
 
 --<a href="User:DFischer" class="wikilink" title="DFischer">DFischer</a>

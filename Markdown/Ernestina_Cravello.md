@@ -114,8 +114,7 @@ title="Category:Anarcha-Feminists">Category:Anarcha-Feminists</a>
 title="Category:Anarchist Women">Category:Anarchist Women</a>
 <a href="Category:Italian-American_anarchists" class="wikilink"
 title="Category:Italian-American anarchists">Category:Italian-American
-anarchists</a> <a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
+anarchists</a>
 
 [^1]: Montanari, Fabrizio. "Ernestina e Gaetano Bresci." 24Emilia.com,
     2013.

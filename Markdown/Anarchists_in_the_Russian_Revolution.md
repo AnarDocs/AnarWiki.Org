@@ -718,5 +718,5 @@ title="Category:Revolutions">Category:Revolutions</a>
 title="Category:Russia">Category:Russia</a>
 <a href="Category:USSR" class="wikilink"
 title="Category:USSR">Category:USSR</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>

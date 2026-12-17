@@ -144,8 +144,8 @@ title="Category:Anarchist Utopias">Category:Anarchist Utopias</a>
 title="Category:Utopian Fiction">Category:Utopian Fiction</a>
 <a href="Category:Movies_Featuring_Anarchists" class="wikilink"
 title="Category:Movies Featuring Anarchists">Category:Movies Featuring
-Anarchists</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Anarchists</a> <a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Steve Johnson, "Muppet maestro and ‘gentle anarchist’ Jim Henson,"
     *The Day*, 10 October 2010,

@@ -1,3 +1,5 @@
+# Overview
+
 It must be stated that at the outset that the colonial “New England”
 settlements were complicit in the dispossession and numerous massacres
 of indigenous peoples' land. Moreover, participation in communal
@@ -291,8 +293,8 @@ Politics of Social Ecology: Libertarian Municipalism</a>
 title="Category:USA">Category:USA</a>
 <a href="Category:North_America" class="wikilink"
 title="Category:North America">Category:North America</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Janet Biehl, ‘’The Politics of Social Ecology: Libertarian
     Municipalism’’ (Montreal: Black Rose Books, 1998), 31.

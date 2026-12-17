@@ -1,3 +1,5 @@
+# Overview
+
 **Wilstar Choongo** (1964 - 1999) was a
 <a href="List_of_Libertarian_Socialists" class="wikilink"
 title="librarian">librarian</a> and
@@ -32,6 +34,8 @@ children. Unfortuantely, the Anarchist & Workers' Solidarity Movement
 collapsed after his death.[^1]
 
 ## References
+
+<references/>
 
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>

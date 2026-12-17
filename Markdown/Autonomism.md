@@ -1,5 +1,3 @@
-## Overview
-
 ## History
 
 <figure>
@@ -182,8 +180,8 @@ title="Category:Strikes">Category:Strikes</a>
 title="Category:Anti-Fascist">Category:Anti-Fascist</a>
 <a href="Category:Feminism" class="wikilink"
 title="Category:Feminism">Category:Feminism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Georgy Katsiaficas, *The Subversion of Politics: European
     Autonomous Social Movements and the Decolonization of Everyday Life*

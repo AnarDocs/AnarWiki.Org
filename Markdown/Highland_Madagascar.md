@@ -1,3 +1,5 @@
+# Overview
+
 In 1989, the anthropologist David Graeber visited and studied
 Arivonimamo, a town of 10,000 people in the Madagascar highlands.
 Graeber reports that as a result of cutbacks mandated by 1980s
@@ -82,8 +84,8 @@ title="Category:Madagascar">Category:Madagascar</a>
 title="Category:North Africa">Category:North Africa</a>
 <a href="Category:Africa" class="wikilink"
 title="Category:Africa">Category:Africa</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: David Graeber, *Possibilities: Essays on Hierarchy, Rebellion, and
     Desire* (AK Press, 2007), 157-180.

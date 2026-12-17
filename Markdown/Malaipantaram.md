@@ -1,7 +1,4 @@
-<figure>
-<img src="Malaipantaram_map.gif" title="Malaipantaram_map.gif" />
-<figcaption>Malaipantaram_map.gif</figcaption>
-</figure>
+# Overview
 
 The Malaipantaram people, also known as the Hill Padaram, are foragers
 in the forests of South India. According to anthropologist Brian Morris,

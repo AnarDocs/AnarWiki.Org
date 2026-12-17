@@ -81,6 +81,8 @@ mid-1990s, electoral politics had become the Green movement's de facto
 focus, and for the most part the Left Greens and Youth Greens difted
 away to other projects.[^6]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

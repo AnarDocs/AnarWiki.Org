@@ -1,4 +1,6 @@
-![](_Ezra_Heywood1.jpg "_Ezra_Heywood1.jpg")**Ezra Heywood** was an
+# Overview
+
+**Ezra Heywood** was an
 <a href="anarchism" class="wikilink" title="anarchist">anarchist</a>,
 imprisoned for “obscenity” back in 1878 June for his advocacy of
 “<a href="free_love" class="wikilink" title="free love">free love</a>”.
@@ -28,6 +30,10 @@ evolved into an explicitly free love periodical.
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

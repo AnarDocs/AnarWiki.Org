@@ -48,6 +48,8 @@ From Harold Barclay, People Without Government [^1]:
 > disputes, thus transforming a minor issue into a major conflict and
 > possibly a blood feud.
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

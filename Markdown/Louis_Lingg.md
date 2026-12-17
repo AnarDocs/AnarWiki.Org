@@ -329,8 +329,6 @@ title="Category:1887 Deaths">Category:1887 Deaths</a>
 title="Category:Carpenters">Category:Carpenters</a>
 <a href="Category:Trade_Unionists" class="wikilink"
 title="Category:Trade Unionists">Category:Trade Unionists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Foner, P.S. The Autobiographies of the Haymarket Martyrs.
     Humanities Press. New York. 1969. p.169-78.

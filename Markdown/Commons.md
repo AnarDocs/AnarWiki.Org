@@ -2,6 +2,7 @@
 
 ## Overview
 
+![](Sheep_grazing_on_Castlemorton_Common_-_geograph.org.uk_-_5981677.jpg "Sheep_grazing_on_Castlemorton_Common_-_geograph.org.uk_-_5981677.jpg")
 **Commons** (also known as Common, Collective or Community Ownership)
 refers to cultural and natural resources accessible to all members of a
 community, including natural materials such as air, water, land, and

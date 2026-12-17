@@ -1,3 +1,5 @@
+# Overview
+
 The Nayaka are an egalitarian foraging people in South India.
 
 # Culture
@@ -29,6 +31,8 @@ include deer, lizards and pigs.[^5]
 The Nayaka cosmovision is traditionally animistic and reveres the
 naturalistic *devaru* (spirits) and ancestors that inhabit the forest.
 The religion has also incorporated minor deities of Hindu neighbors.[^6]
+
+## References
 
 <references/>
 

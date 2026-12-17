@@ -1,8 +1,4 @@
-<figure>
-<img src="Sioux_social_structure_council_fires.jpg"
-title="Sioux_social_structure_council_fires.jpg" />
-<figcaption>Sioux_social_structure_council_fires.jpg</figcaption>
-</figure>
+# Overview
 
 The Oceti Sakowin (Seven Council Fires) is a confederation of Lakota
 Dakota and Nakota speaking peoples. Their traditional social structure
@@ -48,6 +44,8 @@ consensus-based decision-making traditions:
 > customarily attend council meetings, their ideas and input were
 > solicited and represented. This pattern would repeat until everyone
 > was able to agree on a direction to take.[^2]
+
+## References
 
 <references/>
 

@@ -1,10 +1,13 @@
-\<section begin="intro" /\> **Diane di Prima** (1934 – 2020) was an
-American poet, memoirist and publisher, one of the central figures of
-the Beat movement and later a defining voice of the countercultural left
-through her long-running poem sequence *Revolutionary Letters*.[^1] Di
-Prima's earliest political education came directly from her maternal
-grandfather, Domenico Mallozzi, an Italian anarchist tailor associated
-with Carlo Tresca and
+\<section begin="intro" /\>
+
+# Overview
+
+**Diane di Prima** (1934 – 2020) was an American poet, memoirist and
+publisher, one of the central figures of the Beat movement and later a
+defining voice of the countercultural left through her long-running poem
+sequence *Revolutionary Letters*.[^1] Di Prima's earliest political
+education came directly from her maternal grandfather, Domenico
+Mallozzi, an Italian anarchist tailor associated with Carlo Tresca and
 <a href="Emma_Goldman" class="wikilink" title="Emma Goldman">Emma
 Goldman</a>, who took her as a child to anarchist rallies in the park
 and treated her, in her own account, as an intellectual equal.[^2] In
@@ -170,8 +173,6 @@ title="Category:Anarcha-Feminists">Category:Anarcha-Feminists</a>
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
 <a href="Category:Poets" class="wikilink"
 title="Category:Poets">Category:Poets</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Diane di Prima, Wikipedia, retrieved 2026.
 

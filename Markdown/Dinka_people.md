@@ -31,6 +31,8 @@ title="Anarchy in Action">Anarchy in Action</a>:
 > Lienhardt observes that 'these values of personal autonomy and of its
 > several sub-segments are from time to time in conflict'.
 
+## References
+
 <references/>
 
 [^1]: John Middleton and David Tait (eds), Tribes without Rulers:

@@ -141,6 +141,8 @@ Crimethinc describes the "SHAC model" as having four key elements:
 > “destroy civilization” and everything less was mere reformism, it was
 > impossible to work out what constituted meaningful action.[^9]
 
+## References
+
 <references/>
 
 [^1]: Crimethinc Ex-workers' Collective, "The SHAC Model: A Critical

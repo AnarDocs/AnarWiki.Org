@@ -1,3 +1,5 @@
+# Overview
+
 Physics, the science of matter and energy, has offered a range of
 political implications as a discipline, from authoritarian to anarchist.
 On the authoritarian end, classical physicists have employed mechanistic
@@ -781,10 +783,12 @@ the Theory of Simultaneity (which saw time as cyclical) into a general
 theory called the Temporal Theory of Time. "Time goes in cycles, as well
 as in a line," Shevek explains.[^70]
 
+## References
+
 <references/>
 
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Concepts" class="wikilink"
 title="Category:Concepts">Category:Concepts</a>
 

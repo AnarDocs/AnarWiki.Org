@@ -363,12 +363,12 @@ inherently kinda dishonest
 
 ## References
 
+<references/>
+
 <a href="Category:Peter_Kropotkin" class="wikilink"
 title="Category:Peter Kropotkin">Category:Peter Kropotkin</a>
 <a href="Category:Russian_anarchists" class="wikilink"
 title="Category:Russian anarchists">Category:Russian anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>
 

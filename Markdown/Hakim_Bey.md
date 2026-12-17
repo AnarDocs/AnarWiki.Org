@@ -1,5 +1,7 @@
-![](Hakim_bey.jpg‎ "Hakim_bey.jpg‎")**Peter Lamborn Wilson** (b. New York,
-1945) is an <a href="United_States_of_America" class="wikilink"
+# Overview
+
+**Peter Lamborn Wilson** (b. New York, 1945) is an
+<a href="United_States_of_America" class="wikilink"
 title="American">American</a>, political writer, essayist, and poet,
 perhaps best known for first proposing the concept of the
 <a href="Temporary_Autonomous_Zone" class="wikilink"

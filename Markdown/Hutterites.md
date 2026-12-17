@@ -454,8 +454,6 @@ title="Category:Mutual Aid">Category:Mutual Aid</a>
 title="Category:Direct Democracy">Category:Direct Democracy</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Wikipedia. "Hutterites." 2025.
 

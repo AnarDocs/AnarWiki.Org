@@ -50,6 +50,8 @@ Chicago being the most famous example of this, you know? Anything that
 we're able to do for ourselves directly they will promise to do for us
 through the system."[^4]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

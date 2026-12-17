@@ -194,7 +194,7 @@ Socialist books</a>
 title="Category:19th Century Anarchism">Category:19th Century
 Anarchism</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Morris, William. *News from Nowhere*. 1890.

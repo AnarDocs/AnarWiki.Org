@@ -1,3 +1,5 @@
+# Overview
+
 From Peter Gelderloos,
 <a href="Anarchy_Works" class="wikilink" title="Anarchy Works">Anarchy
 Works</a>:
@@ -18,6 +20,8 @@ Works</a>:
 > providing those services.
 
 ## References
+
+<references/>
 
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>

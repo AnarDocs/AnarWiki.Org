@@ -318,6 +318,8 @@ blow" to the organization. For some members, the hostile reaction
 stiffened their resolve to take positions in solidarity with Third World
 liberation struggles.[^34]
 
+## References
+
 <references/>
 
 [^1]: Howard Zinn, "Anarchism Shouldn't Be a Dirty Word," *AlterNet*, 16

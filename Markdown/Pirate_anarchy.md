@@ -2,12 +2,6 @@
 
 # Pirate Anarchy
 
-<figure>
-<img src="Flag_of_Edward_England.svg"
-title="Flag_of_Edward_England.svg" />
-<figcaption>Flag_of_Edward_England.svg</figcaption>
-</figure>
-
 Escaping from life in tyrannical monarchies and market economies, the
 seventeenth and eighteenth-century pirates took to plundering merchant
 ships in the Atlantic and Indian Oceans, Caribbean Sea, and Gulf of
@@ -186,8 +180,6 @@ Communities</a> <a href="Category:Anarchist_Utopias" class="wikilink"
 title="Category:Anarchist Utopias">Category:Anarchist Utopias</a>
 <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Peter Leeson, "An-arrgh-chy: The Law and Economics of Pirate
     Organization," Journal of Political Economy, 2007, vol. 115, no. 6,

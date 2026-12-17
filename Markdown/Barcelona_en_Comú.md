@@ -83,6 +83,8 @@ tendencies of the Comuns[^6]:
   completely illusory ‘green’ measures’” while “attracting additional
   high tech investment that is helping push out poorer city residents”
 
+## References
+
 <references/>
 
 [^1]: Mark Engler and Paul Engler, "Lessons from Barcelona's 8-Year

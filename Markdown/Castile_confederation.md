@@ -1,10 +1,6 @@
 \<section begin="intro" /\>
 
-# Castile Confederation
-
 ## History
-
-### Origins
 
 The **Castile Confederation** emerged in 1520 as a revolutionary
 movement against the Spanish Crown's unfavorable tax policies. The
@@ -190,8 +186,6 @@ Societies</a> <a href="Category:16th_Century" class="wikilink"
 title="Category:16th Century">Category:16th Century</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Janet Biehl, *The Politics of Social Ecology: Libertarian
     Municipalism*

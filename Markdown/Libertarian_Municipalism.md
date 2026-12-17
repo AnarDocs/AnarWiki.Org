@@ -252,8 +252,6 @@ title="Category:Dual Power">Category:Dual Power</a>
 title="Category:Strategies">Category:Strategies</a>
 <a href="Category:Anarchist_Economics" class="wikilink"
 title="Category:Anarchist Economics">Category:Anarchist Economics</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Carter, Mason. "Libertarian Municipalism: Theory to Build
     Socialism from Below." *Class with Mason*, 2024.

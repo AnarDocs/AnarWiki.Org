@@ -499,8 +499,6 @@ Literature</a> <a href="Category:1946_Births" class="wikilink"
 title="Category:1946 Births">Category:1946 Births</a>
 <a href="Category:1986_Deaths" class="wikilink"
 title="Category:1986 Deaths">Category:1986 Deaths</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Umoja, Akinyele. "Maroon: Kuwasi Balagoon and the Evolution of
     Revolutionary New Afrikan Anarchism." Science & Society, Vol. 79,

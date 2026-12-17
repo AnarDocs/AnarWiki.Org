@@ -14,6 +14,8 @@ From Colin Ward, Anarchy in Action [^2]:
 > of the Little Commonwealth was evolved by the children themselves,
 > slowly and painfully, to satisfy their own needs.'"
 
+## References
+
 <references/>
 
 [^1]: <http://www.infed.org/archives/e-texts/homerlane.htm>

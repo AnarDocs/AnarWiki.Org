@@ -1,3 +1,5 @@
+# Overview
+
 From [Peter Gelderloos's *Worshiping
 Power*](https://theanarchistlibrary.org/library/peter-gelderloos-worshipping-power):
 

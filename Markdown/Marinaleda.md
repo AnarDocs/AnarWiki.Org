@@ -202,8 +202,8 @@ title="Category:1979">Category:1979</a>
 title="Category:1970s">Category:1970s</a>
 <a href="Category:20th_Century" class="wikilink"
 title="Category:20th Century">Category:20th Century</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Wikipedia - Marinaleda <https://en.wikipedia.org/wiki/Marinaleda>
 

@@ -300,8 +300,6 @@ Communities</a> <a href="Category:Anarchist_Societies" class="wikilink"
 title="Category:Anarchist Societies">Category:Anarchist Societies</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Natasha Gordon and Paul Chatterton, Taking Back Control: A Journey
     through Argentina's Popular Uprising, Leeds (UK): University of

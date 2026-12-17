@@ -1,5 +1,6 @@
 ## Overview
 
+![](Homeless_man_in_Toronto_across_from_old_City_Hall.jpg "Homeless_man_in_Toronto_across_from_old_City_Hall.jpg")
 **Poverty** is the condition of being impoverished, lacking what one
 needs to survive, or having access to necessities only under precarious
 circumstances that enable exploitation. From an anarchist perspective,
@@ -179,8 +180,8 @@ title="Category:Capitalism">Category:Capitalism</a>
 title="Category:Class Struggle">Category:Class Struggle</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: <https://en.wikipedia.org/wiki/Effects_of_economic_inequality>
 

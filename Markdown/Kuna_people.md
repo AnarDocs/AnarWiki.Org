@@ -2,11 +2,6 @@
 
 # Kuna People
 
-<figure>
-<img src="Panama-Kuna_0605a.jpg" title="Panama-Kuna_0605a.jpg" />
-<figcaption>Panama-Kuna_0605a.jpg</figcaption>
-</figure>
-
 The Kuna people of Central America have an egalitarian matriarchal
 society that practices consensus-based decision making. About 60,000 of
 the Kuna live in Panama's archipelago called Kuna Yuna (formerly Sans
@@ -107,8 +102,6 @@ title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 title="Category:Central America">Category:Central America</a>
 <a href="Category:Matriarchy" class="wikilink"
 title="Category:Matriarchy">Category:Matriarchy</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: *Matriarchal Societies*
 

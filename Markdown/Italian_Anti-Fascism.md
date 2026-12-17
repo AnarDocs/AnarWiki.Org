@@ -64,6 +64,8 @@ M. Testa writes:
 > insignificant matter of the bullet proof vest he wore beneath his
 > uniform.[^8]
 
+## References
+
 <references/>
 
 [^1]: Mark Bray, *Antifa: The Anti-Fascist Handbook* (Brooklyn: Melville

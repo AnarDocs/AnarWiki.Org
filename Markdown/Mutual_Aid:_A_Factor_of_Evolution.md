@@ -245,8 +245,8 @@ Non-Fiction</a>
 title="Category:Works by Peter Kropotkin">Category:Works by Peter
 Kropotkin</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Brian Skyrms (ed.), "Mutual aid" in *Evolution of the Social
     Contract*, 2nd edition, Cambridge: Cambridge University Press, 2014,

@@ -1,12 +1,5 @@
 \<section begin="intro" /\>
 
-# Hazda People
-
-<figure>
-<img src="Hadza_montage.png" title="Hadza_montage.png" />
-<figcaption>Hadza_montage.png</figcaption>
-</figure>
-
 ## Overview
 
 The Hadza are an egalitarian society in east Africa - Tanzania - who
@@ -299,8 +292,6 @@ Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 <a href="Category:Matriarchy" class="wikilink"
 title="Category:Matriarchy">Category:Matriarchy</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: “Africa’s ancient hunter gatherers struggle for survival,” *BBC*
     video, 18 April 2014,

@@ -1,7 +1,5 @@
 ## History
 
-### Origins
-
 **Punk Rock** is a sub-genre of Rock music that emerged in the 1960s and
 1970s. The genre originated as a rebellion against traditional rock
 bands, which were becoming increasingly corporate and overproduced. This

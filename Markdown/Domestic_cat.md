@@ -15,6 +15,8 @@ The black cat is a common symbol of the
 title="Industrial Workers of the World">Industrial Workers of the
 World</a>, anarcho-syndicalism, and wildcat strikes.
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

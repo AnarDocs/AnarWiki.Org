@@ -139,8 +139,8 @@ title="Category:Ideology">Category:Ideology</a>
 title="Category:Hierarchy">Category:Hierarchy</a>
 <a href="Category:Critique" class="wikilink"
 title="Category:Critique">Category:Critique</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Controversial_Concepts" class="wikilink"
 title="Category:Controversial Concepts">Category:Controversial
 Concepts</a>

@@ -197,8 +197,7 @@ title="Category:Anarchist Women">Category:Anarchist Women</a>
 title="Category:Russian anarchists">Category:Russian anarchists</a>
 <a href="Category:Victims_of_Bolshevism" class="wikilink"
 title="Category:Victims of Bolshevism">Category:Victims of
-Bolshevism</a> <a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
+Bolshevism</a>
 
 [^1]: Heath, Nick. "Baron, Fanya aka Fanny Grefenson, aka Anisimovna aka
     Fanny Baron 1887-1921". Libcom.org, 2009.

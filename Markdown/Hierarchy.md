@@ -2,6 +2,7 @@
 
 ## Overview
 
+![](Die_Leiter_des_Auf-_und_Abstiegs.jpg "Die_Leiter_des_Auf-_und_Abstiegs.jpg")
 **Hierarchy** is a system of organization in which people, things, or
 concepts are ranked in orders of importance, authority, or power. The
 term derives from the Greek *hieros* (sacred) and *arche* (command),

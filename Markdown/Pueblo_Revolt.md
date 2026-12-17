@@ -71,6 +71,8 @@ encountered little resistance. By centralizing political power, Popé
 destroyed the fragile alliance he had helped establish among the
 Pueblos.
 
+## References
+
 <references/>
 
 [^1]: Colin G. Calloway, *First Peoples: A Documentary Survey of

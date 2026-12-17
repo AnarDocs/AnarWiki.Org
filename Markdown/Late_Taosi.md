@@ -1,3 +1,5 @@
+# Overview
+
 Taosi was a highly stratified state in ancient China that was brought
 down around 2000 BCE by what the excavator He Nu calls a "state of
 anarchy." Rebels razed the city's walls, built houses in the elites'

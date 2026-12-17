@@ -38,6 +38,8 @@ From Peter Gelderloos, Anarchy Works [^1]
 > because of groups like this taking direct action to create what is
 > said to be impossible.
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

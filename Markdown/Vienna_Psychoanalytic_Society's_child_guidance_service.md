@@ -25,6 +25,8 @@ From Colin Ward, Anarchy in Action [^2]:
 > at last to be brought up against the limitations imposed upon them by
 > the real world.'[^4]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

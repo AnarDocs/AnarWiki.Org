@@ -1,8 +1,4 @@
-<figure>
-<img src="Unist&#39;ot&#39;en_camp.jpg"
-title="Unist&#39;ot&#39;en_camp.jpg" />
-<figcaption>Unist'ot'en_camp.jpg</figcaption>
-</figure>
+# Overview
 
 The **Unist'ot'en** ("People of the Headwater") are one of five clans of
 the indigenous Wet'suwet'en people of British Columbia in Canada. The

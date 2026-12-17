@@ -75,6 +75,8 @@ Works</a>:
 > occasions when a particular mayor or other government official proved
 > especially intrusive or abusive, he would be lynched by the villagers.
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

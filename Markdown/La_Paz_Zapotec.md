@@ -22,6 +22,8 @@ Works</a>:
 > warm, affectionate socialization techniques correlate with low levels
 > of conflict in society.[^2]
 
+## References
+
 <references/>
 
 [^1]: Peaceful Societies: Zapotec of La Paz,

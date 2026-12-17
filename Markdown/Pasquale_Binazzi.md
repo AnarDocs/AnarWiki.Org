@@ -1,8 +1,3 @@
-<figure>
-<img src="Pasquale_Binazzi.jpg" title="Pasquale_Binazzi.jpg" />
-<figcaption>Pasquale_Binazzi.jpg</figcaption>
-</figure>
-
 ## Overview
 
 **Pasquale Binazzi** (died 1944
@@ -30,6 +25,8 @@ I</a>, & during the events of 1919—1921.
 - <http://ytak.club.fr/mars1.html#binazzi>
 
 ## References
+
+<references/>
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*

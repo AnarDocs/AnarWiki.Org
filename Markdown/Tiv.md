@@ -148,6 +148,8 @@ Without Government: An Anthropology of Anarchy</a>:
 > also has the satisfaction of knowing that eventually, with the passage
 > of time, he too will ultimately graduate to the top of the pile.
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

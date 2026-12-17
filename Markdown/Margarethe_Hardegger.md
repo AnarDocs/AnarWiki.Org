@@ -1,4 +1,5 @@
-![](Margarethe_Faas-Hardegger.jpg "Margarethe_Faas-Hardegger.jpg")
+# Overview
+
 **Margarethe Faas-Hardegger** (1882 - 1963) was a Swiss
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a>,
 <a href="socialist_feminist" class="wikilink"
@@ -145,6 +146,8 @@ and compensation.
   <http://www.margarethe-hardegger.ch/> (archived)
 
 ## References
+
+<references/>
 
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>

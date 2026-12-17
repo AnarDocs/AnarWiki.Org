@@ -1,5 +1,7 @@
 \<section begin="intro" /\>
 
+# Overview
+
 **Alexander Comfort** (10 February 1920 – 26 March 2000) was a British
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a>,
 physician, scientist, poet, novelist, and author best known for his sex
@@ -259,8 +261,6 @@ title="Category:Poets">Category:Poets</a>
 title="Category:Non-monogamous">Category:Non-monogamous</a>
 <a href="Category:Notable_Anarchists" class="wikilink"
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Nicolas Walter, "Introduction" to *Writings Against Power and
     Death: The Anarchist Articles and Pamphlets of Alex Comfort*,

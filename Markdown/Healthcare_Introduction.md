@@ -1,7 +1,5 @@
 \<section begin="intro" /\>
 
-# How Would Healthcare Work In An Anarchist World?
-
 ## The Problem
 
 Healthcare under capitalism operates as a commodity to be bought and

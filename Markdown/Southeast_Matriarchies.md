@@ -27,6 +27,8 @@ the role." Although there were village councils, multi-village local
 councils, and regional councils, there was no hierarchy of "higher"
 councils over "lower" ones.[^2]
 
+## References
+
 <references/>
 
 <a href="Category:Matriarchy" class="wikilink"

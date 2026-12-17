@@ -441,8 +441,8 @@ title="Category:Wikipedia">Category:Wikipedia</a>
 title="Category:Concepts">Category:Concepts</a>
 <a href="Category:Sociology" class="wikilink"
 title="Category:Sociology">Category:Sociology</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Hyland, James L. (1995). Democratic theory: the philosophical
     foundations. Manchester University Press. p. 247.

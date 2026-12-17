@@ -786,8 +786,6 @@ title="Category:1809 births">Category:1809 births</a>
 title="Category:1865 deaths">Category:1865 deaths</a>
 <a href="Category:19th_Century" class="wikilink"
 title="Category:19th Century">Category:19th Century</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Guérin, Daniel (1989) \[1970\]. *Anarchism: From Theory to
     Practice*. New York: Monthly Review Press.

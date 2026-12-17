@@ -1,6 +1,10 @@
-\<section begin="intro" /\> **Margaret Killjoy** (born December 1982) is
-an American author, musician and podcaster known for anarchist and
-folk-horror fiction, in particular her three-book
+\<section begin="intro" /\>
+
+# Overview
+
+**Margaret Killjoy** (born December 1982) is an American author,
+musician and podcaster known for anarchist and folk-horror fiction, in
+particular her three-book
 *<a href="Danielle_Cain" class="wikilink" title="Danielle Cain">Danielle
 Cain</a>* series, and for editing
 *<a href="Mythmakers_&amp;_Lawbreakers" class="wikilink"
@@ -127,8 +131,6 @@ Nonfiction includes:
 title="Category:Anarchists">Category:Anarchists</a>
 <a href="Category:Notable_Anarchists" class="wikilink"
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Margaret Killjoy, Wikipedia, retrieved 2026.
 

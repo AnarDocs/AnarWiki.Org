@@ -4,6 +4,8 @@ title="SOAS_BDS_demonstration_27_April_2017_12.jpg" />
 <figcaption>SOAS_BDS_demonstration_27_April_2017_12.jpg</figcaption>
 </figure>
 
+# Overview
+
 Palestinians launched the Boycott Divestment Sanctions (BDS) movement on
 9 July 2005 in order to pressure Israel to respect human rights and
 international law. The decentralized movement, inclusive of many
@@ -125,8 +127,8 @@ more generally, appear to support BDS.[^16]
 
 <references/>
 
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Omar Barghouti, *Boycott Divestment Sanctions: The Global Struggle
     for Palestinian Rights* (Chicago: Haymarket Books, 2011), 5.

@@ -51,6 +51,8 @@ title="Anarchy in Action">Anarchy in Action</a>:
 > . . synchronising individual effort by a continuous give and take of
 > its members...[^2]
 
+## References
+
 <references/>
 
 [^1]: RIBA, *The Architect and His Office* (London, 1962).

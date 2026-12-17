@@ -174,8 +174,6 @@ title="Category:Christian Anarchism">Category:Christian Anarchism</a>
 title="Category:Anarchist theory">Category:Anarchist theory</a>
 <a href="Category:Ideology" class="wikilink"
 title="Category:Ideology">Category:Ideology</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 <a href="Category:Notable_Anarchists" class="wikilink"
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
 <a href="Category:Anarchists" class="wikilink"

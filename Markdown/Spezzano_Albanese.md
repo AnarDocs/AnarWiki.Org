@@ -1,6 +1,8 @@
 \<section begin="intro" /\>
 ![](Piazza_del_mercato_(Spezzano_Albanese).jpg "Piazza_del_mercato_(Spezzano_Albanese).jpg")
 
+# Overview
+
 **Spezzano Albanese** (*Spixana* in
 <a href="Arbëreshë_language" class="wikilink"
 title="Arbëreshë">Arbëreshë</a>[^1]) is a
@@ -843,8 +845,8 @@ title="Category:1992">Category:1992</a>
 title="Category:1990s">Category:1990s</a>
 <a href="Category:20th_Century" class="wikilink"
 title="Category:20th Century">Category:20th Century</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: AA. VV. *Dizionario di toponomastica. Storia e significato dei
     nomi geografici italiani*. Turin: UTET, 1990. p. 635

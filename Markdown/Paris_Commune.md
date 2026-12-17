@@ -1,3 +1,6 @@
+# Overview
+
+![](Barricade18March1871_(cropped).jpg "Barricade18March1871_(cropped).jpg")
 The **Paris Commune** was a revolutionary government that controlled
 Paris from 18 March to 28 May 1871. During this brief period, the city
 became a laboratory for radical social and political experiments that
@@ -342,7 +345,7 @@ title="Category:1870s">Category:1870s</a>
 title="Category:19th Century">Category:19th Century</a>
 <a href="Category:Paris_Commune" class="wikilink"
 title="Category:Paris Commune">Category:Paris Commune</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: <https://theanarchistlibrary.org/library/michail-bakunin-the-paris-commune-and-the-idea-of-the-state>

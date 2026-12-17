@@ -1,5 +1,3 @@
-# Teotihuacan
-
 ## Overview
 
 <a href="Teotihuacan" class="wikilink"

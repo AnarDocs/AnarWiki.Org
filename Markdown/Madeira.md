@@ -1,4 +1,7 @@
-# The Birth of Capitalism in Madeira
+<figure>
+<img src="Flag_of_Madeira.svg" title="Flag_of_Madeira.svg" />
+<figcaption>Flag_of_Madeira.svg</figcaption>
+</figure>
 
 ## Overview
 
@@ -241,8 +244,8 @@ to turn land, labor, and money into tradable commodities.
 
 <a href="Category:Capitalism" class="wikilink"
 title="Category:Capitalism">Category:Capitalism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Gomes Eanes de Zurara, *Chronica da Descoberta e Conquista da
     Guiné*

@@ -1,3 +1,5 @@
+# Overview
+
 Ana Toki is a constructed language that is completely based on the
 anarchist ideology. It embodies the principles of anarchism, aiming to
 promote ideas of decentralization, self-governance, and
@@ -58,5 +60,5 @@ title="Category:Anarchism">Category:Anarchism</a>
 title="Category:Language">Category:Language</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>

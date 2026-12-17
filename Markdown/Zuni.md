@@ -1,5 +1,4 @@
 \<section begin="intro" /\>
-![](Image_taken_from_page_14_of_'Report_of_an_expedition_down_the_Zuni_and_Colorado_Rivers_by_Captain_L._Sitgreaves_(11042155095)_(cropped).jpg "Image_taken_from_page_14_of_'Report_of_an_expedition_down_the_Zuni_and_Colorado_Rivers_by_Captain_L._Sitgreaves_(11042155095)_(cropped).jpg")
 
 # The Zuni
 
@@ -230,8 +229,7 @@ title="Category:North America">Category:North America</a>
 title="Category:USA">Category:USA</a>
 <a href="Category:Past_Anarchist_Societies" class="wikilink"
 title="Category:Past Anarchist Societies">Category:Past Anarchist
-Societies</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Societies</a>
 
 [^1]: Erich Fromm, *The Anatomy of Human Destructiveness* (New York:
     Henry Holt and Company, 1973), 196-199.

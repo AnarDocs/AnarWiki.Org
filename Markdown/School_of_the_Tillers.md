@@ -1,3 +1,5 @@
+# Overview
+
 From David Graeber, *The Democracy Project*:
 
 > In China around 400 B.C., for example, there was a philosophical

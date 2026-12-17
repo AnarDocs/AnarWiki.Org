@@ -26,6 +26,8 @@ Peter Gelderloos, Anarchy Works[^1]:
 > surveillance infrastructure, and resources far beyond what was
 > available to the movement.
 
+## References
+
 <references/>
 
 [^1]: <a href="Anarchy_Works" class="wikilink" title="Anarchy Works">Anarchy

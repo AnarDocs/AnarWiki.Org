@@ -151,8 +151,6 @@ title="Category:Wikipedia">Category:Wikipedia</a>
 title="Category:Anarcha-Feminists">Category:Anarcha-Feminists</a>
 <a href="Category:Anarchist_Women" class="wikilink"
 title="Category:Anarchist Women">Category:Anarchist Women</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Picqueray, May. *My Eighty-One Years of Anarchy : a Memoir.* AK
     Press, 2019.

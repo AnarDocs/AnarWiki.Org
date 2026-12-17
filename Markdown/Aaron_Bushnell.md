@@ -336,8 +336,6 @@ title="Category:Gaza War (2023–present)">Category:Gaza War
 title="Category:Palestine solidarity activists">Category:Palestine
 solidarity activists</a> <a href="Category:Mutual_aid" class="wikilink"
 title="Category:Mutual aid">Category:Mutual aid</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: CrimethInc. "Memories of Aaron Bushnell: As Recounted by His
     Friends." February 29, 2024.

@@ -1,3 +1,5 @@
+# Overview
+
 **Louise Michel** was a communard and a teacher, who was brought to
 trial at the age of 36 by the Versailles Government. She is accused of:
 
@@ -29,6 +31,10 @@ claiming “he was misled by an evil society.”
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

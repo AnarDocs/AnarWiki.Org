@@ -62,6 +62,8 @@ title="Anarchy in Action">Anarchy in Action</a>:
 > more bureaucratic. This will enhance our opportunities rather than
 > lessen them.[^1]
 
+## References
+
 <references/>
 
 [^1]: 'The Spies for Peace Story', Anarchy 29, July 1963.

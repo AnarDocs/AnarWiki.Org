@@ -2,11 +2,6 @@
 
 # Indus Valley Civilisation
 
-<figure>
-<img src="Mohenjo-daro.jpg" title="Mohenjo-daro.jpg" />
-<figcaption>Mohenjo-daro.jpg</figcaption>
-</figure>
-
 The **Indus Valley Civilization**, also known as the **Harappan
 Civilization**, was a possibly
 <a href="List_of_Anarchist_Societies" class="wikilink"
@@ -260,8 +255,7 @@ title="Category:Asia">Category:Asia</a>
 title="Category:Anarchism">Category:Anarchism</a>
 <a href="Category:Libertarian_Socialism" class="wikilink"
 title="Category:Libertarian Socialism">Category:Libertarian
-Socialism</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Socialism</a>
 
 [^1]: Peter Gelderloos, *Worshiping Power: An Anarchist View of Early
     State Formation* (Oakland: AK Press, 2016), 142.

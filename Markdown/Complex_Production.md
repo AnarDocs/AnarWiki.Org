@@ -386,8 +386,6 @@ title="Category:Concepts">Category:Concepts</a>
 title="Category:Anarchist Economics">Category:Anarchist Economics</a>
 <a href="Category:FAQ" class="wikilink"
 title="Category:FAQ">Category:FAQ</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 <a href="Category:Technology" class="wikilink"
 title="Category:Technology">Category:Technology</a>
 <a href="Category:AnarWiki" class="wikilink"

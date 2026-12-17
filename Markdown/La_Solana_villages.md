@@ -1,3 +1,5 @@
+# Overview
+
 From Peter Gelderloos,
 <a href="Anarchy_Works" class="wikilink" title="Anarchy Works">Anarchy
 Works</a>:
@@ -12,6 +14,8 @@ Works</a>:
 > villages maintain strong connections to the squatters’ movement in
 > Barcelona, and there is an open invitation for people to visit, help
 > out, or even move there.
+
+## References
 
 <references>
 

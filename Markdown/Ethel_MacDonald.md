@@ -1,5 +1,3 @@
-## ETHEL MACDONALD, 1909 - 1960
-
 ### The Defining Moment
 
 Ethel MacDonald born Motherwell, just outside Glasgow 24 th. of February
@@ -185,6 +183,10 @@ had to die that I could be numbered among the dead—“
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

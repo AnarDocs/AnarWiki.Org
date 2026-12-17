@@ -5,10 +5,9 @@
 **Voltairine de Cleyre** (1866 – 1912) was an American
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a>,
 <a href="Feminism" class="wikilink" title="feminist">feminist</a> writer
-and public speaker. Born into poverty in
-<a href="Michigan" class="wikilink" title="Michigan">Michigan</a>, de
-Cleyre taught herself to read and became a lover of poetry. She was
-educated at a Catholic convent, which influenced her turn towards
+and public speaker. Born into poverty in Michigan, de Cleyre taught
+herself to read and became a lover of poetry. She was educated at a
+Catholic convent, which influenced her turn towards
 <a href="anti-theism" class="wikilink"
 title="anti-theism">anti-theism</a> and
 <a href="anti-authoritarianism" class="wikilink"
@@ -38,33 +37,35 @@ Chicago in 1912. \<section end="intro" /\>
 
 ## Early Life
 
-Voltairine De Claire was born on November 17, 1866, in Leslie,
-Michigan.[^1] She was the third daughter of Hector De Claire, a
-French-American artisan and socialist, and Harriet De Claire, a New
+Voltairine de Claire was born on November 17, 1866, in Leslie,
+Michigan.[^1] She was the third daughter of Hector de Claire, a
+French-American artisan and socialist, and Harriet de Claire, a New
 Englander whose family was involved in the abolitionist movement.[^2]
 Her father named her after the French philosopher
 <a href="Voltaire" class="wikilink" title="Voltaire">Voltaire</a>.[^3]
-The family moved to St. Johns, Michigan in 1867, where De Claire grew up
-in extreme poverty.[^4]
+The family moved to St. Johns, Michigan in 1867, where de Claire grew up
+in extreme
+<a href="poverty" class="wikilink" title="poverty">poverty</a>.[^4]
 
-De Claire developed a love of nature and a "headstrong and emotional"
+de Claire developed a love of nature and a "headstrong and emotional"
 personality. At age four, she was refused entry to primary school due to
 her young age but taught herself to read and was admitted the following
 year.[^5] She and her sister Adelaide spent much time reading poetry and
 novels by British writers, particularly Lord Byron, who strongly
-influenced De Claire's writing style.[^6]
+influenced de Claire's writing style.[^6]
 
-In the 1870s, De Claire's father left St. Johns to seek work and never
+In the 1870s, de Claire's father left St. Johns to seek work and never
 returned.[^7] In September 1880, her father enrolled her at the convent
-of Our Lady of Lake Huron in Sarnia, Canada, hoping to discipline
-her.[^8] De Claire considered her three years at the convent a prison
-sentence and felt abandoned by her father.[^9] Despite these conditions,
-De Claire improved her writing and music skills, became fluent in
-French, and learned piano.[^10]
+of Our Lady of Lake Huron in Sarnia,
+<a href="Canada" class="wikilink" title="Canada">Canada</a>, hoping to
+discipline her.[^8] de Claire considered her three years at the convent
+a prison sentence and felt abandoned by her father.[^9] Despite these
+conditions, de Claire improved her writing and music skills, became
+fluent in French, and learned piano.[^10]
 
 Her skepticism intensified and she began doubting the existence of God.
 During this internal struggle, she became a freethinker like her
-father.[^11] By graduation, De Claire had become a committed anti-theist
+father.[^11] By graduation, de Claire had become a committed anti-theist
 and anti-authoritarian.[^12] She later recounted that this experience
 with "Ignorance and Superstition" convinced her that her own will was
 supreme and laid the foundations for her conversion to anarchism.[^13]
@@ -73,9 +74,9 @@ supreme and laid the foundations for her conversion to anarchism.[^13]
 
 ### Freethought
 
-At 17, De Claire returned to St. Johns and began tutoring in
+At 17, de Claire returned to St. Johns and began tutoring in
 handwriting, music, and French, moving to Greenville, Michigan in late
-1885.[^14] By this time a convinced freethinker, De Claire lectured and
+1885.[^14] By this time a convinced freethinker, de Claire lectured and
 wrote for movement periodicals.[^15] Through atheism, she first
 encountered anarchism, as both movements reject clerical and political
 authority.[^16]
@@ -83,7 +84,7 @@ authority.[^16]
 In 1886, she moved to Grand Rapids, Michigan and became editor-in-chief
 of the weekly freethought magazine *The Progressive Age*.[^17] She
 published under the pen name "Fanny Fern" and changed her signature from
-Voltairine De Claire to Voltairine de Cleyre in 1887.[^18] Her speaking
+Voltairine de Claire to Voltairine de Cleyre in 1887.[^18] Her speaking
 tours drew hundreds, sometimes thousands of attendees.[^19]
 
 Her growing fame led to lecture tours for the
@@ -130,13 +131,15 @@ Her chronic condition and depressive mood made her feel physically and
 emotionally incapable of raising him, so she largely stayed away from
 her son.[^32]
 
-In Philadelphia, de Cleyre began tutoring Jewish anarchist immigrants in
-the English language, which provided her with a small income.[^33] She
-lived in poor conditions and her work exhausted her. She took on
-hundreds of Jewish students and became friends with many more.[^34]
-While she taught her students the English language, de Cleyre herself
-learned Yiddish, eventually becoming fluent in it.[^35] She regularly
-read and contributed articles to the Yiddish anarchist magazine, the
+In Philadelphia, de Cleyre began tutoring
+<a href="Jewish_Anarchism" class="wikilink"
+title="Jewish anarchist">Jewish anarchist</a> immigrants in the English
+language, which provided her with a small income.[^33] She lived in poor
+conditions and her work exhausted her. She took on hundreds of Jewish
+students and became friends with many more.[^34] While she taught her
+students the English language, de Cleyre herself learned Yiddish,
+eventually becoming fluent in it.[^35] She regularly read and
+contributed articles to the Yiddish anarchist magazine, the
 *<a href="Fraye_Arbeter_Shtime" class="wikilink"
 title="Fraye Arbeter Shtime">Fraye Arbeter Shtime</a>*.[^36]
 
@@ -164,16 +167,16 @@ an education space for Jewish anarchists in Philadelphia.[^42]
 
 In early 1897, she set sail for England, arriving within a week.[^43]
 She stayed in London for two months as a guest in John and Mary Turner's
-house. She was introduced to the Freedom Group, as well as the German
-historian <a href="Max_Nettlau" class="wikilink" title="Max Nettlau">Max
-Nettlau</a> and the famous Russian anarchist
+house. She was introduced to the Freedom Group, as well as historian
+<a href="Max_Nettlau" class="wikilink" title="Max Nettlau">Max
+Nettlau</a> and the famous anarchist
 <a href="Peter_Kropotkin" class="wikilink" title="Peter Kropotkin">Peter
 Kropotkin</a>.[^44]
 
 In August 1897, a group of Spanish anarchists arrived in London, having
 escaped the severe political repression of the
 <a href="Montjuïc_trials" class="wikilink"
-title="Montjuïc trials">Montjuïc trials</a>.[^45] De Cleyre greeted 28
+title="Montjuïc trials">Montjuïc trials</a>.[^45] de Cleyre greeted 28
 of the Spanish refugees upon their arrival. They described to de Cleyre
 the repression they had faced and showed her the scars left by their
 torture.[^46] Her meetings with the Spanish anarchists inspired her to
@@ -190,7 +193,7 @@ returning to America.[^49]
 
 ### Return to Activism in America
 
-De Cleyre was reinvigorated by her time in Britain and immediately
+de Cleyre was reinvigorated by her time in Britain and immediately
 returned to her writing and speaking engagements.[^50] She began writing
 regular reports on the United States for the *Freedom* newspaper in
 London, and started a translation of Jean Grave's *Moribund Society and
@@ -220,7 +223,7 @@ bullet embedded in her chest and two more were lodged in her back.[^56]
 Although the wounds were presumed to be fatal, she recovered after a few
 days.[^57]
 
-De Cleyre refused to identify or press charges against Helcher. She
+de Cleyre refused to identify or press charges against Helcher. She
 expressed empathy for his situation, due to his mental disorder and
 extreme poverty, which she believed had driven him to attempt such an
 act of violence.[^58] She publicly defended him and campaigned for his
@@ -263,7 +266,7 @@ giving speeches, organizing meetings and demonstrations. By April 1912,
 her health broke under fatigue.[^67] On April 17, she came down with an
 attack of otitis media and was moved to the St. Mary of Nazareth
 Hospital, where her infection was found to have spread to her
-brain.[^68] De Cleyre spent the last nine weeks of her life in pain in
+brain.[^68] de Cleyre spent the last nine weeks of her life in pain in
 her hospital bed, finally dying on June 20, 1912.[^69]
 
 Three days later, her body was buried at the
@@ -298,7 +301,7 @@ abolition of gender roles, which they saw as an extension of political
 authority into the personal domain, and for the establishment of women's
 self-determination.[^76]
 
-De Cleyre rejected the institutions of marriage and the nuclear family,
+de Cleyre rejected the institutions of marriage and the nuclear family,
 which she saw as inherently oppressive to women, as it positioned women
 as subservient to and dependent on men.[^77] She believed that the
 Church and State both played central roles in the oppression of women,
@@ -307,7 +310,7 @@ latter prohibited women from achieving economic independence.[^78]
 
 ### Freethought
 
-De Cleyre was a staunch opponent of the Christian Church, influenced by
+de Cleyre was a staunch opponent of the Christian Church, influenced by
 her time spent in a Catholic convent as a child, which had led her to
 reject superstition, embrace freethought and advocate for the separation
 of church and state.[^79] She came to believe that the "God-Idea"
@@ -316,7 +319,7 @@ liberty and women's rights.[^80]
 
 ## Legacy
 
-De Cleyre was eulogised in *Regeneración* and *Mother Earth*.[^81] Emma
+de Cleyre was eulogised in *Regeneración* and *Mother Earth*.[^81] Emma
 Goldman said that de Cleyre was "beautiful in her spiritual defiance and
 filled with the revolt of a flaming ideal".[^82] German
 anarcho-syndicalist
@@ -397,15 +400,13 @@ title="Category:Poets">Category:Poets</a>
 title="Category:Anarcha-Feminists">Category:Anarcha-Feminists</a>
 <a href="Category:Anarchist_Women" class="wikilink"
 title="Category:Anarchist Women">Category:Anarchist Women</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Avrich, Paul. *An American Anarchist: The Life of Voltairine de
     Cleyre*. Princeton: Princeton University Press, 1978, p. 19.
 
 [^2]: Avrich, 1978, pp. 18-19.
 
-[^3]: Avrich, 1978, p. 19.
+[^3]:
 
 [^4]: Avrich, 1978, pp. 19-20.
 
@@ -435,7 +436,7 @@ title="Category:Feature">Category:Feature</a>
 
 [^17]: Avrich, 1978, p. 40.
 
-[^18]: Avrich, 1978, p. 40.
+[^18]:
 
 [^19]: Avrich, 1978, p. 41.
 
@@ -476,13 +477,13 @@ title="Category:Feature">Category:Feature</a>
 
 [^37]: Avrich, 1978, p. 94.
 
-[^38]: Avrich, 1978, p. 94.
+[^38]:
 
 [^39]: Avrich, 1978, pp. 95-96.
 
 [^40]: Avrich, 1978, p. 97.
 
-[^41]: Avrich, 1978, p. 97.
+[^41]:
 
 [^42]: Avrich, 1978, pp. 97-98.
 

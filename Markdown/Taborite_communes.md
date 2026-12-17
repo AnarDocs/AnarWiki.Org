@@ -2,16 +2,15 @@
 
 # Taborite Communities
 
-![](Taborites.png "Taborites.png") Starting in 1419, during the
-Husserite Christian heretical revolution of Bohemia (in today's Czech
-Republic), a radical sect called the Taborites ran a network of
-communist and stateless towns, most prominently Tabor itself (near
-Prague), named after the Biblical mountain. Although the Taborites held
-onto their territory for decades, their experiment in anti-authoritarian
-communism ended after a couple years due to isolation and a failure to
-set up an economy capable of producing what people needed. As the
-Taborite movement shifted in a hierarchical direction, an anarchistic
-Adamite sect emerged. \<section end="intro" /\>
+Starting in 1419, during the Husserite Christian heretical revolution of
+Bohemia (in today's Czech Republic), a radical sect called the Taborites
+ran a network of communist and stateless towns, most prominently Tabor
+itself (near Prague), named after the Biblical mountain. Although the
+Taborites held onto their territory for decades, their experiment in
+anti-authoritarian communism ended after a couple years due to isolation
+and a failure to set up an economy capable of producing what people
+needed. As the Taborite movement shifted in a hierarchical direction, an
+anarchistic Adamite sect emerged. \<section end="intro" /\>
 
 # Taborite towns
 
@@ -130,8 +129,6 @@ Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 <a href="Category:Christian_Anarchists" class="wikilink"
 title="Category:Christian Anarchists">Category:Christian Anarchists</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Norman Cohn, *The Pursuit of the Millennium: Revolutionary
     millenarians and mystical anarchists of the Middle Ages* (London:

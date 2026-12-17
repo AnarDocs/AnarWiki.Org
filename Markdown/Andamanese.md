@@ -2,12 +2,6 @@
 
 # The Anamanese
 
-<figure>
-<img src="Great_Andamanese_-_two_men_-_1875.jpg"
-title="Great_Andamanese_-_two_men_-_1875.jpg" />
-<figcaption>Great_Andamanese_-_two_men_-_1875.jpg</figcaption>
-</figure>
-
 The Andamanese are a group of stateless peoples with egalitarian
 gatherer-hunter traditions in the Bay of Bengal's Andaman Islands,
 between India and Myanmar.
@@ -86,8 +80,6 @@ Vishvajit Pandya:
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
 Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: "Extinct: Andaman tribe’s extermination complete as last member
     dies," *Survival International*, 4 February 2010,

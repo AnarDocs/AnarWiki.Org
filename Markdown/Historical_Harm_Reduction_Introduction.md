@@ -165,7 +165,7 @@ title="Category:Stateless Societies">Category:Stateless Societies</a>
 title="Category:Community Justice">Category:Community Justice</a>
 <a href="Category:Restorative_Justice" class="wikilink"
 title="Category:Restorative Justice">Category:Restorative Justice</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Justice" class="wikilink"
 title="Category:Justice">Category:Justice</a>

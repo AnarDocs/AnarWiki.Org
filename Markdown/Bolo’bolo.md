@@ -175,8 +175,6 @@ Non-Fiction</a> <a href="Category:Anarchist_Utopias" class="wikilink"
 title="Category:Anarchist Utopias">Category:Anarchist Utopias</a>
 <a href="Category:Utopian_Fiction" class="wikilink"
 title="Category:Utopian Fiction">Category:Utopian Fiction</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
 Communities</a>

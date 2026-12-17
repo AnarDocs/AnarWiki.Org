@@ -2,6 +2,12 @@
 
 # 1848 Revolutions
 
+<figure>
+<img src="Horace_Vernet-Barricade_rue_Soufflot.jpg"
+title="Horace_Vernet-Barricade_rue_Soufflot.jpg" />
+<figcaption>Horace_Vernet-Barricade_rue_Soufflot.jpg</figcaption>
+</figure>
+
 In 1848, revolution broke out in fifty countries around the world, and
 although revolutionaries did not succeed in holding onto state power,
 their efforts transformed political common sense. Over subsequent
@@ -108,8 +114,8 @@ beginning June 1849.[^16]
 
 <references/>
 
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Revolutions" class="wikilink"
 title="Category:Revolutions">Category:Revolutions</a>
 

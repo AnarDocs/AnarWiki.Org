@@ -1,3 +1,5 @@
+# Overview
+
 The Free Republic of Wendland was a
 <a href="German_anti-nuclear_movement" class="wikilink"
 title="German anti-nuclear movement">German anti-nuclear movement</a>
@@ -32,9 +34,9 @@ had decided to respond with nonviolent, passive resistance. Police
 cleared the site, and barbed-wire fences were put up. That same day,
 protests occurred in over 25 cities.[^2]
 
-<references/>
-
 ## References
+
+<references/>
 
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian

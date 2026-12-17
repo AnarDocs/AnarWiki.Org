@@ -2,9 +2,10 @@
 
 ## Overview
 
-Prison is not merely a building with bars and walls—it is the most
-direct and brutal expression of state power over human life. From an
-anarchist perspective, the institution of
+![](Pentonvilleiso19.jpg "Pentonvilleiso19.jpg") Prison is not merely a
+building with bars and walls—it is the most direct and brutal expression
+of state power over human life. From an anarchist perspective, the
+institution of
 <a href="prison" class="wikilink" title="prison">prison</a> represents
 everything that is wrong with
 <a href="hierarchical_society" class="wikilink"

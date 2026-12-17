@@ -279,6 +279,8 @@ Battle of Chaeoronea, effectively subjecting Athens to Macedonian
 control. In 322, Macedonian general Antipater suppressed Athenian
 democracy and imposed oligarchical government on the city.[^22]
 
+## References
+
 <references/>
 
 [^1]: Alfred Zimmern, *The Greek Commonwealth: Politics and Economics in

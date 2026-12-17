@@ -2,6 +2,7 @@
 
 ## Overview
 
+![](Euro_coins_and_banknotes_(cropped).jpg "Euro_coins_and_banknotes_(cropped).jpg")
 **Anarchist perspectives on money** range from the reform of banking and
 currency to the abolition of money and wages altogether.
 <a href="Mutualism" class="wikilink" title="Mutualists">Mutualists</a>

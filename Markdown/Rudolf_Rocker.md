@@ -168,6 +168,10 @@ realities, he never disputes them.
 - <a href="Synoptic_View" class="wikilink" title="Synoptic View">Synoptic
   View</a>
 
+## References
+
+<references/>
+
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>
 <a href="Category:German_Anarchists" class="wikilink"

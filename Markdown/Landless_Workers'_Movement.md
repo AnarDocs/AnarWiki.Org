@@ -1037,5 +1037,5 @@ title="Category:Brazil">Category:Brazil</a>
 title="Category:South America">Category:South America</a>
 <a href="Category:Social_Movements" class="wikilink"
 title="Category:Social Movements">Category:Social Movements</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>

@@ -1,9 +1,15 @@
-![](Fifthsacredthing.webp "Fifthsacredthing.webp") At the start of
-Starhawk's novel *The Fifth Sacred Thing*, ninety-eight year-old Maya
-looks out at the anarchist-run city of San Francisco in the year 2048.
-Maya sees walkways and gardens where there used to be streets, bicycles
-and electric carts instead of cars, wind turbines instead of power
-plants:
+<figure>
+<img src="Fifthsacredthing.webp" title="Fifthsacredthing.webp" />
+<figcaption>Fifthsacredthing.webp</figcaption>
+</figure>
+
+# Overview
+
+At the start of Starhawk's novel *The Fifth Sacred Thing*, ninety-eight
+year-old Maya looks out at the anarchist-run city of San Francisco in
+the year 2048. Maya sees walkways and gardens where there used to be
+streets, bicycles and electric carts instead of cars, wind turbines
+instead of power plants:
 
 > The city was a mosaic of jewel-like colors set in green, veined by
 > streams and dotted with gleaming ponds and pools. Seen from above,
@@ -102,8 +108,8 @@ prisoners.[^15]
 title="Category:Anarchist Utopias">Category:Anarchist Utopias</a>
 <a href="Category:Utopian_Fiction" class="wikilink"
 title="Category:Utopian Fiction">Category:Utopian Fiction</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Starhawk, *The Fifth Sacred Thing* (New York: Bantam Books, 1993),
     1.

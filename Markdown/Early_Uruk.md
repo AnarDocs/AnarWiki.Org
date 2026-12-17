@@ -181,8 +181,6 @@ Societies</a> <a href="Category:Before_Common_Era" class="wikilink"
 title="Category:Before Common Era">Category:Before Common Era</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: David Graeber and David Wengrow, *The Dawn of Everything: A New
     History of Humanity* (New York: Farrar, Straus and Giroux, 2021),

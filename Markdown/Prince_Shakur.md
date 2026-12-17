@@ -92,6 +92,10 @@ of the Black anarchist podcast, The Dugout.
 - [4](https://www.youtube.com/@PrinceShakurYoutube)(YouTube: Prince
   Shakur)
 
+## References
+
+<references/>
+
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
 <a href="Category:Anarchists" class="wikilink"
@@ -104,5 +108,3 @@ title="Category:Jamaican anarchists">Category:Jamaican anarchists</a>
 title="Category:Queer Anarchism">Category:Queer Anarchism</a>
 <a href="Category:Black_Anarchists" class="wikilink"
 title="Category:Black Anarchists">Category:Black Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>

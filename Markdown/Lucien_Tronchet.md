@@ -1,3 +1,5 @@
+# Overview
+
 **Lucien Tronchet** (1902 (Geneva, Switzerland) — 1981) was an anarchist
 and Swiss trade unionist. Antifascist activities led him to prison.
 
@@ -18,6 +20,10 @@ internationale (Lausanne, 1971).
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

@@ -225,9 +225,7 @@ title="Category:Anarchists">Category:Anarchists</a>
 title="Category:Anarchist theorists">Category:Anarchist theorists</a>
 <a href="Category:Historians_of_anarchism" class="wikilink"
 title="Category:Historians of anarchism">Category:Historians of
-anarchism</a> <a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
-<a href="Category:AnarWiki" class="wikilink"
+anarchism</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
 
 [^1]: David Graeber, autobiographical account, davidgraeber.org.

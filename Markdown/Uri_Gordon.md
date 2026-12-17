@@ -1,3 +1,5 @@
+# Overview
+
 **Uri Gordon** (b. 30 Aug 1976) is an Israeli activist and academic. He
 is the author of Anarchy Alive!: Anti-Authoritarian Politics from
 Practice to Theory (Pluto Press). While completing his doctoral research
@@ -15,6 +17,10 @@ translator.
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

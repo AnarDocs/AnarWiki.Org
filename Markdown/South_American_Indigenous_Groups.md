@@ -122,6 +122,8 @@ Without Government: An Anthropology of Anarchy</a>:
 > cultural evolutionary doctrine. He also calls our attention to the
 > opposition and tension between reciprocity and leadership.
 
+## References
+
 <references/>
 
 [^1]: Such emphasis upon reciprocity perhaps implicitly over-emphasises

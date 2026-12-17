@@ -1,3 +1,5 @@
+# Overview
+
 **Fernando Tarrida del Mármol** (August 2, 1861–1915), was a
 <a href="Anarchism_in_Cuba" class="wikilink"
 title="Cuban anarchist">Cuban anarchist</a> writer. He was born in
@@ -19,6 +21,10 @@ title="Francesc Ferrer i Guàrdia">Francesc Ferrer i Guàrdia</a>.
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

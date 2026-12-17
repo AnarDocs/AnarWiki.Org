@@ -1,3 +1,5 @@
+# Overview
+
 **Gérard Lagorce** (1947 - 30 March 2023) was a French
 <a href="anarchism" class="wikilink" title="anarchist">anarchist</a> and
 psychologist. He was active in supporting striking workers, immigrant
@@ -9,6 +11,8 @@ solidarity and the anti-nuclear movement.
   title="Anarchism in France">Anarchism in France</a>
 
 ## References
+
+<references/>
 
 <https://libcom.org/article/lagorce-gerard-1947-2023-aka-hagar-dunor-aka-gege>
 

@@ -1,3 +1,5 @@
+# Overview
+
 From Harold Barclay,
 <a href="People_Without_Government:_An_Anthropology_of_Anarchy"
 class="wikilink"
@@ -71,6 +73,10 @@ Without Government: An Anthropology of Anarchy</a>:
 > Konkomba, in sum, exemplify a highly decentralised polity organised
 > along typical segmentary lines. They represent about as clear cut a
 > case of anarchy as one can find among African horticulturalists.
+
+## References
+
+<references/>
 
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian

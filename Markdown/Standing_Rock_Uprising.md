@@ -125,6 +125,8 @@ environmental impact assessment. By late 2023, courts were "hearing
 evidence from both sides to determine whether the pipeline should be
 shut down while the review is conducted."[^11]
 
+## References
+
 <references/>
 
 [^1]: Brian Ward, "Standing Rock: A Struggle for Land and Sovereignty,"

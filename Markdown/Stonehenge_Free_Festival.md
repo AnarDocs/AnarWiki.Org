@@ -18,6 +18,8 @@ Works</a>:
 > the several hundred people who came to set it up in an assault known
 > as the Battle of the Beanfield.
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

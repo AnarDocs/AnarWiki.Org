@@ -1,6 +1,10 @@
-\<section begin="intro" /\> **Charlie Chaplin** (16 April 1889 – 25
-December 1977) was an English comic actor, filmmaker and composer, best
-known for his silent-film character the Tramp and for features including
+\<section begin="intro" /\>
+
+# Overview
+
+**Charlie Chaplin** (16 April 1889 – 25 December 1977) was an English
+comic actor, filmmaker and composer, best known for his silent-film
+character the Tramp and for features including
 *<a href="The_Gold_Rush" class="wikilink" title="The Gold Rush">The Gold
 Rush</a>*,
 *<a href="City_Lights" class="wikilink" title="City Lights">City
@@ -173,8 +177,6 @@ Directed features:
 title="Category:Anarchists">Category:Anarchists</a>
 <a href="Category:Notable_Anarchists" class="wikilink"
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Charlie Chaplin, Wikipedia, retrieved 2026.
 

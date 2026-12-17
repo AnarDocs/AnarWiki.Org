@@ -139,6 +139,8 @@ Without Government: An Anthropology of Anarchy</a>:
 > off as privileged individuals. Here we have the beginning of a
 > proto-governmental structure.
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

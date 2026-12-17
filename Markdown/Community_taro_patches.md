@@ -77,6 +77,8 @@ An Emerging Framework for Exploring Post-Imperial Futures".[^1]
 > anarchism, and feminism takes shape, the praxis of innumerable
 > case-studies will inform its theoretical utility.
 
+## References
+
 <references/>
 
 <a href="Category:_AnarWiki" class="wikilink"

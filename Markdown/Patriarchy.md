@@ -232,8 +232,8 @@ title="Category:Relationships">Category:Relationships</a>
 title="Category:Social Systems">Category:Social Systems</a>
 <a href="Category:Oppression" class="wikilink"
 title="Category:Oppression">Category:Oppression</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Controversial_Concepts" class="wikilink"
 title="Category:Controversial Concepts">Category:Controversial
 Concepts</a> <a href="Category:Relationships" class="wikilink"

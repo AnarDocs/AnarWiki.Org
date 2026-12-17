@@ -1,3 +1,5 @@
+# Overview
+
 Harold Barclay,
 <a href="People_Without_Government:_An_Anthropology_of_Anarchy"
 class="wikilink"
@@ -127,6 +129,8 @@ Without Government: An Anthropology of Anarchy</a>:
 > of the person of their father. Again, in the environment of the Inuit,
 > co-operative activity is crucial, but self-reliance, learning to get
 > along on your own, is mandatory if one is to survive.
+
+## References
 
 <references>
 

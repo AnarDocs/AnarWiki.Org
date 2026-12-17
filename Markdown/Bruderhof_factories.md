@@ -1,7 +1,4 @@
-<figure>
-<img src="Bruderhof.jpg" title="Bruderhof.jpg" />
-<figcaption>Bruderhof.jpg</figcaption>
-</figure>
+# Overview
 
 The <a href="Wikipedia:Bruderhof_Communities" class="wikilink"
 title="Bruderhof">Bruderhof</a> (meaning “community of brethren”) are a

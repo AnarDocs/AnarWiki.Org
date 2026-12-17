@@ -94,6 +94,8 @@ systems, and his hearing in both ears has become increasingly poor.
 
 ## References
 
+<references/>
+
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
 

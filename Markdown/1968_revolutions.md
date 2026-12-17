@@ -161,6 +161,8 @@ not support the students. Riots broke out on 6 November in several
 cities. The government ordered all schools closed. In December, students
 called a general strike which workers from many industries joined.[^19]
 
+## References
+
 <references/>
 
 [^1]: Immanuel Wallerstein and Sharon Zukin, "1968, Revolution in the

@@ -255,8 +255,8 @@ title="Category:USA">Category:USA</a>
 title="Category:North America">Category:North America</a>
 <a href="Category:Direct_Action" class="wikilink"
 title="Category:Direct Action">Category:Direct Action</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: David Graeber, “The Shock of Victory” in *Revolutions in Reverse:
     Essays on Politics, Violence, Art, and Imagination* (New York:

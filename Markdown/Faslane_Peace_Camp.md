@@ -1,4 +1,6 @@
-![](Faslane.jpg "Faslane.jpg") From Peter Gelderloos, Anarchy Works[^1]:
+# Overview
+
+From Peter Gelderloos, Anarchy Works[^1]:
 
 > One such attempt is the Faslane Peace Camp, a land occupation outside
 > Scotland’s Faslane Naval Base, which houses Trident nuclear missiles.
@@ -14,9 +16,9 @@
 > base, and some of Scotland’s political parties have called for the
 > base to be closed down.
 
-<references/>
-
 ## References
+
+<references/>
 
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian

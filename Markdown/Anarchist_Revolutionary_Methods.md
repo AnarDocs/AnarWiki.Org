@@ -730,9 +730,7 @@ title="Category:Anarchist Theory">Category:Anarchist Theory</a>
 title="Category:Social Movements">Category:Social Movements</a>
 <a href="Category:Revolutionary_Strategies" class="wikilink"
 title="Category:Revolutionary Strategies">Category:Revolutionary
-Strategies</a> <a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
-<a href="Category:FAQ" class="wikilink"
+Strategies</a> <a href="Category:FAQ" class="wikilink"
 title="Category:FAQ">Category:FAQ</a>
 <a href="Category:Introduction" class="wikilink"
 title="Category:Introduction">Category:Introduction</a>

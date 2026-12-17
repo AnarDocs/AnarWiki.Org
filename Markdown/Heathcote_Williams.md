@@ -152,8 +152,6 @@ title="Category:Anarchists">Category:Anarchists</a>
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
 <a href="Category:Poets" class="wikilink"
 title="Category:Poets">Category:Poets</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Heathcote Williams, Wikipedia, retrieved 2026.
 

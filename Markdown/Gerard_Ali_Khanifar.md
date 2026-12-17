@@ -1,3 +1,5 @@
+# Overview
+
 **Gerard Ali Khanifar** (10 August 1950 - 21 February 1997) was a French
 <a href="anarchism" class="wikilink" title="anarchist">anarchist</a> and
 worker at Michelin.
@@ -25,6 +27,8 @@ studied the work of
   title="Anarchism in France">Anarchism in France</a>
 
 ## References
+
+<references/>
 
 <https://libcom.org/article/khanifar-gerard-ali-1950-1997>
 

@@ -260,6 +260,8 @@ Gore’s campaign offices with a giant Ronald McDonald puppet. Groups
 occupied a road in Buenos Aires, Argentina. More than 8,000 marched in
 Pakistan with a “Shut down the WTO” banner.[^31]
 
+## References
+
 <references/>
 
 [^1]: notes from nowhere, *We are Everywhere* (New York: Verso, 2003),

@@ -358,8 +358,6 @@ title="Category:20th Century">Category:20th Century</a>
 title="Category:21st Century">Category:21st Century</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Tine Faltin, "En rusten plattform og et kuleformet hus mener de er
     egne stater - Disse ni europeiske landene eksisterer egentlig ikke",

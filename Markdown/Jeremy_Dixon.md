@@ -1,3 +1,5 @@
+# Overview
+
 **Jeremy Dixon** is an
 <a href="anarchism" class="wikilink" title="anarchist">anarchist</a> and
 lawyer from Naarm/Melbourne, Australia.
@@ -8,6 +10,10 @@ the Gulf War.
 He has written the short piece *What is Anarchism? What is
 Anarcho-Syndicalism?* which can be read here:
 <http://www.spunk.org/texts/intro/sp001530.html>
+
+## References
+
+<references/>
 
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>

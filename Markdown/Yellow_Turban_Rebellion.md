@@ -1,8 +1,4 @@
-<figure>
-<img src="Yellow_Turban_Rebellion.jpg"
-title="Yellow_Turban_Rebellion.jpg" />
-<figcaption>Yellow_Turban_Rebellion.jpg</figcaption>
-</figure>
+# Overview
 
 China's Yellow Turban rebellion lasted from 184 to 205 CE. John Clark
 refers to the "Taoist Yellow Turbans, a revolutionary, egalitarian

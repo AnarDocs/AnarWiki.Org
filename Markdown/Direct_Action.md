@@ -2,6 +2,7 @@
 
 ## Overview
 
+![](Bardouxha_Mont_1893-mw-c.jpg "Bardouxha_Mont_1893-mw-c.jpg")
 **Direct action** is a form of activism in which participants use
 agency—for example economic power or political power—to achieve their
 goals. The aim of direct action is to either obstruct a certain practice

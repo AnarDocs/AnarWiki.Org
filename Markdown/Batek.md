@@ -2,12 +2,6 @@
 
 # Batek
 
-<figure>
-<img src="Keluarga_suku_Bateq_167.jpg"
-title="Keluarga_suku_Bateq_167.jpg" />
-<figcaption>Keluarga_suku_Bateq_167.jpg</figcaption>
-</figure>
-
 The Batek are an egalitarian, immediate-return foraging society in
 Malaysia.[^1] Anthropologist Ivan Tacey reports:
 
@@ -123,8 +117,6 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
 Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: James Woodburn, "Egalitarian Societies," *Man 17*, no. 3 (1982):
     433.

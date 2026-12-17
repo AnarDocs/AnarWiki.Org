@@ -1,7 +1,9 @@
 ## Overview
 
 **William Godwin** was an English journalist, novelist, and political
-philosopher regarded as the founder of philosophical anarchism.[^1] His
+philosopher regarded as the founder of
+<a href="philosophical_anarchism" class="wikilink"
+title="philosophical anarchism">philosophical anarchism</a>.[^1] His
 1793 treatise *An Enquiry Concerning Political Justice* argued that
 government corrupts and confines human development, and that the
 expansion of reason and knowledge would gradually render political
@@ -10,12 +12,14 @@ notably *Things as They Are; or, The Adventures of Caleb Williams*
 (1794), and later became father-in-law to the poet Percy Bysshe Shelley
 through his daughter Mary Shelley, author of *Frankenstein*.
 
-Though he wrote before the word "anarchism" was used as a political
-self-description, later anarchists including Peter Kropotkin identified
-Godwin as an intellectual forerunner of the tradition.[^2] Godwin
-himself never adopted the label, and his politics combined a radical
-rejection of coercive government with a lifelong suspicion of
-revolutionary organisation and collective agitation.
+Though he wrote before the word
+"<a href="anarchism" class="wikilink" title="anarchism">anarchism</a>"
+was used as a political self-description, later anarchists including
+<a href="Peter_Kropotkin" class="wikilink" title="Peter Kropotkin">Peter
+Kropotkin</a> identified Godwin as an intellectual forerunner of the
+tradition.[^2] Godwin himself never adopted the label, and his politics
+combined a radical rejection of coercive government with a lifelong
+suspicion of revolutionary organisation and collective agitation.
 
 ## Family
 

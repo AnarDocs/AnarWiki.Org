@@ -292,8 +292,6 @@ Communities</a> <a href="Category:21st_Century" class="wikilink"
 title="Category:21st Century">Category:21st Century</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Jon Burke, "Qalang Smangus: Successful Aboriginal Christian
     Anarchism in Taiwan," *Anarchist Studies* 32.1 (2024): 43–69

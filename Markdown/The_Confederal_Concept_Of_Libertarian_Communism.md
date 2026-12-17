@@ -187,5 +187,5 @@ title="Category:Spanish Civil War">Category:Spanish Civil War</a>
 title="Category:AnarWiki">Category:AnarWiki</a>
 <a href="Category:Anarchist_Transition" class="wikilink"
 title="Category:Anarchist Transition">Category:Anarchist Transition</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>

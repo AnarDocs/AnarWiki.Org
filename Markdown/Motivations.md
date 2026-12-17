@@ -167,8 +167,6 @@ title="Category:Work">Category:Work</a>
 title="Category:AnarWiki">Category:AnarWiki</a>
 <a href="Category:FAQ" class="wikilink"
 title="Category:FAQ">Category:FAQ</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Anarchist analysis of
     <a href="Indus_Valley_Civilization" class="wikilink"

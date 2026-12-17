@@ -1,5 +1,6 @@
 ## Overview
 
+![](01_partigiani_a_milano1.jpg "01_partigiani_a_milano1.jpg")
 **Anti-fascism** is opposition to
 <a href="Fascism" class="wikilink" title="fascist">fascist</a>
 ideologies, groups and individuals. The anti-fascist movement began in a
@@ -483,8 +484,8 @@ title="Category:Ideologies">Category:Ideologies</a>
 title="Category:Political movements">Category:Political movements</a>
 <a href="Category:Anti-racism" class="wikilink"
 title="Category:Anti-racism">Category:Anti-racism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: <http://www.romacivica.net/anpiroma/antifascismo/antifascismo3a.html>
 

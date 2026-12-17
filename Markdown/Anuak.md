@@ -1,3 +1,5 @@
+# Overview
+
 From Harold Barclay,
 <a href="People_Without_Government:_An_Anthropology_of_Anarchy"
 class="wikilink"
@@ -47,6 +49,8 @@ Without Government: An Anthropology of Anarchy</a>:
 > authority, based initially upon a ceremonial and symbolic role and
 > expanding in the south-east into a recognisable predatory form of
 > organisation.
+
+## References
 
 <references>
 

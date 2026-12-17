@@ -291,6 +291,8 @@ Ward Churchill commented, “the Jewish experience reveals with stark
 clarity the basic illogic at the core of pacifist conceptions of
 morality and political action.”[^53]
 
+## References
+
 <references/>
 
 [^1]: Yehuda Bauer, *They Chose Life: Jewish Resistance in the

@@ -1,3 +1,5 @@
+# Overview
+
 **Andrewism** (formerly **Saint Andrewism**),[^1] is an
 <a href="anarchism" class="wikilink" title="anarchist">anarchist</a>
 YouTuber, writer, artist and musician from Trinidad and Tobago. He began
@@ -102,8 +104,6 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 title="Category:Trinidad and Tobago anarchists">Category:Trinidad and
 Tobago anarchists</a> <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 <a href="Category:Black_Anarchists" class="wikilink"
 title="Category:Black Anarchists">Category:Black Anarchists</a>
 

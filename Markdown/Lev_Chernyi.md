@@ -262,8 +262,7 @@ title="Category:Writers">Category:Writers</a>
 title="Category:Executed anarchists">Category:Executed anarchists</a>
 <a href="Category:Victims_of_Bolshevism" class="wikilink"
 title="Category:Victims of Bolshevism">Category:Victims of
-Bolshevism</a> <a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
+Bolshevism</a>
 
 [^1]: Baksht, Dmitrii Alikseevich (2016). "Lev Chorny (P.D. Turchaninov)
     in Exile in Siberia (1907–1910): Documents of the Police Department

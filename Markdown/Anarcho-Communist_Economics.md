@@ -1,3 +1,5 @@
+# Overview
+
 **Anarcho-Communist Economics** represents an economic model based on
 the principles of freedom and solidarity, where distribution occurs
 according to need rather than ability to pay or work contribution. This

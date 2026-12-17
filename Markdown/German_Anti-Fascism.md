@@ -48,8 +48,8 @@ title="Catgeory:Germany">Catgeory:Germany</a>
 
 <a href="Category:Anti-Fascist" class="wikilink"
 title="Category:Anti-Fascist">Category:Anti-Fascist</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Mark Bray, *Antifa: The Anti-Fascist Handbook* (Brooklyn: Melville
     House, 2017), 22-23.

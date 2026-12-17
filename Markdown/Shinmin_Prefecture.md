@@ -295,8 +295,6 @@ title="Category:20th Century">Category:20th Century</a>
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Alan MacSimoin, "The Korean Anarchist Movement: a talk in Dublin,
     September 1991", *Anarchy Archives*,

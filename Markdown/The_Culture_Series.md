@@ -183,8 +183,8 @@ title="Category:Anarchist Concepts">Category:Anarchist Concepts</a>
 title="Category:Utopian Fiction">Category:Utopian Fiction</a>
 <a href="Category:Anarchist_Utopias" class="wikilink"
 title="Category:Anarchist Utopias">Category:Anarchist Utopias</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Banks, Iain M. *A Few Notes on the Culture*. 1994
 

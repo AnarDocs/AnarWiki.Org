@@ -94,5 +94,5 @@ title="Category:Environmentalism">Category:Environmentalism</a>
 title="Category:Syndicalism">Category:Syndicalism</a>
 <a href="Category:Economics" class="wikilink"
 title="Category:Economics">Category:Economics</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>

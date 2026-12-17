@@ -1,3 +1,5 @@
+# Overview
+
 **Yankev-Meyer Zalkind** (1875 - 1937) was a
 <a href="Judaism" class="wikilink" title="Jewish Orthodox rabbi">Jewish
 Orthodox rabbi</a>, an <a href="Anarcho-Communism" class="wikilink"
@@ -41,6 +43,8 @@ conclusion of the teachers of the Talmud was anarchism.[^5] He moved
 back to Palestine in 1933 and died in Haifa in 1937.[^6]
 
 ## References
+
+<references/>
 
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>

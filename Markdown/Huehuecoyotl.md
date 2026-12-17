@@ -15,6 +15,8 @@ The ecovillage no longer runs collective economic projects or regular
 coordinating meetings, but members still collectively own and manage the
 land.[^3]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

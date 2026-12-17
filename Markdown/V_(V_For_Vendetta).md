@@ -330,9 +330,7 @@ title="Category:V for Vendetta">Category:V for Vendetta</a>
 title="Category:Propaganda of the Deed">Category:Propaganda of the
 Deed</a> <a href="Category:Insurrectionary_Anarchism" class="wikilink"
 title="Category:Insurrectionary Anarchism">Category:Insurrectionary
-Anarchism</a> <a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
-<a href="Category:Anarchists" class="wikilink"
+Anarchism</a> <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>
 
 [^1]: Moore, Alan. V for Vendetta, Chapter II: Verwirrung, p. 15

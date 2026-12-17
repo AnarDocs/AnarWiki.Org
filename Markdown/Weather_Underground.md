@@ -1,6 +1,7 @@
 ## Overview
 
-The Weather Underground Organization (first known as Weatherman or the
+![](Weather_Underground_logo.svg "Weather_Underground_logo.svg") The
+Weather Underground Organization (first known as Weatherman or the
 Weathermen) was a militant anti-war group in the “United States” from
 1969 to 1977 that carried out many acts of vandalism against government
 and corporate property. They expected to inspire large numbers of
@@ -265,8 +266,8 @@ title="Category:Direct Action">Category:Direct Action</a>
 title="Category:USA">Category:USA</a>
 <a href="Category:North_America" class="wikilink"
 title="Category:North America">Category:North America</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Mark Rudd, *Underground: My Life with SDS and the Weathermen* (New
     York: HarperCollins, 2009), viii.

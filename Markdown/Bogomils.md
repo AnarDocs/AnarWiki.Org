@@ -1,11 +1,5 @@
 # The Bogomils
 
-<figure>
-<img src="Slavic_Bogomil_Cemetery_in_Chalkidona,_Thessaloniki.jpg"
-title="Slavic_Bogomil_Cemetery_in_Chalkidona,_Thessaloniki.jpg" />
-<figcaption>Slavic_Bogomil_Cemetery_in_Chalkidona,_Thessaloniki.jpg</figcaption>
-</figure>
-
 A Christian heresy founded in 10th-century Bulgaria by a priest named
 Bogamil, the Bogomils practiced civil disobedience and advocated
 anarchism, veganism, and sometimes free love. They allied with the

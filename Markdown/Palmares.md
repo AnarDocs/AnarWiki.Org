@@ -1,9 +1,4 @@
-<figure>
-<img
-src="Mapa_da_Capitania_de_Pernambuco,_com_representação_do_Quilombo_dos_Palmares_(1647).jpg"
-title="Mapa_da_Capitania_de_Pernambuco,_com_representação_do_Quilombo_dos_Palmares_(1647).jpg" />
-<figcaption>Mapa_da_Capitania_de_Pernambuco,_com_representação_do_Quilombo_dos_Palmares_(1647).jpg</figcaption>
-</figure>
+# Overview
 
 From 1605 to 1694 in Brazil, Palmares was a federation of between 10,000
 and 30,000 people, mostly runaway African slaves. Other residents

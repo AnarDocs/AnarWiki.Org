@@ -2,12 +2,6 @@
 
 # Abahlali baseMjondolo
 
-<figure>
-<img src="Abahlali_baseMjondolo_Logo.jpg"
-title="Abahlali_baseMjondolo_Logo.jpg" />
-<figcaption>Abahlali_baseMjondolo_Logo.jpg</figcaption>
-</figure>
-
 Abahili baseMjondolo, meaning "people of the shacks" in Zulu, is an
 anti-authoritarian movement in South Africa. In 2021, they had "more
 than 100 000 members in 86 branches across five provinces." The next
@@ -70,8 +64,6 @@ Communities</a> <a href="Category:21st_Century" class="wikilink"
 title="Category:21st Century">Category:21st Century</a>
 <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Abahlali baseMjondolo, "The country goes deeper into crisis as the
     unemployment rate increases," 7 June 2021,

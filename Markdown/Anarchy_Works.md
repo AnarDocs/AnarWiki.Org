@@ -1,3 +1,5 @@
+# Overview
+
 **Anarchy Works** is a book by
 <a href="Peter_Gelderloos" class="wikilink"
 title="Peter Gelderloos">Peter Gelderloos</a> that explains how an
@@ -167,5 +169,5 @@ You can read the full book here:
 title="Category:Anarchist books">Category:Anarchist books</a>
 <a href="Category:Books" class="wikilink"
 title="Category:Books">Category:Books</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>

@@ -441,7 +441,5 @@ title="Category:Economic Systems">Category:Economic Systems</a>
 title="Category:Anarchist Transition">Category:Anarchist Transition</a>
 <a href="Category:Alternative_Economics" class="wikilink"
 title="Category:Alternative Economics">Category:Alternative
-Economics</a> <a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
-<a href="Category:FAQ" class="wikilink"
+Economics</a> <a href="Category:FAQ" class="wikilink"
 title="Category:FAQ">Category:FAQ</a>

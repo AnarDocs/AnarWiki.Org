@@ -1,7 +1,4 @@
-<figure>
-<img src="Nergal.png" title="Nergal.png" />
-<figcaption>Nergal.png</figcaption>
-</figure>
+# Overview
 
 Mashkan-shapir was an ancient Mesopotamian city which the archeologists
 Elizabeth Stone and Paul Zimansky say had a "relatively uncentralized"

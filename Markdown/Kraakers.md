@@ -1,3 +1,5 @@
+# Overview
+
 The **Kraakers** (named for the sound a door makes when you crowbar it)
 or **Krakersrellen** is a
 <a href="Netherlands" class="wikilink" title="Dutch">Dutch</a>
@@ -125,8 +127,8 @@ title="Category:1968">Category:1968</a>
 title="Category:Kraakers">Category:Kraakers</a>
 <a href="Category:Anti-Fascism" class="wikilink"
 title="Category:Anti-Fascism">Category:Anti-Fascism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Georgy Katsiaficas,
     <a href="The_Subversion_of_Politics" class="wikilink"

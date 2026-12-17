@@ -1,8 +1,3 @@
-<figure>
-<img src="Paul_Avrich.jpg" title="Paul_Avrich.jpg" />
-<figcaption>Paul_Avrich.jpg</figcaption>
-</figure>
-
 ## Overview
 
 **Paul Avrich** (1931 - 2006) was a radical historian. He was born in
@@ -47,6 +42,10 @@ European anarchism that Avrich donated to the library.
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

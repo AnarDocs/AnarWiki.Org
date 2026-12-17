@@ -78,6 +78,8 @@ Service:
 > with body condition, such as weight. An individual's weight at weaning
 > correlates significantly with maternal rank.[^4]
 
+## References
+
 <references/>
 
 [^1]: Kiera Ladner, "Governing Within an Ecological Context: Creating an

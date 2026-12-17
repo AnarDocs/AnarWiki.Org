@@ -61,6 +61,8 @@ production is linked to increased rates of "chronic pulmonary disorders
 and hypertension \[and...\] mortality; lung cancer; and chronic heart,
 lung, and kidney disease."[^8]
 
+## References
+
 <references/>
 
 [^1]: Mark McGinley, “Appalachian mixed mesophyic forests,” *Encylopedia

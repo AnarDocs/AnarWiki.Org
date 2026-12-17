@@ -325,8 +325,8 @@ title="Category:20th Century">Category:20th Century</a>
 title="Category:1972">Category:1972</a>
 <a href="Category:1975" class="wikilink"
 title="Category:1975">Category:1975</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Bramble, Thomas & Kuhn, Rick. Labor's conflict: big business,
     workers and the politics of class. Cambridge University Press, 2011

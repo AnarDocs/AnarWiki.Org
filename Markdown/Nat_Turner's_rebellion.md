@@ -14,6 +14,8 @@ Joel Olson argues that the uprising exemplified "anarchistic tendencies"
 in Black freedom struggles and that it should "clearly count as one of
 the most important insurrections in American history".[^2]
 
+## References
+
 <references/>
 
 <a href="Category:Slavery" class="wikilink"

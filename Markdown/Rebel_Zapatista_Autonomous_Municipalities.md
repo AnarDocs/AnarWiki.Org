@@ -2,6 +2,7 @@
 
 ## Overview
 
+![](Ejército_Zapatista_de_Liberación_Nacional,_Flag.svg "Ejército_Zapatista_de_Liberación_Nacional,_Flag.svg")
 The **Rebel Zapatista Autonomous Municipalities** or **Municipios
 Autónomos Rebel des Zapatistas** (**MAREZ**) are an
 <a href="List_of_Anarchist_Societies" class="wikilink"
@@ -290,8 +291,8 @@ title="Category:1990s">Category:1990s</a>
 title="Category:20th Century">Category:20th Century</a>
 <a href="Category:Zapatistas" class="wikilink"
 title="Category:Zapatistas">Category:Zapatistas</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: <a href="Wikipedia" class="wikilink" title="Wikipedia">Wikipedia</a> -
     <https://en.wikipedia.org/wiki/Rebel_Zapatista_Autonomous_Municipalities>

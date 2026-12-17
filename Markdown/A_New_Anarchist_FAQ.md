@@ -12,7 +12,7 @@ The project was created as a response to the well-known
 Anarchist FAQ</a>, which the contributors argue suffers from ideological
 bias, is extraneous and overly complicated[^3], engages in
 well-poisoning[^4] and is an inadequate representation of diverse
-anarchist perspectives (especially the post-left). \<section end="intro"
+anarchist perspectives (especially the post-left).\<section end="intro"
 /\>
 
 It is worth pointing out some things about ziq as he is a figure of some
@@ -197,8 +197,6 @@ title="Category:Post-Left Anarchism">Category:Post-Left Anarchism</a>
 title="Category:21st Century">Category:21st Century</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:FAQ" class="wikilink"
-title="Category:FAQ">Category:FAQ</a>
 <a href="Category:Controversial" class="wikilink"
 title="Category:Controversial">Category:Controversial</a>
 

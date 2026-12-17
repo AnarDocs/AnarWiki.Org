@@ -203,8 +203,6 @@ title="Category:Anarchist books">Category:Anarchist books</a>
 title="Category:FAQ">Category:FAQ</a>
 <a href="Category:Books" class="wikilink"
 title="Category:Books">Category:Books</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Starhawk. "An Anarchist FAQ - Introduction". Infoshop. Retrieved
     May 5, 2010.

@@ -146,8 +146,6 @@ title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 title="Category:North America">Category:North America</a>
 <a href="Category:Matriarchy" class="wikilink"
 title="Category:Matriarchy">Category:Matriarchy</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: <https://www.wyandot.org/confederacy.htm>.
 

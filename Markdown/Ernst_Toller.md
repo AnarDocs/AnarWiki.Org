@@ -1,3 +1,5 @@
+# Overview
+
 **Ernst Toller** (born 1893
 <a href="December_1" class="wikilink" title="December 1">December 1</a>
 in Samotschin, Germany (now Szamocin, Poland) was a playwright, poet,
@@ -22,6 +24,10 @@ his Manhattan hotel room, convinced his plays are passé.
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

@@ -221,8 +221,6 @@ title="Category:Anarchist Societies">Category:Anarchist Societies</a>
 title="Category:Past Anarchist Societies">Category:Past Anarchist
 Societies</a> <a href="Category:Before_Common_Era" class="wikilink"
 title="Category:Before Common Era">Category:Before Common Era</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: R. Brian Ferguson, "The Prehistory of War and Peace in Europe and
     the Middle East" in ed. Douglas Fry, *War, Peace, and Human Nature:

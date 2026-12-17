@@ -1,4 +1,6 @@
-**Joan Peiró i Belis** (sometimes **Juan Peiró**) was a Catalan
+## Overview
+
+**Joan Peiró i Belis** (sometimes Juan Peiró) was a Catalan
 <a href="Anarchism" class="wikilink" title="anarchist">anarchist</a>
 activist, writer, editor of the anarchist newspaper
 *<a href="Solidaridad_Obrera_(periodical)" class="wikilink"

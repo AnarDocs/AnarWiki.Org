@@ -132,8 +132,6 @@ title="Category:Trans People">Category:Trans People</a>
 title="Category:Disabled People">Category:Disabled People</a>
 <a href="Category:British_People" class="wikilink"
 title="Category:British People">Category:British People</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: University of York faculty information
 

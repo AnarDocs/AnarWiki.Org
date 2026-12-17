@@ -109,6 +109,8 @@ From Harold Barclay, People Without Government [^1]:
 > their commands an and this, of course, is the keystone of a
 > governmental structure.
 
+## References
+
 <references/>
 
 [^1]: <a href="People_Without_Government:_An_Anthropology_of_Anarchy"

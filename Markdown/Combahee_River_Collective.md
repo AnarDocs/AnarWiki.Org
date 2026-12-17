@@ -1,10 +1,5 @@
 # Combahee River Collective
 
-<figure>
-<img src="CRC_statement.jpeg" title="CRC_statement.jpeg" />
-<figcaption>CRC_statement.jpeg</figcaption>
-</figure>
-
 Formed in 1974, the
 <a href="Wikipedia:Combahee_River_Collective" class="wikilink"
 title="Combahee River Collective">Combahee River Collective</a> (CRC)

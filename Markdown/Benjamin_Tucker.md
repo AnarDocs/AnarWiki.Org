@@ -1,3 +1,5 @@
+# Overview
+
 **Benjamin Tucker** (1854 - 1939) was America's leading proponent of
 <a href="individualist_anarchism" class="wikilink"
 title="individualist anarchism">individualist anarchism</a> in the 19th
@@ -346,6 +348,10 @@ or Communism.*
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

@@ -1,3 +1,5 @@
+# Overview
+
 **Frank Brand** (aka **Enrico Arrigoni**) (died 1986
 <a href="December_7" class="wikilink" title="December 7">December 7</a>
 aged 92) was a lathe operator, house painter, bricklayer, dramatist,
@@ -31,6 +33,10 @@ guerre…” ~ Peter Lamborn Wilson
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

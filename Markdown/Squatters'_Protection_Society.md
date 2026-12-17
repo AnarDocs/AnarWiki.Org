@@ -62,6 +62,8 @@ Action [^1]:
 > dependence and inertia: the difference between people who initiate
 > things and act for themselves and people to whom things just happen.
 
+## References
+
 <references/>
 
 [^1]: <a href="Anarchy_in_Action" class="wikilink"

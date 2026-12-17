@@ -240,8 +240,6 @@ title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 title="Category:Sri Lanka">Category:Sri Lanka</a>
 <a href="Category:Self-governance" class="wikilink"
 title="Category:Self-governance">Category:Self-governance</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Javier Sethness-Castro, "On Climate Satyagraha: Interview with
     Quincy Saul," *IWW Environmental Unionist Caucus*, 10 April 2015,

@@ -2,12 +2,6 @@
 
 # Minangkabau People
 
-<figure>
-<img src="Talempong_-_Sumatra_Barat.jpg"
-title="Talempong_-_Sumatra_Barat.jpg" />
-<figcaption>Talempong_-_Sumatra_Barat.jpg</figcaption>
-</figure>
-
 The Minangkabau are a matriarchal, stateless, and egalitarian people
 living in modern-day Indonesia.
 
@@ -49,6 +43,8 @@ hands of the women who pass it on to their daughters.[^6]
 The Minangkabau economic is agricultural, and their staple foods include
 rice, bananas, coconuts, and hot peppers.[^7]
 
+## References
+
 <references/>
 
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
@@ -59,8 +55,6 @@ title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 title="Category:Matriarchy">Category:Matriarchy</a>
 <a href="Category:Society" class="wikilink"
 title="Category:Society">Category:Society</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Sadiq Bhanbhro, " Indonesia’s Minangkabau culture promotes
     empowered Muslim women," *The Conversation*, 12 January 2017,

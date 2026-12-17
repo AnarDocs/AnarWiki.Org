@@ -1,3 +1,5 @@
+# Overview
+
 The Mapuche (meaning "people of the land"[^1]) are a group of
 traditionally anti-authoritarian indigenous communities living in Chile
 and Argentina. The Mapuche retained autonomy from the Inca Empire and

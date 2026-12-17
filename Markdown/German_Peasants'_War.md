@@ -90,6 +90,8 @@ Peter Gelderloos, Anarchy Works [^1]:
 > break out, in the hopes that one day the church and the state would be
 > destroyed for good.
 
+## References
+
 <references/>
 
 <a href="Category:Europe" class="wikilink"

@@ -5,6 +5,8 @@ title="Physics and anarchy">Physics and anarchy</a>.
 The universe shows tendencies toward diversity, self-organization, and
 connectedness.[^1]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

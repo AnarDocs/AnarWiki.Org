@@ -345,8 +345,6 @@ title="Category:21st Century">Category:21st Century</a>
 title="Category:Direct Democracy">Category:Direct Democracy</a>
 <a href="Category:Mutual_Aid" class="wikilink"
 title="Category:Mutual Aid">Category:Mutual Aid</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Wikipedia. "Twin Oaks Community." 2025.
 

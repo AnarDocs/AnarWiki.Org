@@ -4,6 +4,8 @@ title="Battle_for_Palm_Tree_Hill.jpg" />
 <figcaption>Battle_for_Palm_Tree_Hill.jpg</figcaption>
 </figure>
 
+# Overview
+
 Following many years of hidden and small-scale resistance, African
 slaves in the French colony of Saint Domingue (or San Domingo) rose up
 in 1791 against their colonizers and slave masters. By 1804, they
@@ -255,8 +257,8 @@ of the decentralized “hydra" forces:
 
 <references/>
 
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Nick Nesbitt, *Universal Emancipation: The Haitian Revolution and
     the radical Enlightenment* (Charlottesville: University of Virginia

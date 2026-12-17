@@ -363,8 +363,8 @@ decentralized and radically critical of the existing society.
 
 <references/>
 
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Black_Power" class="wikilink"
 title="Category:Black Power">Category:Black Power</a>
 <a href="Category:Black_Anarchists" class="wikilink"

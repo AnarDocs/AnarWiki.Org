@@ -16,6 +16,8 @@ Syrian movement's activities:
 > educating communities in closed-cycle methods: like trash recycling,
 > small scale bio gas producing and local fertilizing cycles."[^2]
 
+## References
+
 <references/>
 
 [^1]: Jaime Mishkin, "Incredible Activist Helps Set Up Urban Farms

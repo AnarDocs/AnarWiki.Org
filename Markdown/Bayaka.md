@@ -2,12 +2,6 @@
 
 # The Bayaka
 
-<figure>
-<img src="Baka_dancers_June_2006.jpg"
-title="Baka_dancers_June_2006.jpg" />
-<figcaption>Baka_dancers_June_2006.jpg</figcaption>
-</figure>
-
 "Bayaka" is an umbrella term for a group of Central African foraging
 peoples including the Ubangian language-speaking Baka, the Bantu
 language-speaking Aka and Mbendjele and smaller groups including the
@@ -130,8 +124,6 @@ laughs.[^19]
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
 Communities</a> <a href="Category:Anarchy_In_Action" class="wikilink"
 title="Category:Anarchy In Action">Category:Anarchy In Action</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Jerome Lewis, "Egalitarian social organisation among
     hunter-gatherers: the case of Mbendjele Bayaka," *Libcom*, 26 August

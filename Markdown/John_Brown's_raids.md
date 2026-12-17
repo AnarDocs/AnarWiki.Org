@@ -317,8 +317,8 @@ title="Category:Uprisings">Category:Uprisings</a>
 title="Category:Direct Action">Category:Direct Action</a>
 <a href="Category:Slavery" class="wikilink"
 title="Category:Slavery">Category:Slavery</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Emma Goldman, "Anarchism: What It Really Stands For," 1917,
     retrieved from

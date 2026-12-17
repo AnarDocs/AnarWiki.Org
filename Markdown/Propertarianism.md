@@ -409,8 +409,8 @@ title="Category:Property">Category:Property</a>
 title="Category:Concepts">Category:Concepts</a>
 <a href="Category:Capitalism" class="wikilink"
 title="Category:Capitalism">Category:Capitalism</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 <a href="Category:Controversial_Concepts" class="wikilink"
 title="Category:Controversial Concepts">Category:Controversial
 Concepts</a> <a href="Category:Critiques_of_Capitalism" class="wikilink"

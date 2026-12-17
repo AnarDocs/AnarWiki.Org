@@ -160,8 +160,7 @@ title="Category:Museum Directors">Category:Museum Directors</a>
 title="Category:Educators">Category:Educators</a>
 <a href="Category:Anti-Authoritarian_Activists" class="wikilink"
 title="Category:Anti-Authoritarian Activists">Category:Anti-Authoritarian
-Activists</a> <a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
+Activists</a>
 
 [^1]: Woodcock & Avakumović, 1990, p. 171
 

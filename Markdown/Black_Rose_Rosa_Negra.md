@@ -275,8 +275,6 @@ title="Category:North America">Category:North America</a>
 title="Category:AnarWiki">Category:AnarWiki</a>
 <a href="Category:Organizations" class="wikilink"
 title="Category:Organizations">Category:Organizations</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: <https://www.blackrosefed.org/about/history/>
 

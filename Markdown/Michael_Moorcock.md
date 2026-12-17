@@ -1,9 +1,12 @@
-\<section begin="intro" /\> **Michael Moorcock** (born 18 December 1939)
-is an English author whose output across science fiction, fantasy,
-literary fiction and criticism runs to well over a hundred novels,
-novellas and graphic novels, many of them explicitly anarchist in
-theme.[^1] He is best known for his stories of
-<a href="Elric_of_Melniboné" class="wikilink"
+\<section begin="intro" /\>
+
+# Overview
+
+**Michael Moorcock** (born 18 December 1939) is an English author whose
+output across science fiction, fantasy, literary fiction and criticism
+runs to well over a hundred novels, novellas and graphic novels, many of
+them explicitly anarchist in theme.[^1] He is best known for his stories
+of <a href="Elric_of_Melniboné" class="wikilink"
 title="Elric of Melniboné">Elric of Melniboné</a> and for the wider
 "Eternal Champion" cycle built around his concept of the Multiverse, and
 as editor of the British magazine
@@ -160,8 +163,6 @@ Moorcock's fiction includes:
 title="Category:Anarchists">Category:Anarchists</a>
 <a href="Category:Notable_Anarchists" class="wikilink"
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Michael Moorcock, Wikipedia, retrieved 2026.
 

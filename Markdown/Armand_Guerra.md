@@ -1,3 +1,5 @@
+# Overview
+
 **Armand Guerra** (died 1939
 <a href="March_10" class="wikilink" title="March 10">March 10</a>) was a
 <a href="Spain" class="wikilink" title="Spanish">Spanish</a> filmmaker
@@ -29,6 +31,10 @@ touches on aspects of his life.
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

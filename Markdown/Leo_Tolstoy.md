@@ -1,6 +1,9 @@
-\<section begin="intro" /\> **Leo Tolstoy** (9 September 1828 – 20
-November 1910) was a Russian novelist, essayist and religious thinker,
-author of
+\<section begin="intro" /\>
+
+# Overview
+
+**Leo Tolstoy** (9 September 1828 – 20 November 1910) was a Russian
+novelist, essayist and religious thinker, author of
 *<a href="War_and_Peace" class="wikilink" title="War and Peace">War and
 Peace</a>* and
 *<a href="Anna_Karenina" class="wikilink" title="Anna Karenina">Anna
@@ -181,8 +184,6 @@ the greatest apostle of non-violence the age had produced.
 title="Category:Anarchists">Category:Anarchists</a>
 <a href="Category:Notable_Anarchists" class="wikilink"
 title="Category:Notable Anarchists">Category:Notable Anarchists</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
 
 [^1]: Leo Tolstoy, Wikipedia, retrieved 2026.
 

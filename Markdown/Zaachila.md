@@ -297,8 +297,7 @@ title="Category:Central America">Category:Central America</a>
 title="Category:North America">Category:North America</a>
 <a href="Category:Anti-Authoritarian_Communities" class="wikilink"
 title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
-Communities</a> <a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+Communities</a>
 
 [^1]: [Enciclopedia de los Municipios de México Estado de Oaxaca – Villa
     de

@@ -1450,8 +1450,8 @@ title="Category:Uprisings">Category:Uprisings</a>
 title="Category:Revolutions">Category:Revolutions</a>
 <a href="Category:Worker_Uprisings" class="wikilink"
 title="Category:Worker Uprisings">Category:Worker Uprisings</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: **<a href="Ngô_Văn_Xuyet" class="wikilink" title="Ngô Văn Xuyet">Ngô Văn
     Xuyet</a> -**[1945: The Saigon

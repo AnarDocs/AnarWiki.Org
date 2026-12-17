@@ -1,3 +1,5 @@
+# Overview
+
 **Remedios Varo** (1908
 <a href="December_16" class="wikilink" title="December 16">December
 16</a> — 1963) was a
@@ -35,6 +37,10 @@ Dreams”
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

@@ -1,3 +1,5 @@
+# Overview
+
 **Maurice Brinton** was the pen name under which **Christopher Agamemnon
 Pallis** (2 December 1923, Bombay - 10 March 2005, London) wrote and
 translated for the British libertarian socialist group Solidarity from
@@ -60,6 +62,8 @@ Brinton, Maurice (Goodway, David ed). For Workers' Power: the selected
 writings of Maurice Brinton. AK Press. 2004. ISBN 1-904859-07-0
 
 ## References
+
+<references/>
 
 ^ British Medical Journal obituary, April 16 2005 ^ The Bolsheviks and
 Workers' Control introduction

@@ -156,6 +156,8 @@ ancestral lands where they planned to build “an eco-village, which will
 marry Indigenous living traditions with future-forward land management
 practices.”[^23]
 
+## References
+
 <references/>
 
 <a href="Category:AnarWiki" class="wikilink"

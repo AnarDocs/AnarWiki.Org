@@ -1,7 +1,5 @@
 \<section begin="intro" /\>
 
-# Anarchist Mutualist Economic Model
-
 ## Origins
 
 This model emerged as a response to both capitalist exploitation and the

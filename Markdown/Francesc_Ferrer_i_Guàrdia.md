@@ -1,3 +1,5 @@
+# Overview
+
 **Francesc Ferrer i Guàrdia** (January 10 1859 -
 <a href="October_12" class="wikilink" title="October 12">October 12</a>
 1909), (known as **Francisco Ferrer y Guardia** in Spanish and often
@@ -59,6 +61,10 @@ movements, mentioning that this was caused by his being "famished."
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>

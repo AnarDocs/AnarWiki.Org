@@ -2,11 +2,6 @@
 
 # Cheran, Mexico
 
-<figure>
-<img src="Cherán.jpeg" title="Cherán.jpeg" />
-<figcaption>Cherán.jpeg</figcaption>
-</figure>
-
 In 2011, the P'urhépecha town of Cherán (in Mexico) kicked out police,
 politicians, cartels, and unauthorized loggers. Since then, residents
 have horizontally self-governed while protecting their community and
@@ -184,8 +179,6 @@ title="Category:Anarchy In Action">Category:Anarchy In Action</a>
 title="Category:21st Century">Category:21st Century</a>
 <a href="Category:Mexico" class="wikilink"
 title="Category:Mexico">Category:Mexico</a>
-<a href="Category:Featured" class="wikilink"
-title="Category:Featured">Category:Featured</a>
 
 [^1]: Peter Gelderloos, *The Solutions Are Already Here: Tactics for
     Ecological Revolution From Below* (London: Pluto Press, 2022), 127.
