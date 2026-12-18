@@ -23,13 +23,19 @@ Anarchists share with early liberals a hostility to arbitrary power,
 inherited privilege and <a href="clerical_authority" class="wikilink"
 title="clerical authority">clerical authority</a>, and acknowledge that
 liberalism's radical wing once overlapped substantially with the early
-socialist and workers' movements.[^1] What divides anarchism from
-liberalism is not the value of liberty but the analysis of where
+socialist and workers' movements.[^1] What divides
+<a href="anarchism" class="wikilink" title="anarchism">anarchism</a>
+from liberalism is not the value of liberty but the analysis of where
 unfreedom comes from. Liberals locate it chiefly in the overreaching
-state and ground their politics in reform of that state; anarchists
-locate it in hierarchy as such — in the wage system, the property
-regime, the police, the school, the family, the colony — and reject the
-state as a vehicle for emancipation.
+<a href="state" class="wikilink" title="state">state</a> and ground
+their politics in
+<a href="Reformism" class="wikilink" title="reform">reform</a> of that
+state; anarchists locate it in
+<a href="hierarchy" class="wikilink" title="hierarchy">hierarchy</a> as
+such — in the wage system, the property regime, the
+<a href="police" class="wikilink" title="police">police</a>, the school,
+the <a href="family" class="wikilink" title="family">family</a>, the
+colony — and reject the state as a vehicle for emancipation.
 
 ## Origins
 
@@ -59,7 +65,9 @@ movement at a time when a substantial part of the workers' movement
 still aimed at abolishing the special privileges of landlords and
 capitalists and building an economy based on workers' cooperatives. It
 is from this overlapping zone that the American individualist anarchists
-Josiah Warren, Lysander Spooner and
+<a href="Josiah_Warren" class="wikilink" title="Josiah Warren">Josiah
+Warren</a>, <a href="Lysander_Spooner" class="wikilink"
+title="Lysander Spooner">Lysander Spooner</a> and
 <a href="Benjamin_Tucker" class="wikilink"
 title="Benjamin Tucker">Benjamin Tucker</a> drew, alongside
 <a href="Pierre-Joseph_Proudhon" class="wikilink"
@@ -69,17 +77,19 @@ France.[^4][^5]
 
 The decisive shift came around the middle of the nineteenth century,
 when the industrial capitalists had supplanted the landed elites as the
-dominant class in Britain. The main body of classical political economy
-made the transition
+dominant class in
+<a href="Britain" class="wikilink" title="Britain">Britain</a>. The main
+body of classical political economy made the transition
 <a href="Karl_Marx" class="wikilink" title="Marx">Marx</a> called the
 move to "vulgar political economy", taking up the role of hired
 ideological prizefighters for capitalist interests.[^6] The contrast
 between the early and late Herbert Spencer illustrates the change: the
 early Spencer, a disciple of Hodgskin, attacked the artificial property
 rights of the landed elites and regarded their rents as a species of
-taxation; the later Spencer, as Benjamin Tucker observed, demonstrated
-the evils of laws ostensibly passed to protect labor while never calling
-attention to the laws creating privilege and sustaining monopoly.[^7]
+<a href="Tax" class="wikilink" title="taxation">taxation</a>; the later
+Spencer, as Benjamin Tucker observed, demonstrated the evils of laws
+ostensibly passed to protect labor while never calling attention to the
+laws creating privilege and sustaining monopoly.[^7]
 
 ## Tendencies
 
@@ -423,6 +433,7 @@ liberal state superfluous rather than to capture or reform it.
 - <a href="Anarchist_Economics" class="wikilink"
   title="Anarchist Economics">Anarchist Economics</a>
 - <a href="Freedom" class="wikilink" title="Freedom">Freedom</a>
+- <a href="Ideology" class="wikilink" title="Ideology">Ideology</a>
 
 ## External links
 

@@ -1,14 +1,20 @@
+## Overview
+
 **Anarchism** has long had an association with the creative arts,
 particularly in music and literature. It shares these traits with other
 radical political movements, such as
 <a href="socialism" class="wikilink" title="socialism">socialism</a>,
 <a href="communism" class="wikilink" title="communism">communism</a> and
 even <a href="fascism" class="wikilink" title="fascism">fascism</a>.
-Some of this art, like punk rock, would become partially co-opted by
+Some of this art, like
+<a href="Punk_Rock" class="wikilink" title="punk rock">punk rock</a>,
+would become partially
+<a href="Co-optation" class="wikilink" title="co-opted">co-opted</a> by
 capitalist industry (a process called "recuperation" by the
 <a href="situationist" class="wikilink"
-title="situationist">situationists</a>). The famous social critic Zizek
-has defined this process as a "commodification of culture."
+title="situationist">situationists</a>). The famous social critic
+<a href="Zizek" class="wikilink" title="Zizek">Zizek</a> has defined
+this process as a "commodification of culture."
 
 The influence of anarchism is not always directly a matter of specific
 imagery or public figures, but may be seen in a certain stance towards
@@ -17,10 +23,9 @@ the liberation of the total human being and the imagination.
 ## Overview
 
 Anarchism had a large influence on French Symbolism of the late 19th
-century, such as that of Stéphane Mallarmé, who was quoting as saying
-"*Je ne sais pas d'autre bombe, qu'un livre.*" (I know of no bomb other
-than the book.) Its ideas infiltrated the cafes and cabarets of turn of
-the century Paris (see the Drunken Boat \#2).
+century, such as that of Stéphane Mallarmé, who was quoting as saying "I
+know of no bomb other than the book." Its ideas infiltrated the cafes
+and cabarets of turn of the century Paris (see the Drunken Boat \#2).
 
 More significantly, anarchists claim that 'strains' may be found in the
 works of the Dada group, whose
@@ -259,12 +264,12 @@ Main article: List of Anarchist Literature
 ### Theatre/Drama
 
 - Martin B. Duberman
-  - *Mother earth : an epic drama of Emma Goldman's life* (1991)
+  - *Mother earth: an epic drama of Emma Goldman's life* (1991)
 - Tom Stoppard
   - *The Coast of Utopia (A Trilogy)* (2002)
 - <a href="Howard_Zinn" class="wikilink" title="Howard Zinn">Howard
   Zinn</a>
-  - *Emma : a play in two acts about Emma Goldman, American anarchist*
+  - *Emma: a play in two acts about Emma Goldman, American anarchist*
     (2002)
 
 ### Film/video

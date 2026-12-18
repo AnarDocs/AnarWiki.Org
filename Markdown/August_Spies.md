@@ -1,7 +1,12 @@
-![](August_Spies_portrait.jpg "August_Spies_portrait.jpg") **August
-Vincent Theodore Spies**
-(<a href="December_10" class="wikilink" title="December 10">December
-10</a>, 1855 – November 11, 1887) was an
+<figure>
+<img src="August_Spies_portrait.jpg"
+title="August_Spies_portrait.jpg" />
+<figcaption>August_Spies_portrait.jpg</figcaption>
+</figure>
+
+## Overview
+
+**August Vincent Theodore Spies** (1855 – 1887) was an
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a>
 labor activist hanged under doubtful circumstances following a bomb
 attack on police at the Haymarket Riot.
@@ -56,7 +61,8 @@ sentenced to 15 years in prison.
 
 > Anarchism does not mean bloodshed; it does not mean robbery, arson,
 > etc. These monstrosities are, on the contrary, the characteristic
-> features of capitalism. Anarchism means peace and tranquility to all.
+> features of capitalism. Anarchism means peace and tranquility to
+> all.[^1]
 
 ## Trial
 
@@ -104,7 +110,7 @@ the surname Spies.
 - <a href=":Image:1880_census_Spies.gif" class="wikilink"
   title="1880 US Census">1880 US Census</a> with Spies in Chicago,
   Illinois
-- May day
+- <a href="May_Day" class="wikilink" title="May Day">May Day</a>
 - Boston Punk Rock band - August Spies (band)
 
 ## References
@@ -129,3 +135,5 @@ title="Category:Executed anarchists">Category:Executed anarchists</a>
 title="Category:German anarchists">Category:German anarchists</a>
 <a href="Category:Anarchopedia" class="wikilink"
 title="Category:Anarchopedia">Category:Anarchopedia</a>
+
+[^1]: <https://theanarchistlibrary.org/library/lucy-e-parsons-famous-speeches-of-the-eight-chicago-anarchists#toc4>
