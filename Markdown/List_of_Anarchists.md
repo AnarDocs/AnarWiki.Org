@@ -106,9 +106,9 @@ title="Netherlands">Netherlands</a> |  | 1889 |
 | <a href="Ashanti_Alston" class="wikilink" title="Ashanti Alston">Ashanti
 Alston</a> | Link | Post Modern anarchism | America | Former Black Panther | 1954 |
 | <a href="August_Reinsdorf" class="wikilink"
-title="August Reinsdorf">August Reinsdorf</a> | Link | Anarchism | Germany |  |  |
+title="August Reinsdorf">August Reinsdorf</a> | Link | Anarchism | Germany |  | 1849 |
 | <a href="August_Spies" class="wikilink" title="August Spies">August
-Spies</a> | [Link](https://theanarchistlibrary.org/category/author/august-spies) | Anarchism |  | One of the Haymarket Martyrs, Jewish Anarchist |  |
+Spies</a> | [Link](https://theanarchistlibrary.org/category/author/august-spies) | Anarchism |  | One of the Haymarket Martyrs, Jewish Anarchist | 1855 |
 | B |  |  |  |  |  |
 | <a href="BadMouse" class="wikilink" title="BadMouse">BadMouse</a> | Link | Anarchism | United Kingdom |  |  |
 | <a href="Barry_Commoner" class="wikilink" title="Barry Commoner">Barry
@@ -121,11 +121,11 @@ title="Benigno Andrade Garcia">Benigno Andrade Garcia</a> | Link | LS |  |  |  |
 | <a href="Benigno_Mancebo" class="wikilink"
 title="Benigno Mancebo">Benigno Mancebo</a> | Link | LS |  |  |  |
 | <a href="Benjamin_Tucker" class="wikilink"
-title="Benjamin Tucker">Benjamin Tucker</a> | [Link](https://theanarchistlibrary.org/category/author/benjamin-tucker) | Individualism | America |  |  |
+title="Benjamin Tucker">Benjamin Tucker</a> | [Link](https://theanarchistlibrary.org/category/author/benjamin-tucker) | Individualism | America |  | 1854 |
 | <a href="Bernard_Lazare" class="wikilink" title="Bernard Lazare">Bernard
 Lazare</a> | [Link](https://theanarchistlibrary.org/category/author/bernard-lazare) | Anarchism |  | Jewish Anarchist |  |
 | <a href="Big_Bill_Haywood" class="wikilink" title="Big Bill Haywood">Big
-Bill Haywood</a> | Link | LS |  | Trade Unionist |  |
+Bill Haywood</a> | Link | LS |  | Trade Unionist | 1869 |
 | <a href="Billy_MacQueen" class="wikilink" title="Billy MacQueen">Billy
 MacQueen</a> | Link | LS |  |  |  |
 | <a href="Bob_Black" class="wikilink" title="Bob Black">Bob Black</a> | [Link](https://theanarchistlibrary.org/category/author/bob-black) | Post-Leftism | America | Founder of post-leftism | 1951 |
@@ -134,7 +134,7 @@ title="Boris Franteschini">Boris Franteschini</a> | Link | LS |  |  |  |
 | <a href="Britta_Gröndahl" class="wikilink"
 title="Britta Gröndahl">Britta Gröndahl</a> | [Link](https://theanarchistlibrary.org/category/author/britta-grondahl) | Anarcho-Syndicalism |  | Teacher |  |
 | <a href="Buenaventura_Durruti" class="wikilink"
-title="Buenaventura Durruti">Buenaventura Durruti</a> | [Link](https://theanarchistlibrary.org/category/author/buenaventura-durruti) | Anarchism |  |  |  |
+title="Buenaventura Durruti">Buenaventura Durruti</a> | [Link](https://theanarchistlibrary.org/category/author/buenaventura-durruti) | Anarchism |  |  | 1896 |
 | C |  |  |  |  |  |
 | <a href="Carl_Einstein" class="wikilink" title="Carl Einstein">Carl
 Einstein</a> | [Link](https://theanarchistlibrary.org/category/author/carl-einstein) | Anarchism |  | Jewish Anarchist |  |
@@ -195,28 +195,36 @@ title="Elisha Moon WIlliams">Elisha Moon WIlliams</a> | [Link](https://theanarch
 | <a href="Elise_Ottesen-Jensen" class="wikilink"
 title="Elise Ottesen-Jensen">Elise Ottesen-Jensen</a> | Link | LS |  | Sex Educator, Journalist and Feminist |  |
 | <a href="Elisée_Reclus" class="wikilink" title="Elisée Reclus">Elisée
-Reclus</a> | [Link](https://theanarchistlibrary.org/category/author/elisee-reclus) | Anarchism |  |  |  |
+Reclus</a> | [Link](https://theanarchistlibrary.org/category/author/elisee-reclus) | Anarchism |  |  | 1830 |
 | <a href="Émile_Henry" class="wikilink" title="Émile Henry">Émile
-Henry</a> | [Link](https://theanarchistlibrary.org/category/author/emile-henry) | LS |  | Propagandist of the Deed |  |
+Henry</a> | [Link](https://theanarchistlibrary.org/category/author/emile-henry) | LS |  | Propagandist of the Deed | 1872 |
 | <a href="Emiliano_Zapata" class="wikilink"
 title="Emiliano Zapata">Emiliano Zapata</a> | [Link](https://theanarchistlibrary.org/category/author/emiliano-zapata-salazar) | Anarchism | <a href="Mexico" class="wikilink" title="Mexico">Mexico</a> | <a href="Zapatista" class="wikilink" title="Zapatista">Zapatista</a> |  |
 | <a href="Emma_Goldman" class="wikilink" title="Emma Goldman">Emma
 Goldman</a> | [Link](https://theanarchistlibrary.org/category/author/emma-goldman) | Anarchism | Russia | <a href="Anarcha-Feminism" class="wikilink"
-title="Feminist">Feminist</a> | 1869 |
+title="Feminist">Feminist</a>, Jewish Anarchist | 1869 |
 | <a href="Enrico_Baj" class="wikilink" title="Enrico Baj">Enrico Baj</a> | Link | LS |  | Painter |  |
 | <a href="Enrique_Martinez" class="wikilink"
 title="Enrique Martinez">Enrique Martinez</a> | Link | LS |  |  |  |
 | <a href="E._P._Thompson" class="wikilink" title="E. P. Thompson">E. P.
 Thompson</a> | Link | LS |  |  |  |
+| <a href="Eric_Drooker" class="wikilink" title="Eric Drooker">Eric
+Drooker</a> | Link | Anarchism |  | Jewish Anarchist |  |
+| <a href="Erich_Fromm" class="wikilink" title="Erich Fromm">Erich
+Fromm</a> | Link | Anarchism |  | Jewish Anarchist |  |
 | <a href="Erich_Mühsam" class="wikilink" title="Erich Mühsam">Erich
-Mühsam</a> | [Link](https://theanarchistlibrary.org/category/author/erich-muhsam) | Anarchism | Germany | Poet, Playwright | 1878 |
+Mühsam</a> | [Link](https://theanarchistlibrary.org/category/author/erich-muhsam) | Anarchism | Germany | Poet, Playwright, Jewish Anarchist | 1878 |
 | <a href="Ernestina_Cravello" class="wikilink"
 title="Ernestina Cravello">Ernestina Cravello</a> | Link | Anarcha-Feminsim | America |  | 1880 |
 | <a href="Ernesto_Screpanti" class="wikilink"
 title="Ernesto Screpanti">Ernesto Screpanti</a> | Link | LS |  |  |  |
 | <a href="Errico_Malatesta" class="wikilink"
 title="Errico Malatesta">Errico Malatesta</a> | [Link](https://theanarchistlibrary.org/category/author/errico-malatesta) | Anarchism Without Adjectives | Italy |  | 1853 |
+| <a href="Ezra_Heywood" class="wikilink" title="Ezra Heywood">Ezra
+Heywood</a> | [Link](https://theanarchistlibrary.org/category/author/ezra-heywood) | Anarchism |  | Jewish Anarchist |  |
 | F |  |  |  |  |  |
+| <a href="Fanya_Baron" class="wikilink" title="Fanya Baron">Fanya
+Baron</a> |  | Anarchism |  | Jewish Anarchist | 1887 |
 | <a href="Federica_Montsenny" class="wikilink"
 title="Federica Montseny">Federica Montseny</a> | Link | Anarchism | Spain |  | 1905 |
 | <a href="Felix_Carrasquer_Launed" class="wikilink"
@@ -226,19 +234,23 @@ title="Francesco Carmagnola">Francesco Carmagnola</a> | Link | LS |  |  |  |
 | <a href="Francisco_Denis_Diez" class="wikilink"
 title="Francisco Denis Diez">Francisco Denis Diez</a> | Link | LS |  | Doctor |  |
 | <a href="Francisco_Ferrer" class="wikilink"
-title="Francisco Ferrer">Francisco Ferrer</a> | [Link](https://theanarchistlibrary.org/category/author/francisco-ferrer) | Anarchism | Spain | founder of "modern school" |  |
+title="Francisco Ferrer">Francisco Ferrer</a> | [Link](https://theanarchistlibrary.org/category/author/francisco-ferrer) | Anarchism | Spain | Founder of "modern school" |  |
 | <a href="Frank_Kitz" class="wikilink" title="Frank Kitz">Frank Kitz</a> | [Link](https://theanarchistlibrary.org/category/author/frank-kitz) | LS |  | Dyer |  |
 | <a href="Fred_Charles" class="wikilink" title="Fred Charles">Fred
 Charles</a> | Link | LS |  |  |  |
 | <a href="Fredy_Perlman" class="wikilink" title="Fredy Perlman">Fredy
-Perlman</a> | [Link](https://theanarchistlibrary.org/category/author/fredy-perlman) | Anarchism |  |  |  |
+Perlman</a> | [Link](https://theanarchistlibrary.org/category/author/fredy-perlman) | LS |  |  |  |
 | G |  |  |  |  |  |
+| <a href="Gary_Snyder" class="wikilink" title="Gary Snyder">Gary
+Snyder</a> | [Link](https://theanarchistlibrary.org/category/author/gary-snyder) | Anarchism |  | Jewish Anarchism |  |
 | <a href="Gaston_Leval" class="wikilink" title="Gaston Leval">Gaston
 Leval</a> | [Link](https://theanarchistlibrary.org/category/author/gaston-leval) | LS |  |  |  |
 | <a href="George_Foulser" class="wikilink" title="George Foulser">George
 Foulser</a> | Link | LS |  |  |  |
 | <a href="George_Woodcock" class="wikilink"
 title="George Woodcock">George Woodcock</a> | [Link](https://theanarchistlibrary.org/library/george-woodcock-let-the-black-flag-fly) | Anarchism |  | Historian |  |
+| <a href="George_Engel" class="wikilink" title="George Engel">George
+Engel</a> |  | Anarchism | Germany | Jewish Anarchism | 1836 |
 | <a href="Georgi_Grigoriev" class="wikilink"
 title="Georgi Grigoriev">Georgi Grigoriev</a> | Link | LS |  |  |  |
 | <a href="Gerard_Ali_Khanifar" class="wikilink"
@@ -254,13 +266,14 @@ Durou</a> | Link | LS |  |  |  |
 | <a href="Giovanni_Marini" class="wikilink"
 title="Giovanni Marini">Giovanni Marini</a> | Link | LS |  |  |  |
 | <a href="Gustav_Landauer" class="wikilink"
-title="Gustav Landauer">Gustav Landauer</a> | [Link](https://theanarchistlibrary.org/category/author/gustav-landauer) | LS |  |  |  |
+title="Gustav Landauer">Gustav Landauer</a> | [Link](https://theanarchistlibrary.org/category/author/gustav-landauer) | Anarchism | Germany | Jewish Anarchist | 1870 |
+| <a href="Guy_Aldred" class="wikilink" title="Guy Aldred">Guy Aldred</a> | [Link](https://theanarchistlibrary.org/category/author/guy-a-aldred) | Anarcho-Communism | United Kingdom |  | 1886 |
 | <a href="Guy_Bourgeois" class="wikilink" title="Guy Bourgeois">Guy
 Bourgeois</a> | Link | LS |  |  |  |
 | <a href="Guy_Debord" class="wikilink" title="Guy Debord">Guy Debord</a> | [Link](https://theanarchistlibrary.org/category/author/guy-debord) | Situationism | France | Founder of <a href="Situationism" class="wikilink"
 title="Situationism">Situationism</a> |  |
 | H |  |  |  |  |  |
-| <a href="Hakim_Bey" class="wikilink" title="Hakim Bey">Hakim Bey</a> | [Link](https://theanarchistlibrary.org/category/author/hakim-bey) | Anarchism | America | <a href="TAZ" class="wikilink" title="TAZ">TAZ</a> theorist |  |
+| <a href="Hakim_Bey" class="wikilink" title="Hakim Bey">Hakim Bey</a> | [Link](https://theanarchistlibrary.org/category/author/hakim-bey) | Anarchism | America | <a href="TAZ" class="wikilink" title="TAZ">TAZ</a> theorist | 1945 |
 | <a href="Harold_Barclay" class="wikilink" title="Harold Barclay">Harold
 Barclay</a> | [Link](https://theanarchistlibrary.org/category/author/harold-barclay) | Anarcho-Pacifist |  | Anthropologist |  |
 | <a href="Harris_Brewis" class="wikilink" title="Harris Brewis">Harris
@@ -274,13 +287,17 @@ Htet Kyaw</a> | [Link](https://theanarchistlibrary.org/category/author/hein-htet
 title="Helmut Kirschey">Helmut Kirschey</a> | Link | LS |  |  |  |
 | <a href="Henri_Bouyé" class="wikilink" title="Henri Bouyé">Henri
 Bouyé</a> | Link | LS |  |  |  |
+| <a href="Herbert_Baum" class="wikilink" title="Herbert Baum">Herbert
+Baum</a> | Link | Anarchism |  | Jewish Anarchist |  |
 | <a href="Hermann_Hahn" class="wikilink" title="Hermann Hahn">Hermann
 Hahn</a> | Link | LS |  | Builder |  |
+| <a href="Howard_Zinn" class="wikilink" title="Howard Zinn">Howard
+Zinn</a> | [Link](https://theanarchistlibrary.org/category/author/howard-zinn) | Anarchism | America | Historian, Jewish Anarchist | 1922 |
 | <a href="Hwei-lin_Wei" class="wikilink" title="Hwei-lin Wei">Hwei-lin
 Wei</a> | Link | LS |  | Anthropologist |  |
 | I |  |  |  |  |  |
 | <a href="Iain_McKay" class="wikilink" title="Iain McKay">Iain McKay</a> | [Link](https://theanarchistlibrary.org/category/author/iain-mckay) | Anarchism |  | Prolific writer |  |
-| <a href="Ida_Mett" class="wikilink" title="Ida Mett">Ida Mett</a> | [Link](https://theanarchistlibrary.org/category/author/ida-mett) | LS |  |  |  |
+| <a href="Ida_Mett" class="wikilink" title="Ida Mett">Ida Mett</a> | [Link](https://theanarchistlibrary.org/category/author/ida-mett) | Anarchism |  | Jewish Anarchist |  |
 | <a href="Ignatious" class="wikilink" title="Ignatious">Ignatious</a> | [Link](https://theanarchistlibrary.org/category/author/ignatius) | LS |  |  |  |
 | <a href="Ilya_Kharkow" class="wikilink" title="Ilya Kharkow">Ilya
 Kharkow</a> | [Link](https://theanarchistlibrary.org/category/author/ilya-kharkow) | Anarchism | Ukraine |  |  |
@@ -323,7 +340,7 @@ Tompkins</a> | Link | LS |  | Priest |  |
 | <a href="Joe_Hill" class="wikilink" title="Joe Hill">Joe Hill</a> | [Link](https://theanarchistlibrary.org/category/author/joe-hill) | LS |  | Musician and Trade Unionist |  |
 | <a href="Joel_Olson" class="wikilink" title="Joel Olson">Joel Olson</a> | [Link](https://theanarchistlibrary.org/category/author/joel-olson) | LS |  |  |  |
 | <a href="Johann_Most" class="wikilink" title="Johann Most">Johann
-Most</a> | [Link](https://theanarchistlibrary.org/category/author/johann-most) | Anarchism |  |  |  |
+Most</a> | [Link](https://theanarchistlibrary.org/category/author/johann-most) | Anarchism | Bavaria |  | 1846 |
 | <a href="John_Holloway" class="wikilink" title="John Holloway">John
 Holloway</a> | [Link](https://theanarchistlibrary.org/category/author/john-holloway) | LS |  | Sociologist |  |
 | <a href="John_Zerzan" class="wikilink" title="John Zerzan">John
@@ -416,6 +433,8 @@ title="Luigi Camillo Berneri">Luigi Camillo Berneri</a> | Link | LS |  |  |  |
 Capetillo</a> | Link | LS |  | Trade Unionist and Feminist |  |
 | <a href="Lucien_van_der_Walt" class="wikilink"
 title="Lucien van der Walt">Lucien van der Walt</a> \[90\] | Link | LS |  |  |  |
+| <a href="Ludovic_Masse" class="wikilink" title="Ludovic Masse">Ludovic
+Masse</a> | Link | Anarcho-Pacfism | France | Fiction writer, teacher | 1900 |
 | M |  |  |  |  |  |
 | <a href="Manuel_Lozano_Guillen" class="wikilink"
 title="Manuel Lozano Guillen">Manuel Lozano Guillen</a> | Link | LS |  |  |  |
@@ -435,7 +454,7 @@ title="Martha Wüstemann">Martha Wüstemann</a> | Link | LS |  |  |  |
 | <a href="Marusya_Nikiforova" class="wikilink"
 title="Marusya Nikiforova">Marusya Nikiforova</a> | Link | LS | Ukraine |  |  |
 | <a href="Maurice_Brinton" class="wikilink"
-title="Maurice Brinton">Maurice Brinton</a> \[95\] | Link | LS |  |  |  |
+title="Maurice Brinton">Maurice Brinton</a> \[95\] | Link | LS | India | Neuroseurgeon | 1923 |
 | <a href="Max_Nettlau" class="wikilink" title="Max Nettlau">Max
 Nettlau</a> \[96\] | Link | Anarchism |  | Historian |  |
 | Max Stirner | Link | Egoism |  |  |  |
@@ -459,7 +478,7 @@ title="platformism">platformism</a> | 1889 |
 | <a href="Ngô_Văn_Xuyet" class="wikilink" title="Ngô Văn Xuyet">Ngô Văn
 Xuyet</a> \[101\] | Link | LS | Vietnam | Factory Worker and Trade Unionist |  |
 | <a href="Nicolas_Walter" class="wikilink" title="Nicolas Walter">Nicolas
-Walter</a> \[102\] | Link | LS |  |  |  |
+Walter</a> \[102\] | Link | Anarchism |  |  | 1924 |
 | <a href="Nicholas_Lazarevitch" class="wikilink"
 title="Nicholas Lazarevitch">Nicholas Lazarevitch</a> \[103\] | Link | LS |  |  |  |
 | <a href="Noam_Chomsky" class="wikilink" title="Noam Chomsky">Noam
@@ -518,7 +537,7 @@ title="Rebecca Edelsohn">Rebecca Edelsohn</a> | Link | Anarchism |  |  |  |
 | <a href="Renzo_Novatore" class="wikilink" title="Renzo Novatore">Renzo
 Novatore</a> | Link | Individualism | Italy |  |  |
 | <a href="Ricardo_Flores_Magón" class="wikilink"
-title="Ricardo Flores Magón">Ricardo Flores Magón</a> \[116\] | Link | Anarchism |  |  |  |
+title="Ricardo Flores Magón">Ricardo Flores Magón</a> \[116\] | Link | Anarchism | Mexico |  | 1874 |
 | <a href="Ricardo_Mella" class="wikilink" title="Ricardo Mella">Ricardo
 Mella</a> \[117\] | Link | LS |  |  |  |
 | <a href="Richard_Curlewis" class="wikilink"
@@ -551,12 +570,12 @@ title="Sascha Schapiro">Sascha Schapiro</a> | Link | LS |  | Soldier | 1890 |
 | <a href="Saul_Alinsky" class="wikilink" title="Saul Alinsky">Saul
 Alinsky</a> | Link | LS |  | Community Organizer | 1909 |
 | <a href="Sébastien_Faure" class="wikilink"
-title="Sébastien Faure">Sébastien Faure</a> \[127\] | Link | LS |  |  |  |
+title="Sébastien Faure">Sébastien Faure</a> \[127\] | Link | Synthesism |  |  | 1858 |
 | <a href="Senna_Hoy" class="wikilink" title="Senna Hoy">Senna Hoy</a> | Link | LS |  |  |  |
 | <a href="Shawn_Grenier" class="wikilink" title="Shawn Grenier">Shawn
 Grenier</a> | Link | LS |  |  |  |
 | <a href="Shmuel_Alexandrov" class="wikilink"
-title="Shmuel Alexandrov">Shmuel Alexandrov</a> | Link | LS |  | Jewish Religious Scholar |  |
+title="Shmuel Alexandrov">Shmuel Alexandrov</a> | Link | LS |  | Jewish Religious Scholar | 1865 |
 | <a href="Silvia_Rivera_Cusicanqui" class="wikilink"
 title="Silvia Cusicanqui">Silvia Cusicanqui</a> \[128\] | Link | LS |  | Sociologist and Historian |  |
 | <a href="Silvia_Federici" class="wikilink"
@@ -592,7 +611,7 @@ Lawson</a> \[132\] | Link | LS |  |  |  |
 | <a href="Tristan_Johnson" class="wikilink"
 title="Tristan Johnson">Tristan Johnson</a> | Link | LS | Canada |  |  |
 | U |  |  |  |  |  |
-| <a href="Uri_Gordon" class="wikilink" title="Uri Gordon">Uri Gordon</a> \[135\] | Link | Anarchism | Israel |  |  |
+| <a href="Uri_Gordon" class="wikilink" title="Uri Gordon">Uri Gordon</a> \[135\] | Link | Anarchism | Israel |  | 1976 |
 | V |  |  |  |  |  |
 | <a href="Vadim_Damier" class="wikilink" title="Vadim Damier">Vadim
 Damier</a> \[136\] | Link | Anarcho-Syndicalism |  | Historian |  |
@@ -605,7 +624,7 @@ title="Veritas et Caritas">Veritas et Caritas</a> | Link | LS | Australia |  |  
 | <a href="Victoria_Law" class="wikilink" title="Victoria Law">Victoria
 Law</a> \[138\] | Link | LS |  |  |  |
 | <a href="Victor_Serge" class="wikilink" title="Victor Serge">Victor
-Serge</a> \[139\] | Link | Anarchism |  |  |  |
+Serge</a> \[139\] | Link | Anarchism |  | Bolshevik, then Trotskyist, then Anarchist | 1890 |
 | <a href="Victor_Yarros" class="wikilink" title="Victor Yarros">Victor
 Yarros</a> \[140\] | Link | LS |  |  |  |
 | <a href="Viroqua_Daniels" class="wikilink"
@@ -622,13 +641,13 @@ Lane</a> \[144\] | Link | LS |  |  |  |
 Price</a> \[145\] | Link | Anarchism |  |  |  |
 | <a href="Wildcat" class="wikilink" title="Wildcat">Wildcat</a> \[146\] | Link | LS |  |  |  |
 | <a href="William_Batchelder_Greene" class="wikilink"
-title="William Batchelder Greene">William Batchelder Greene</a> \[147\] | Link | LS |  |  |  |
+title="William Batchelder Greene">William Batchelder Greene</a> \[147\] | Link | LS |  |  | 1819 |
 | <a href="William_C_Anderson" class="wikilink"
 title="William C Anderson">William C Anderson</a> \[148\] | Link | LS |  |  |  |
 | <a href="William_Gillis" class="wikilink" title="William Gillis">William
 Gillis</a> \[149\] | Link | Market Anarchism |  |  |  |
 | <a href="William_Godwin" class="wikilink" title="William Godwin">William
-Godwin</a> \[162\] | Link | PLS | United Kingdom | Pre-anarchist thinker |  |
+Godwin</a> \[162\] | Link | PLS | United Kingdom | Pre-anarchist thinker | 1756 |
 | <a href="Willi_Jelinek" class="wikilink" title="Willi Jelinek">Willi
 Jelinek</a> | Link | LS |  |  |  |
 | <a href="William_Morris" class="wikilink" title="William Morris">William

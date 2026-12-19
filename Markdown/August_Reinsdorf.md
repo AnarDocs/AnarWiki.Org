@@ -1,7 +1,9 @@
-**August Reinsdorf** was an
+## Overview
+
+**August Reinsdorf** (1849 - 1855) was an
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a>
-born in Germany in January 1849 in the village of Pegau and died in
-February 1885 in Halle.
+born in Germany in January in the village of Pegau and died in February
+in Halle.
 
 August was a socialist-anarchist who believed strongly in the rights of
 the workers and the common man. He attempted to assassinate the Emperor
@@ -20,19 +22,7 @@ politics,
 <a href="socialism" class="wikilink" title="socialism">socialism</a>,
 and anarchy.
 
-**August is credited with saying this:** *(in German)*
-
-"Die Arbeiter bauen Paläste und wohnen in armseligen Hütten; sie
-erzeugen alles und erhalten die ganze Staatsmaschine, und doch wird für
-sie nichts gethan; sie erzeugen alle Industrieprodukte, und doch haben
-sie wenig und schlecht zu essen; sie sind eine stets verachtete, rohe
-und abergläubische Masse voll Knechtsinns. Alles, was der Staat thut,
-hat allein die Tendenz, diese Verhältnisse ewig aufrecht zu erhalten.
-Die oberen Zehntausend sollen sich auf den Schultern der großen Masse
-erhalten. Soll dies wirklich ewig dauern? Ist eine Änderung nicht unsere
-Pflicht? Sollen wir ewig die Hände in den Schoß legen?"
-
-**Which, roughly translated, means:**
+**August is credited with this, which** **roughly translated, means:**
 
 "The workers build palaces and live in poor huts; they produce
 everything and maintain the whole state machine, and nevertheless

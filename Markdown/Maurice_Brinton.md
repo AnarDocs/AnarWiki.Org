@@ -1,9 +1,8 @@
 # Overview
 
-**Maurice Brinton** was the pen name under which **Christopher Agamemnon
-Pallis** (2 December 1923, Bombay - 10 March 2005, London) wrote and
-translated for the British libertarian socialist group Solidarity from
-1960 until the early 1980s.
+**Maurice Brinton** was the pen name under which Christopher Agamemnon
+Pallis (1923 - 2005, London) wrote and translated for the British
+libertarian socialist group Solidarity from 1960 until the early 1980s.
 
 According to David Goodway's introduction to a recent collection of his
 work:

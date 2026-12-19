@@ -1,10 +1,6 @@
 <a href="File:Magon.png" class="wikilink" title="framed">framed</a>
 
-**Ricardo Flores Magón**
-(<a href="September_16" class="wikilink" title="September 16">September
-16</a>, 1874–
-<a href="November_21" class="wikilink" title="November 21">November
-21</a>, 1922) a noted Mexican
+**Ricardo Flores Magón** (1874 – 1922) a noted Mexican
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a> and
 social reform activist, was born on Mexican Independence Day, in San
 Antonio Eloxochitlán, Oaxaca. He died at Leavenworth Penitentiary in

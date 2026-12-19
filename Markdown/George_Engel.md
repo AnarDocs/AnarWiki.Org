@@ -1,5 +1,4 @@
-**George Engel** (April 15, 1836 Cassel, Germany - November 11, 1887)
-was an
+**George Engel** (1836 - 1887) was an
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a> and
 labor union activist executed after the
 <a href="Haymarket_Riot" class="wikilink"
@@ -9,7 +8,7 @@ Parsons</a>,
 <a href="August_Spies" class="wikilink" title="August Spies">August
 Spies</a>, and
 <a href="Adolph_Fischer" class="wikilink" title="Adolph Fischer">Adolph
-Fischer</a>.
+Fischer</a>. Born in Cassel, Germany.
 
 ## Early Life
 

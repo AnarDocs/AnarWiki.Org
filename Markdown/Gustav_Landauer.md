@@ -1,14 +1,18 @@
-Gustav Landauer, 1870 - 1919, was the founder, in 1908, of the german
-"Sozialistisches Bund" (Socialist Federation). This organisation had the
-aim of bringing about libertarian socialism by starting rural,
+## Overview
+
+**Gustav Landauer** (1870 - 1919) was the founder, in 1908, of the
+German "Sozialistisches Bund" (Socialist Federation). This organisation
+had the aim of bringing about libertarian socialism by starting rural,
 self-managed, egalitarian communities, uniting agricultural, industrial
 and artisan work into a harmonious whole. He was most important
 theoretician of <a href="communitarian_anarchism" class="wikilink"
 title="communitarian anarchism">communitarian anarchism</a> in Germany
-during the pre-WW1 period, and many members of the wider community
-movement of the time saw him as being the theoretician of their movement
-too. At least one german community was named after him. Author of "Die
-Siedlung" (The settlement), 3rd Paper of the Socialist Federation.
+during the
+pre-<a href="World_War_I" class="wikilink" title="WW1">WW1</a> period,
+and many members of the wider community movement of the time saw him as
+being the theoretician of their movement too. At least one German
+community was named after him. Author of "Die Siedlung" (The
+settlement), 3rd Paper of the Socialist Federation.
 
 ## Die Siedlung:
 
@@ -62,7 +66,7 @@ writings](http://books.google.com/books?id=W8b3e0PdIc0C)", A Political
 Reader, Edited and Translated by Gabriel Kuhn, PM Press 2010, ISBN
 978-1-60486-054-2.
 
-## Citations
+## References
 
 <references />
 

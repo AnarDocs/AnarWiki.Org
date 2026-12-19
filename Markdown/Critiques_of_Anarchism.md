@@ -149,7 +149,7 @@ differences between people, making the goal of anarchism impossible.
 
 #### Lack of Plan
 
-Anarchism has no definite blueprint for what an anarchist would
+Anarchism has no definite blueprint for what an anarchist society would
 necessarily look like. This is intentional on the part of anarchists,
 but if one values a strict plan then it is nonetheless a criticism.
 
@@ -162,38 +162,34 @@ many negative consequences to be desirable.
 
 ## Notable anti-anarchist works
 
-- <a href="Anarchy_and_Scientific_Communism" class="wikilink"
-  title="Anarchy and Scientific Communism">Anarchy and Scientific
-  Communism</a> - <a href="Nikolai_Bukharin" class="wikilink"
-  title="Nikolai Bukharin">Nikolai Bukharin</a>
-- <a href="Anarchism_Or_Socialism_(Stalin)" class="wikilink"
-  title="Anarchism Or Socialism">Anarchism Or Socialism</a> -
-  <a href="Joseph_Stalin" class="wikilink" title="Joseph Stalin">Joseph
-  Stalin</a>
-- <a href="&quot;Left-Wing&quot;_Communism:_An_Infantile_Disorder"
-  class="wikilink"
-  title="&quot;Left-Wing&quot; Communism: An Infantile Disorder">"Left-Wing"
-  Communism: An Infantile Disorder</a> -
-  <a href="Vladimir_Lenin" class="wikilink"
-  title="Vladimir Lenin">Vladimir Lenin</a>
-- <a href="No_Cheers_For_Anarchism" class="wikilink"
-  title="No Cheers For Anarchism">No Cheers For Anarchism</a> -
-  <a href="Sheri_Berman" class="wikilink" title="Sheri Berman">Sheri
-  Berman</a>
-- <a href="On_Authority_(Book)" class="wikilink" title="On Authority">On
-  Authority</a> - <a href="Friedrich_Engels" class="wikilink"
-  title="Friedrich Engels">Friedrich Engels</a>
-- <a href="The_Historical_Failure_of_Anarchism" class="wikilink"
-  title="The Historical Failure of Anarchism">The Historical Failure of
-  Anarchism</a> -
-  <a href="Chris_Day" class="wikilink" title="Chris Day">Chris Day</a>
-- <a href="The_Poverty_of_Philosophy" class="wikilink"
-  title="The Poverty of Philosophy">The Poverty of Philosophy</a> -
-  <a href="Karl_Marx" class="wikilink" title="Karl Marx">Karl Marx</a>
-- <a href="The_Tyranny_Of_Structurelessness" class="wikilink"
-  title="The Tyranny of Structurelessness">The Tyranny of
-  Structurelessness</a> -
-  <a href="Jo_Freeman" class="wikilink" title="Jo Freeman">Jo Freeman</a>
+| Title | Author | Original Text |
+|----|----|----|
+| <a href="Anarchy_and_Scientific_Communism" class="wikilink"
+title="Anarchy and Scientific Communism">Anarchy and Scientific
+Communism</a> | <a href="Nikolai_Bukharin" class="wikilink"
+title="Nikolai Bukharin">Nikolai Bukharin</a> | [Link](https://www.marxists.org/archive/bukharin/works/1918/ps.htm) |
+| <a href="Anarchism_Or_Socialism_(Stalin)" class="wikilink"
+title="Anarchism Or Socialism">Anarchism Or Socialism</a> | <a href="Joseph_Stalin" class="wikilink" title="Joseph Stalin">Joseph
+Stalin</a> | [Link](https://www.marxists.org/reference/archive/stalin/works/1906/12/x01.htm) |
+| <a href="&quot;Left-Wing&quot;_Communism:_An_Infantile_Disorder"
+class="wikilink"
+title="&quot;Left-Wing&quot; Communism: An Infantile Disorder">"Left-Wing"
+Communism: An Infantile Disorder</a> | <a href="Vladimir_Lenin" class="wikilink"
+title="Vladimir Lenin">Vladimir Lenin</a> | [Link](https://socialist-alliance.org/sites/default/files/left-wing_communism.pdf) |
+| <a href="No_Cheers_For_Anarchism" class="wikilink"
+title="No Cheers For Anarchism">No Cheers For Anarchism</a> | <a href="Sheri_Berman" class="wikilink" title="Sheri Berman">Sheri
+Berman</a> | [Link](https://dissentmagazine.org/article/no-cheers-anarchism/) |
+| <a href="On_Authority_(Book)" class="wikilink" title="On Authority">On
+Authority</a> | <a href="Friedrich_Engels" class="wikilink"
+title="Friedrich Engels">Friedrich Engels</a> | [Link](https://www.marxists.org/archive/marx/works/1872/10/authority.htm) |
+| <a href="The_Historical_Failure_of_Anarchism" class="wikilink"
+title="The Historical Failure of Anarchism">The Historical Failure of
+Anarchism</a> | <a href="Chris_Day" class="wikilink" title="Chris Day">Chris Day</a> | [Link](https://theanarchistlibrary.org/library/chris-day-the-historical-failure-of-anarchism) |
+| <a href="The_Poverty_of_Philosophy" class="wikilink"
+title="The Poverty of Philosophy">The Poverty of Philosophy</a> | <a href="Karl_Marx" class="wikilink" title="Karl Marx">Karl Marx</a> | [Link](https://www.marxists.org/archive/marx/works/download/pdf/Poverty-Philosophy.pdf) |
+| <a href="The_Tyranny_Of_Structurelessness" class="wikilink"
+title="The Tyranny of Structurelessness">The Tyranny of
+Structurelessness</a> | <a href="Jo_Freeman" class="wikilink" title="Jo Freeman">Jo Freeman</a> | [Link](https://coco-net.org/wp-content/uploads/2012/08/tyranny.pdf) |
 
 ## See Also
 
@@ -203,7 +199,6 @@ many negative consequences to be desirable.
   title="Definition Misconceptions">Definition Misconceptions</a>
 - <a href="State_Infiltration_Claims" class="wikilink"
   title="State Infiltration Claims">State Infiltration Claims</a>
-- <a href="Moralism" class="wikilink" title="Moralism">Moralism</a>
 
 #### Objections
 
@@ -213,6 +208,7 @@ many negative consequences to be desirable.
   title="Dunbar&#39;s Number">Dunbar's Number</a>
 - <a href="Rapid_Social_Change" class="wikilink"
   title="Rapid Social Change">Rapid Social Change</a>
+- <a href="Moralism" class="wikilink" title="Moralism">Moralism</a>
 
 ## External Links
 

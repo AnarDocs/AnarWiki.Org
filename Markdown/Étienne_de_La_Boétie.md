@@ -1,4 +1,4 @@
-# Étienne de La Boétie
+## Overview
 
 **Étienne de La Boétie** (1530–1563) was a French magistrate, humanist,
 poet, and political theorist whose
@@ -166,7 +166,9 @@ title="Gustav Landauer">Gustav Landauer</a>,
 <a href="Bart_de_Ligt" class="wikilink" title="Bart de Ligt">Bart de
 Ligt</a>, and
 <a href="Simone_Weil" class="wikilink" title="Simone Weil">Simone
-Weil</a> all drew on the *Discourse*.[^5] Autonomist thinker
+Weil</a> all drew on the *Discourse*.[^5]
+<a href="Autonomism" class="wikilink" title="Autonomist">Autonomist</a>
+thinker
 <a href="John_Holloway" class="wikilink" title="John Holloway">John
 Holloway</a> cites him in *<a href="Crack_Capitalism" class="wikilink"
 title="Crack Capitalism">Crack Capitalism</a>* as a precursor to his
@@ -207,6 +209,11 @@ straight, but it is traceable.
 - *Œuvres complètes*, ed. Paul Bonnefon (Bordeaux: C. Gounouilhou, 1892)
 - *The Politics of Obedience: The Discourse of Voluntary Servitude*,
   trans. Harry Kurz (Black Rose Books, 1997). ISBN 1551640899.
+
+## See Also
+
+- <a href="Pre-Anarchist_Thinkers" class="wikilink"
+  title="Pre-Anarchist Thinkers">Pre-Anarchist Thinkers</a>
 
 ## External links
 

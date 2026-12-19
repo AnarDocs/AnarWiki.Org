@@ -1,3 +1,5 @@
+## Overview
+
 **Alter-globalization** (Alter-mondialization) is the name of an
 <a href="anti-capitalism" class="wikilink"
 title="anti-capitalist">anti-capitalist</a> social movement which
@@ -62,12 +64,14 @@ Social Forum.
 ## See also
 
 - Democratic globalization
-- <a href="anti-globalization" class="wikilink"
-  title="anti-globalization">anti-globalization</a>
+- <a href="Anti-globalization" class="wikilink"
+  title="Anti-globalization">Anti-globalization</a>
 
 ## External links
 
 - [Altermondialisme.net](http://www.altermondialisme.net/)
+
+## References
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*

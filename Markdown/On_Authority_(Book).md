@@ -1,6 +1,6 @@
 ## Overview
 
-Friedrich Engels' essay "On Authority" (1872) has been wielded by
+Friedrich Engels' essay "**On Authority**" (1872) has been wielded by
 <a href="Marxism" class="wikilink" title="Marxists">Marxists</a> for
 over 150 years as a supposed refutation of
 <a href="anarchism" class="wikilink" title="anarchism">anarchism</a>.
@@ -159,8 +159,8 @@ cannot be reconciled.
 
 Engels argues that "a revolution is certainly the most authoritarian
 thing there is" because it involves one part of the population imposing
-its will on another through violence.[^14]. This is one of the most
-often quoted sections of the essay.
+its will on another through violence.[^14] This is one of the most often
+quoted sections of the essay.
 
 ### The Class-Blind Analysis
 
@@ -439,7 +439,7 @@ Anarchism</a>
 [^1]: Friedrich Engels, "On Authority" (1872),
     <https://www.marxists.org/archive/marx/works/1872/10/authority.htm>
 
-[^2]: Engels, "On Authority"
+[^2]:
 
 [^3]: Mikhail Bakunin, "What is Authority?" in God and the State, cited
     in JudgeSabo, "Read On Authority"
@@ -449,7 +449,7 @@ Anarchism</a>
 [^5]: Andy Carloff (Punkerslut), "On Authority: A Response to Friedrich
     Engels"
 
-[^6]: Engels, "On Authority"
+[^6]:
 
 [^7]: An Anarchist FAQ, Section H.4.3
 
@@ -459,7 +459,7 @@ Anarchism</a>
 
 [^10]: Peter Kropotkin, The Conquest of Bread, Chapter 3
 
-[^11]: Engels, "On Authority"
+[^11]:
 
 [^12]: Karl Marx, Capital Vol. 1, cited in JudgeSabo, "Read On
     Authority"
@@ -467,13 +467,13 @@ Anarchism</a>
 [^13]: Friedrich Engels, Anti-Dühring, cited in An Anarchist FAQ,
     Section H.4.6
 
-[^14]: Engels, "On Authority"
+[^14]:
 
 [^15]: Errico Malatesta, His Life and Ideas, quoted in An Anarchist FAQ
 
 [^16]: An Anarchist FAQ, Section H.4.7
 
-[^17]: Punkerslut, "On Authority: A Response to Friedrich Engels"
+[^17]:
 
 [^18]: Mikhail Bakunin, "The Paris Commune" (1871)
 
@@ -482,9 +482,9 @@ Anarchism</a>
 [^20]: Burnett Bolloten, The Spanish Civil War: Revolution and
     Counterrevolution (1984)
 
-[^21]: Punkerslut, "On Authority: A Response to Friedrich Engels"
+[^21]:
 
-[^22]: Engels, "On Authority"
+[^22]:
 
 [^23]: An Anarchist FAQ, Section H.4.2
 
@@ -496,6 +496,6 @@ Anarchism</a>
 
 [^27]: An Anarchist FAQ, Section H.4.5
 
-[^28]: JudgeSabo, "Read On Authority"
+[^28]:
 
 [^29]: Mikhail Bakunin, The Political Philosophy of Bakunin

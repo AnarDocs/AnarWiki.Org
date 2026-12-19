@@ -1,7 +1,8 @@
-by Barbara Alice Mann and Heide Goettner-Abendroth. Original text at:
-[1](https://matriarchalstudies.com/).
+## Overview
 
-Although this study does not speak specifically about anarchism it does
+A study by Barbara Alice Mann and Heide Goettner-Abendroth.
+
+Although this study does not speak specifically about Anarchism it does
 bring out some interesting research about the role of non-hierarchal
 societies that have often been interpreted as being matriarchal.
 
@@ -140,8 +141,6 @@ interpretations[^1].
 - <a href="Bonobo" class="wikilink" title="Bonobo Apes">Bonobo Apes</a>
 - <a href="Southeast_Matriarchies" class="wikilink"
   title="Southeast Matriarchies">Southeast Matriarchies</a>
-- <a href="Matriarchal_Studies" class="wikilink"
-  title="Matriarchal Studies">Matriarchal Studies</a>
 - <a href="Pendulum_of_power" class="wikilink"
   title="Pendulum of power">Pendulum of power</a>
 - <a href="Minoan_Crete" class="wikilink" title="Minoan Crete">Minoan
@@ -150,6 +149,10 @@ interpretations[^1].
   title="Minangkabau">Minangkabau</a>
 - <a href="SCUM_Manifesto" class="wikilink" title="SCUM Manifesto">SCUM
   Manifesto</a>
+
+## External Links
+
+- [Original text](https://matriarchalstudies.com/)
 
 ## References
 

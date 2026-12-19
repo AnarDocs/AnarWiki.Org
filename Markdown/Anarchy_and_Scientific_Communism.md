@@ -102,6 +102,8 @@ their suppression by the Bolshevik state.
   Communism](https://theanarchistlibrary.org/library/luigi-fabbri-anarchy-and-scientific-communism-by-luigi-fabbri#toc4)
 - [Anark Rebuts Bukharin](https://youtu.be/uojU7NjWRPY)
 
+## References
+
 [^1]: <https://www.marxists.org/archive/bukharin/works/1918/ps.htm>
 
 [^2]:

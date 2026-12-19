@@ -3,13 +3,11 @@
 <figcaption>Johann_Most_2.jpg</figcaption>
 </figure>
 
-**Johann Joseph Most** (February 5, 1846–
-<a href="March_17" class="wikilink" title="March 17">March 17</a>, 1906)
-was a German-American
+**Johann Joseph Most** (1846 – 1906) was a German-American
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a> and
 orator, who in the late 19th century began to advocate the use of
-violence to achieve revolutionary political and social change. He is
-best known for popularizing the strategy of
+violence to achieve revolutionary political and social change. Best
+known for popularizing the strategy of
 "<a href="propaganda_of_the_deed" class="wikilink"
 title="propaganda of the deed">propaganda of the deed</a>," which
 promoted direct action against individuals or institutions (including

@@ -2,12 +2,12 @@
 
 ## Overview
 
-**Howard Zinn** (24 August 1922 – 27 January 2010) was an American
-historian, playwright and activist, best known for *A People's History
-of the United States* (1980), a history of the country told from the
-standpoint of the enslaved, the dispossessed and the working class
-rather than of its rulers.[^1] Asked directly in a 2008 interview where
-he stood politically, Zinn stated plainly, I am an
+**Howard Zinn** (1922 – 2010) was an American historian, playwright and
+activist, best known for *A People's History of the United States*
+(1980), a history of the country told from the standpoint of the
+enslaved, the dispossessed and the working class rather than of its
+rulers.[^1] Asked directly in a 2008 interview where he stood
+politically, Zinn stated plainly, I am an
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a>,
 and according to anarchist principles nation states become obstacles[^2]
 to genuine human solidarity across borders. Elsewhere he described his

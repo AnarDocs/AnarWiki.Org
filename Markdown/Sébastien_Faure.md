@@ -7,8 +7,8 @@ title="Fauresebastien_police.jpg" />
 ## Overview
 
 **Sébastien Faure** was a <a href="Anarchism_in_France" class="wikilink"
-title="French anarchist">French anarchist</a> (January 6 1858
-(Saint-Etienne) - July 14 1942 (Royan).
+title="French anarchist">French anarchist</a> (1858 - 1942). He was born
+in Saint-Etienne, and died in Royan
 
 ## Family
 
@@ -87,8 +87,10 @@ Page](https://theanarchistlibrary.org/category/author/sebastien-faure)
 
 - <a href="Anarchism_in_France" class="wikilink"
   title="Anarchism in France">Anarchism in France</a>
-- Synthesis Anarchism
-- Dreyfus Affair
+- <a href="Synthesis_Anarchism" class="wikilink"
+  title="Synthesis Anarchism">Synthesis Anarchism</a>
+- <a href="Dreyfus_Affair" class="wikilink" title="Dreyfus Affair">Dreyfus
+  Affair</a>
 - <a href="Anarchism_And_Education" class="wikilink"
   title="Anarchism And Education">Anarchism And Education</a>
 
