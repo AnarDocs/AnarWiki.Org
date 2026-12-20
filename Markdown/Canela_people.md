@@ -1,20 +1,22 @@
 \<section begin="intro" /\>
 
-# The Canela People
+## Overview
 
-The Canela people, in what's now "Maranhão, Brazil," traditionally
-relied on a mix of gathering, hunting and gardening. Anthropologists
-William Crocker and Jean Crocker describe their society as "relatively
-egalitarian" with "minimal material resources and ceremonial
-hierarchy."[^1] \<section end="intro" /\> They've been pushed off about
-90 percent of their land since the early nineteenth century, they have
-shifted to a predominantly gardening-based mode of subsistence with
-gathering and hunting providing much less of their food. For the Canela,
-gardening is a means of resisting assimilation and maintaining autonomy.
-A Canela member named Renato has explained how gardening enables them to
-maintain a relative autonomy: "Today we are still preoccupied with
-creating gardens. Why? To not suffer from hunger. Because having rice,
-beans, fava beans, maize, peanut — then one can survive."[^2]
+The Canela people, in what's now "Maranhão,
+<a href="Brazil" class="wikilink" title="Brazil">Brazil</a>,"
+traditionally relied on a mix of gathering, hunting and gardening.
+Anthropologists William Crocker and Jean Crocker describe their society
+as "relatively egalitarian" with "minimal material resources and
+ceremonial hierarchy."[^1] \<section end="intro" /\> They've been pushed
+off about 90 percent of their land since the early nineteenth century,
+they have shifted to a predominantly gardening-based mode of subsistence
+with gathering and hunting providing much less of their food. For the
+Canela, gardening is a means of resisting assimilation and maintaining
+autonomy. A Canela member named Renato has explained how gardening
+enables them to maintain a relative autonomy: "Today we are still
+preoccupied with creating gardens. Why? To not suffer from hunger.
+Because having rice, beans, fava beans, maize, peanut — then one can
+survive."[^2]
 
 # Culture
 
@@ -108,4 +110,4 @@ title="Category:Matriarchy">Category:Matriarchy</a>
 
 [^8]: Crocker and Crocker, 119.
 
-[^9]: Connors, " Subsistence Gardening as Resistance."
+[^9]:

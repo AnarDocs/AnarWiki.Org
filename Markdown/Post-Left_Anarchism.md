@@ -313,7 +313,7 @@ Ian McKay has responded to both Staudenmaier's line of argument and to
 Lawrence Jarach's essay *Leftism 101*, arguing that post-left
 anarchism's core terms remain too vague to sustain serious debate and
 that many of its positive claims — organising at the point of
-production, federating from below, favouring direct action over party
+production, federating from below, favoring direct action over party
 politics — simply restate long-standing anarchist positions from Bakunin
 and Kropotkin under a new label.[^41] He disputes Black's claim that
 Italian syndicalism converged with fascism, arguing that the syndicalist
@@ -331,6 +331,36 @@ than adjusting their vocabulary to a political climate in which
 > libertarian ideas and is so redundant. At its worse, it simply allows
 > some comrades to feel smug and insult others while systematically
 > attacking the core ideas of anarchism.[^44]
+
+### The Question of Revolution
+
+In a letter written to various prominent post-leftists in an informal
+response/debate between
+<a href="Iain_Mckay" class="wikilink" title="Iain Mckay">Iain Mckay</a>,
+<a href="Jason_McQuinn" class="wikilink" title="Jason McQuinn">Jason
+McQuinn</a>,
+<a href="Bob_Black" class="wikilink" title="Bob Black">Bob Black</a>,
+and an anonymous writer
+
+> Moving onto the “dual power” question (an expression I don’t
+> particularly like, incidentally, as I thought I had indicated in my
+> letter). Apparently forming such “armed revolutionary organisations”
+> as “soviets, factory committees, and peasant committees” and other
+> organs popular self-management cannot be “viewed as anything other
+> than a proto-State.”...
+>
+> Tell you what. Someone please explain how “post-left” anarchists see a
+> revolution developing without federations of factory committees,
+> neighbourhood assemblies and militia columns as well as all the other
+> popular organisations anarchists like Bakunin and Kropotkin advocated
+> and are dismissed by some as a “proto-state.” Does “post-left”
+> anarchism have any concrete suggestions, however vague, on how to
+> solve the problems every revolution has faced? Enlighten me about how
+> a revolution will defend and organise itself without embracing the
+> ideas advocated by these anarchist thinkers? It should make
+> interesting reading to see how “post-leftists” avoid the “false ideas
+> and sloppy thinking” derived from such anarchists as Bakunin,
+> Kropotkin and Malatesta on this and other important issues![^45]
 
 ## See Also
 
@@ -458,4 +488,6 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 
 [^43]:
 
-[^44]: <https://theanarchistlibrary.org/library/anarcho-letters-to-anarchy-on-platformism#toc1>
+[^44]: <https://theanarchistlibrary.org/library/anarcho-letters-to-anarchy-on-platformism#toc3>
+
+[^45]:

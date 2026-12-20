@@ -1,10 +1,15 @@
 ## Overview
 
-**Propaganda of the deed** is a form of direct action where the action
-itself serves as propaganda to inspire others toward social revolution.
-Rather than convincing people through words alone, propaganda of the
-deed demonstrates anarchist principles through concrete acts of defiance
-against authority, property, and the state.
+**Propaganda of the deed** is a form of
+<a href="direct_action" class="wikilink" title="direct action">direct
+action</a> where the action itself serves as propaganda to inspire
+others toward <a href="social_revolution" class="wikilink"
+title="social revolution">social revolution</a>. Rather than convincing
+people through words alone, propaganda of the deed demonstrates
+Anarchist principles through concrete acts of defiance against
+authority,
+<a href="property" class="wikilink" title="property">property</a>, and
+the <a href="state" class="wikilink" title="state">state</a>.
 
 ## Origins
 
@@ -19,17 +24,21 @@ they are educated, but educated when they are free."[^2] To him, all
 citizens should cooperate with social revolution through conspiracies
 and direct action against the ruling class.
 
-The theory was formalized in 1869 by Russian revolutionaries Mikhail
-Bakunin and Sergey Nechayev, who favored insurrectionary direct action
-over "pointless propaganda" disconnected from reality. In August 1870,
-Bakunin called for revolutionaries to propagate revolutionary principles
-through deeds rather than words, believing revolutionary actors should
-focus on acts of destruction as a necessary prelude to social
-revolution.[^3]
+The theory was formalized in 1869 by Russian revolutionaries
+<a href="Mikhail_Bakunin" class="wikilink"
+title="Mikhail Bakunin">Mikhail Bakunin</a> and
+<a href="Sergey_Nechayev" class="wikilink"
+title="Sergey Nechayev">Sergey Nechayev</a>, who favored insurrectionary
+direct action over "pointless propaganda" disconnected from reality. In
+August 1870, Bakunin called for revolutionaries to propagate
+revolutionary principles through deeds rather than words, believing
+revolutionary actors should focus on acts of destruction as a necessary
+prelude to social revolution.[^3]
 
 ### Luigi Galleani and Armed Propaganda
 
-Luigi Galleani emerged as perhaps the most vocal proponent of propaganda
+<a href="Luigi_Galleani" class="wikilink" title="Luigi Galleani">Luigi
+Galleani</a> emerged as perhaps the most vocal proponent of propaganda
 by the deed from the turn of the century through the end of the First
 World War. He took undisguised pride in describing himself as a
 subversive, a revolutionary propagandist, and an advocate of the violent
@@ -46,7 +55,7 @@ through his monthly magazine, *Cronaca Sovversiva*.[^5]
 
 By all accounts, Galleani was an extremely effective speaker and
 advocate of violent action, attracting devoted Italian-American
-anarchist followers who called themselves Galleanisti. Carlo Buda,
+Anarchist followers who called themselves Galleanisti. Carlo Buda,
 brother of Galleanist bombmaker Mario Buda, said of him, "You heard
 Galleani speak, and you were ready to shoot the first policeman you
 saw."[^6]
@@ -54,22 +63,25 @@ saw."[^6]
 ### Development by Italian Anarchists
 
 Following the suppression of the Paris Commune and rising political
-repression in the 1870s, many European anarchists grew impatient with
+repression in the 1870s, many European Anarchists grew impatient with
 gradualist methods like education and industrial action. They turned
 toward propaganda by the deed as a means to accelerate social change and
 bring about revolution.[^7]
 
-Italian activists Carlo Cafiero, Andrea Costa, and Errico Malatesta
-joined the nascent anarchist movement and organized political
-demonstrations and strike actions, aiming to incite uprisings that would
-escalate into generalized insurrection. After the defeat of the 1874
-Bologna insurrection, Cafiero and Malatesta adopted propaganda by the
-deed as their primary strategy.
+Italian activists
+<a href="Carlo_Cafiero" class="wikilink" title="Carlo Cafiero">Carlo
+Cafiero</a>, Andrea Costa, and
+<a href="Errico_Malatesta" class="wikilink"
+title="Errico Malatesta">Errico Malatesta</a> joined the nascent
+Anarchist movement and organized political demonstrations and strike
+actions, aiming to incite uprisings that would escalate into generalized
+insurrection. After the defeat of the 1874 Bologna insurrection, Cafiero
+and Malatesta adopted propaganda by the deed as their primary strategy.
 
 At the 1876 Bern Congress of the Anti-authoritarian International,
 Malatesta argued that revolutions were driven by deeds, not words. He
 proposed that revolutionary socialists were obliged to support workers'
-movements whenever class conflict erupted. The French anarchist Paul
+movements whenever class conflict erupted. The French Anarchist Paul
 Brousse became convinced by these arguments and emerged as a leading
 proponent, calling for workers to seize the means of production,
 peasants to occupy land, and people to rise up and establish a free
@@ -80,11 +92,11 @@ propaganda of the deed in the Jura Federation's *Bulletin*, declaring
 that actions affirming socialist principles were the most effective form
 of propaganda.[^8] At a subsequent congress in Florence, they passed a
 resolution confirming the insurrectionary character of the Italian
-anarchist movement.
+Anarchist movement.
 
 ### State Repression
 
-State repression of the anarchist and labor movements following
+State repression of the Anarchist and labor movements following
 successful bombings and assassinations may have contributed to
 abandonment of these tactics, though reciprocally state repression may
 have played a role in isolated acts in the first place. The
@@ -94,10 +106,10 @@ of many communards to penal colonies, favored individualist political
 expression and acts.[^9]
 
 The infamous 1894 French *lois scélérates* (scoundrel laws) specifically
-targeted anarchist propaganda and association, criminalizing even verbal
-support for anarchist actions. These repressive measures demonstrated
+targeted Anarchist propaganda and association, criminalizing even verbal
+support for Anarchist actions. These repressive measures demonstrated
 how the state responded to propaganda of the deed not merely by
-arresting perpetrators but by attacking the entire anarchist movement
+arresting perpetrators but by attacking the entire Anarchist movement
 and its ability to communicate.
 
 ## Theoretical Debates
@@ -112,7 +124,7 @@ propaganda entirely.
 In August 1877, Brousse wrote that propaganda of the deed was intended
 to set an example, educate people, and incite further action. Cafiero
 proposed that revolutionary ends justified any means. In an article
-published in *Le Révolté* in December 1880, he called for anarchists to
+published in *Le Révolté* in December 1880, he called for Anarchists to
 use any means necessary to incite permanent revolution, whether through
 writing and public speaking, violent attacks, or even voting.[^10]
 
@@ -122,45 +134,52 @@ yet carry the inherent implication of violence it would later assume.
 
 ### Differing Perspectives
 
-While Italian anarchists advocated for propaganda of the deed, other
-anarchists maintained different approaches. Peter Kropotkin continued to
-advocate for education, believing small groups of revolutionaries should
-enter larger workers' organizations, particularly trade unions, and
-agitate for social revolution. He was ambivalent toward revolutionary
-violence, rejecting Bakunin's conspiratorial methods and preferring
-peaceful propaganda when possible.[^11]
+While Italian Anarchists advocated for propaganda of the deed, other
+Anarchists maintained different approaches.
+<a href="Peter_Kropotkin" class="wikilink" title="Peter Kropotkin">Peter
+Kropotkin</a> continued to advocate for education, believing small
+groups of revolutionaries should enter larger workers' organizations,
+particularly trade unions, and agitate for social revolution. He was
+ambivalent toward revolutionary violence, rejecting Bakunin's
+conspiratorial methods and preferring peaceful propaganda when
+possible.[^11]
 
 However, Kropotkin was not opposed to violent actions when they were
 part of a larger revolutionary movement, had a clear purpose, and were
 directed against specific oppressive structures. He refused to condemn
-anarchists engaged in terrorism, emphasizing state terrorism as a
+Anarchists engaged in terrorism, emphasizing state terrorism as a
 motivating factor in individual terrorism. Though personally repulsed by
 violence, he believed it necessary in some cases when directed against
 economic forces rather than individual targets. Kropotkin personally
 objected to Cafiero's definition of propaganda by the deed and preferred
 not to use the term.[^12]
 
-The French ecologist Élisée Reclus advocated for propaganda by the deed
-by the turn of the 1880s, though he personally preferred propaganda by
-the word. Reclus believed any revolt against oppression was inherently
-justified and that the means were neutral. He considered individual
-terrorism acceptable if it weakened the state, declaring that "all
-revolutionary acts are, by their very nature, essentially anarchical,
-whatever the power which seeks to profit from them."[^13]
+The French ecologist
+<a href="Elisée_Reclus" class="wikilink" title="Elisée Reclus">Elisée
+Reclus</a> advocated for propaganda by the deed by the turn of the
+1880s, though he personally preferred propaganda by the word. Reclus
+believed any revolt against oppression was inherently justified and that
+the means were neutral. He considered individual terrorism acceptable if
+it weakened the state, declaring that "all revolutionary acts are, by
+their very nature, essentially Anarchical, whatever the power which
+seeks to profit from them."[^13]
 
-In the United States, German anarchist Johann Most became a fervent
-promoter of propaganda by the deed, believing it could raise the class
-consciousness of the American working class. He toured the country
-giving speeches inciting revolutionary violence against Wall Street and
-the capitalist ruling class. Most gained notoriety for claiming every
-criminal was an anarchist. He learned bomb-making while working at an
-explosives factory and published a pamphlet detailing bomb manufacture.
-He believed revolutionary ends justified any means, including
-assassinations of individual targets. Though Most never acted according
-to his doctrine, he inspired many revolutionaries to carry out
-propaganda by the deed. He was considered the most dangerous man in
-America, though he distanced himself from advocacy of violence after the
-Haymarket affair.[^14]
+In the United States, German Anarchist
+<a href="Johann_Most" class="wikilink" title="Johann Most">Johann
+Most</a> became a fervent promoter of propaganda by the deed, believing
+it could raise the class consciousness of the American working class. He
+toured the country giving speeches inciting revolutionary violence
+against Wall Street and the capitalist ruling class. Most gained
+notoriety for claiming every criminal was an Anarchist. He learned
+bomb-making while working at an explosives factory and published a
+pamphlet detailing bomb manufacture. He believed revolutionary ends
+justified any means, including assassinations of individual targets.
+Though Most never acted according to his doctrine, he inspired many
+revolutionaries to carry out propaganda by the deed. He was considered
+the most dangerous man in America, though he distanced himself from
+advocacy of violence after the
+<a href="Haymarket_Affair" class="wikilink"
+title="Haymarket affair">Haymarket affair</a>.[^14]
 
 Malatesta emphasized actions accessible to ordinary people rather than
 requiring elaborate planning or special skills.[^15] Arguing such
@@ -210,15 +229,17 @@ individuals and groups" - temporary bands forming to carry out specific
 acts and disbanding immediately after, even before authorities became
 aware.[^20]
 
-For Gustav Landauer, propaganda of the deed meant creating libertarian
-social forms and communities that would inspire others to transform
-society.[^21]
+For <a href="Gustav_Landauer" class="wikilink"
+title="Gustav Landauer">Gustav Landauer</a>, propaganda of the deed
+meant creating libertarian social forms and communities that would
+inspire others to transform society.[^21]
 
 ## Contemporary Perspectives
 
-Modern anarchist writers have defended propaganda of the deed against
-common critiques. Peter Gelderloos addresses two prevalent arguments
-against the tactic: that such actions are actually the work of
+Modern Anarchist writers have defended propaganda of the deed against
+common critiques. <a href="Peter_Gelderloos" class="wikilink"
+title="Peter Gelderloos">Peter Gelderloos</a> addresses two prevalent
+arguments against the tactic: that such actions are actually the work of
 infiltrators and provocateurs, and that they scare people away from the
 movement.[^22]
 
@@ -226,7 +247,7 @@ Regarding infiltration, Gelderloos notes that actual infiltrators aim
 for pacification of struggle, spreading codes of nonviolence while doing
 nothing to disarm police or the far right. While police have
 occasionally orchestrated bombings, these can be distinguished from
-authentic anarchist actions: police-orchestrated attacks typically go
+authentic Anarchist actions: police-orchestrated attacks typically go
 off in protest marches, marketplaces in working class neighborhoods, or
 have otherwise questionable targets with messy results. Anarchist
 attacks overwhelmingly struck police, key capitalists and
@@ -245,7 +266,7 @@ easier to denounce all forms of revolutionary attack.[^24]
 
 ### Individualist
 
-Some contemporary anarchists articulate propaganda of the deed in
+Some contemporary Anarchists articulate propaganda of the deed in
 explicitly individualist terms. From this perspective, propaganda by the
 deed represents individual defiance of those who would seek to rule,
 with actions not policed by morals or law. The deed's undeniable reality
@@ -262,13 +283,13 @@ revolution - the insurrection exists in the current moment.[^26]
 From this perspective, objections based on moralism or legality miss the
 point entirely. Private property's guarantee exists only through law,
 which threatens violence against anyone defying it. Property itself is
-violence. The acts of capitalists are therefore evil, while anarchistic
+violence. The acts of capitalists are therefore evil, while Anarchistic
 propaganda by the deed is noble and virtuous. No one can deny the
 reality of the deed itself - what people can do is apply moral dogma to
 damn those who carry it out.[^27]
 
 This individualist approach argues the purpose of the deed is that it
-serves as its own propaganda for anarchism in multiple ways and through
+serves as its own propaganda for Anarchism in multiple ways and through
 various interpretations. Those who would impose their will as right and
 absolute seek to be rulers, and should be rejected.[^28]
 
@@ -276,7 +297,7 @@ absolute seek to be rulers, and should be rejected.[^28]
 
 The 2024 assassination of UnitedHealthcare CEO Brian Thompson
 demonstrated the continued relevance of propaganda by the deed. Though
-the alleged perpetrator was not an anarchist, polling showed at least
+the alleged perpetrator was not an Anarchist, polling showed at least
 half of young people supported the action, far more than opposed it. At
 a time when healthcare is treated as a business and insurance companies
 profit while people suffer and die from treatable illnesses, the killing
@@ -285,13 +306,13 @@ showed a refusal to quietly die invisible, polite deaths.[^29]
 Gelderloos argues the action's value lay in cutting through political
 rhetoric: "independent of their political identities, some people sided
 with the system, and some people sided with life. Those are exactly the
-points of rupture that anarchists, that any serious and sincere
+points of rupture that Anarchists, that any serious and sincere
 revolutionaries, need to inhabit."[^30]
 
 Similarly, during the 2020 uprising following George Floyd's murder, a
 majority of people supported toppling statues, taking over highways and
 city blocks, and burning police stations. The only people denouncing
-those actions sided with police. When anarchists condemn the methods
+those actions sided with police. When Anarchists condemn the methods
 that most elicit moral horror from the bourgeoisie, they lose their
 ability to be present to what actually inspires people ground down by
 the system.[^31]
@@ -303,7 +324,7 @@ the system.[^31]
 #### Provides Easy Excuse for State Repression
 
 Removes the need for the state to manufacture pretext to oppress
-anarchists
+Anarchists
 
 #### False Assumption
 
@@ -324,16 +345,16 @@ bombings.
 
 As early as 1911,
 <a href="Leon_Trotsky" class="wikilink" title="Leon Trotsky">Leon
-Trotsky</a> condemned individual acts of violence by anarchists as
+Trotsky</a> condemned individual acts of violence by Anarchists as
 useful for little more than providing an excuse for state repression.
-"The anarchist prophets of the 'propaganda by the deed' can argue all
+"The Anarchist prophets of the 'propaganda by the deed' can argue all
 they want about the elevating and stimulating influence of terrorist
 acts on the masses," he wrote, "Theoretical considerations and political
 experience prove otherwise."[^32]
 
 <a href="Vladimir_Lenin" class="wikilink"
 title="Vladimir Lenin">Vladimir Lenin</a> largely agreed, viewing
-individual anarchist acts of terrorism as an ineffective substitute for
+individual Anarchist acts of terrorism as an ineffective substitute for
 coordinated action by disciplined cadres of the masses. Both Lenin and
 Trotsky acknowledged the necessity of violent rebellion and
 assassination as catalyst for revolution, but distinguished between ad
@@ -350,35 +371,31 @@ propaganda of the deed since the 19th century.
 |----|----|----|----|----|----|----|----|
 | 17 Feb 1880 | Alexander II of Russia | Tsar of Russia | Stepan Khalturin | No | Failed |  | Bomb, Winter Palace, 8 killed, 45 wounded. Tsar unharmed. Khalturin hanged 1882 |
 | 13 Mar 1881 | Alexander II of Russia | Tsar of Russia | Narodnaya Volya | Anarchist Influence | Success |  |  |
-| 23 Jul 1892 | Henry Clay Frick | Industrialist | Alexander Berkman | Yes | Failed | Intense backlash | Retaliation for Homestead strike + Pinkerton violence that killed 7. Frick badly wounded but survived. Berkman sentenced to 22 years |
-| 7 Nov 1893 | Theatre audience | Civilians | Santiago Salvador | Yes | Success | Intense backlash, vilification of anarchism | Bomb, orchestra pit during opera, ~20 killed, scores injured |
-| 9 Dec 1893 | French National Assembly | Politicians | Auguste Vaillant | Yes | Failed |  | Bomb, 1 wounded. Retaliation for execution of anarchist Ravachol. Executed 4 Feb 1894. |
+| 23 Jul 1892 | Henry Clay Frick | Industrialist | Alexander Berkman | Yes | Failed | Intense backlash | Retaliation for Homestead strike + Pinkerton violence that killed 7. Frick wounded but survived. Berkman sentenced to 22 years |
+| 7 Nov 1893 | Theatre audience | Civilians | Santiago Salvador | Yes | Success | Intense backlash, vilification of Anarchism | Bomb, orchestra pit during opera, ~20 killed, scores injured |
+| 9 Dec 1893 | French National Assembly | Politicians | Auguste Vaillant | Yes | Failed |  | Bomb, 1 wounded. Retaliation for execution of Anarchist Ravachol. Executed 4 Feb 1894. |
 | 12 Feb 1894 | Café Terminus patrons | Civilians | Émile Henry | Yes | Success |  | Bomb, café near Paris train station, 1 killed, 20 wounded. Revenge for Auguste Vaillant. Executed 21 May 1894 |
 | 15 Feb 1894 | Royal Observatory, Greenwich | Government building | Martial Bourdin | Yes | Failed |  | Bomb detonated prematurely, killing only Bourdin |
 | 24 Jun 1894 | Sadi Carnot | President of France | Sante Geronimo Caserio | Yes | Success |  | Stabbed to death. Revenge for Auguste Vaillant and Émile Henry. Caserio executed 15 Aug 1894 |
-| 7 Jun 1896 | Procession participants | Civilians | Unknown anarchist | Yes | Success |  | Bomb, Barcelona procession, 12 killed, 44 wounded |
+| 7 Jun 1896 | Procession participants | Civilians | Unknown Anarchist | Yes | Success |  | Bomb, Barcelona procession, 12 killed, 44 wounded |
 | 8 Aug 1897 | Antonio Cánovas del Castillo | Prime Minister of Spain | Michele Angiolillo | Yes | Success |  | Shot, thermal bath resort. Vengeance for Montjuïc trial imprisonment and torture. Angiolillo executed 20 Aug 1897 |
 | 10 Sep 1898 | Elisabeth of Austria | Empress consort of Austria-Hungary | Luigi Lucheni | Yes | Success |  | Stabbed to death, Geneva. Lucheni sentenced to life imprisonment, committed suicide |
 | 29 Jul 1900 | Umberto I of Italy | King of Italy | Gaetano Bresci | Yes | Success |  | Shot, Monza. Revenge for Bava Beccaris massacre. Bresci sentenced to life on an Island, died within the year |
 | 6 Sep 1901 | William McKinley | President of United States | Leon Czolgosz | Debated | Success |  | Shot, Pan-American Exposition, Buffalo. McKinley died 14 Sep. Czolgosz executed 29 Oct 1901 |
 | 15 Nov 1902 | Leopold II of Belgium | King of Belgium | Gennaro Rubino | Yes | Failed |  | All shots missed. Rubino sentenced to life, died in prison 1918 |
-| 21 Jul 1905 | Abdul Hamid II | Ottoman Sultan | Armenian Revolutionary Federation | Yes | Failed |  | Bomb, 26 killed, 58 wounded, missed target. Armenian anarchist Christapor Mikaelian killed during planning. Belgian anarchist Edward Joris convicted |
+| 21 Jul 1905 | Abdul Hamid II | Ottoman Sultan | Armenian Revolutionary Federation | Yes | Failed |  | Bomb, 26 killed, 58 wounded, missed target. Armenian Anarchist Christapor Mikaelian killed during planning. Belgian Anarchist Edward Joris convicted |
 | 31 May 1906 | Alfonso XIII of Spain and Victoria Eugenie | King and Queen of Spain | Mateu Morral | Probably not | Failed | Persecution of Francisco Ferrer | Bomb, wedding procession. Failed, 24 bystanders and horses killed, 100+ injured. Morral apprehended, committed suicide |
-| 1 Feb 1908 | Carlos I of Portugal and Luís Filipe | King and Crown Prince of Portugal | Manuel Buíça and Alfredo Costa | sympathetic to republican movement with anarchist elements | Success |  | Lisbon, shot dead. Buíça and Costa. Both shot dead by police |
+| 1 Feb 1908 | Carlos I of Portugal and Luís Filipe | King and Crown Prince of Portugal | Manuel Buíça and Alfredo Costa | sympathetic to republican movement with Anarchist elements | Success |  | Lisbon, shot dead. Buíça and Costa. Both shot dead by police |
 | 15 Jun 1910 | Marijan Varešanin | Governor of Bosnia and Herzegovina | Bogdan Žerajić |  | Failed |  | Žerajić committed suicide |
 | 14 Sep 1911 | Pyotr Stolypin | Prime Minister of Russia | Dmitri Bogrov | Yes | Success |  | Shot, Kiev Opera House. Stolypin died 4 days later. Bogrov hanged 28 Sep 1911 |
 | 12 Nov 1912 | José Canalejas | Prime Minister of Spain | Manuel Pardiñas |  | Success |  | Shot dead in front of Madrid bookstore. Pardiñas immediately committed suicide |
 | 9 Feb 1913 | Manuel Enrique Araujo | President of El Salvador | Mulatilo Virgilio, Fermín Pérez, Fabián Graciano |  | Success |  | Assassinated with machetes |
 | 18 Mar 1913 | George I of Greece | King of Greece | Alexandros Schinas |  | Success |  | Shot dead near White Tower of Thessaloniki. Schinas captured and tortured, committed suicide 6 May 1913 (possibly thrown to death) |
-| 4 Jul 1914 | Unintended | N/A | Arthur Caron, Carl Hansen, Charles Berg | Yes | Failed |  | Lexington Avenue, bomb exploded prematurely, killing 3 anarchists and innocent Mary Chavez |
+| 4 Jul 1914 | Unintended | N/A | Arthur Caron, Carl Hansen, Charles Berg | Yes | Failed |  | Lexington Avenue, bomb exploded prematurely, killing 3 Anarchists and innocent Mary Chavez |
 | 13 Oct and 14 Nov 1914 | Various targets | N/A | Galleanists |  | Unknown |  | 2 bombs, New York City after police dispersed protest at Rockefeller's home |
 | 16 Sep 1920 | Wall Street | Financial district | Galleanists (attributed to Mario Buda) |  | Success |  | Wall Street, bomb, 38 killed, 400 wounded, officially unsolved |
 | 27 Sep 1932 | Webster Thayer | Judge | Galleanists |  | Failed |  | Bomb, Thayer's home, 2 injured. Thayer judged Sacco and Vanzetti trials |
 | 4 Dec 2024 | Brian Thompson | CEO of United Healthcare | Luigi Mangione (alleged) | No | Success | Widespread public support, especially among young people. | Shot, New York City. Three shell casings read "Deny," "Delay," "Depose." |
-
-## References
-
-<references/>
 
 ## See Also
 

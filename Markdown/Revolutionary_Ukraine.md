@@ -1,6 +1,6 @@
 \<section begin="intro" /\>
 
-# Revolutionary Ukraine
+## Overview
 
 ![](Makhno_group.jpg "Makhno_group.jpg")\]\]
 
@@ -22,10 +22,11 @@ the end of 1921, the Red Army had wiped out the Makhnovist movement.
 
 ## Culture
 
-While opposing nationalism, the Makhnovists sought “to encourage local
-culture and language.” In October of 1919, the Insurrectionary Army
-encouraged school teachers to teach their classes in whatever language
-the local population preferred.[^1]
+While opposing <a href="nationalism" class="wikilink"
+title="nationalism">nationalism</a>, the Makhnovists sought “to
+encourage local culture and language.” In October of 1919, the
+Insurrectionary Army encouraged school teachers to teach their classes
+in whatever language the local population preferred.[^1]
 
 ## Decisions
 
@@ -180,7 +181,7 @@ ammunition to rural Jewish communities. Working class Jews participated
 in the Makhnovists' assemblies and even volunteered for their army.
 After a 12 May 1919 pogrom killed 20 Jews near Aleksandrovsk, the
 Makhnovist army established a commission to investigate the incident and
-then shot the perpetrators. [^18]
+then shot the perpetrators.[^18]
 
 Peter Ashinov describes the Makhnovists' outreach to the city workers:
 “The Makhnovshchina . . . understands that the victory and consolidation
@@ -202,7 +203,7 @@ undertaken to realize the historic tasks of oppressed humanity."[^20]
 Murray Bookchin recounts, "A number of urban anarchists, most notably
 Voline, Arshinov and Aron Baron, found their way to the Ukraine, where
 they functioned on Makhno's propaganda and educational committees; but
-other urban anarchists inflexibly denigrated the mahhnovshchina as an
+other urban anarchists inflexibly denigrated the Mahknovshchina as an
 elemental peasant movement with the traits of a military command-no
 less!"[^21]
 
@@ -253,6 +254,17 @@ exhibited similar contradictions - maintaining harsh punishments for
 documented violence while potentially tolerating sexist behaviour in
 other contexts.
 
+## See Also
+
+- <a href="Revolutionary_Insurgent_Army_of_Ukraine" class="wikilink"
+  title="Revolutionary Insurgent Army of Ukraine">Revolutionary Insurgent
+  Army of Ukraine</a>
+- <a href="Nestor_Makhno" class="wikilink" title="Nestor Makhno">Nestor
+  Makhno</a>
+- <a href="Russian_Revolution" class="wikilink"
+  title="Russian Revolution">Russian Revolution</a>
+- <a href="Revolution" class="wikilink" title="Revolution">Revolution</a>
+
 ## References
 
 <references/>
@@ -271,16 +283,16 @@ title="Category:Anarchist Societies">Category:Anarchist Societies</a>
     for the Real Social Revolution*. The Anarchist Library.
     <http://theanarchistlibrary.org/library/voline-the-unknown-revolution-1917-1921-book-three-struggle-for-the-real-social-revolution>.
 
-[^3]: Voline, ibid.
+[^3]:
 
-[^4]: Voline, ibid.
+[^4]:
 
-[^5]: Voline, ibid.
+[^5]:
 
 [^6]: Daniel Guérin, *Anarchism: From Theory to Practice* (New York:
     Monthly Review Press, 1970). 99
 
-[^7]: Voline, ibid.
+[^7]:
 
 [^8]: Peter Gelderloos,
     <a href="Anarchy_Works" class="wikilink" title="Anarchy Works">Anarchy
@@ -290,13 +302,11 @@ title="Category:Anarchist Societies">Category:Anarchist Societies</a>
     translated by Lorraine and Fredy Perlman,
     <https://theanarchistlibrary.org/library/peter-arshinov-history-of-the-makhnovist-movement-1918-1921.html>.
 
-[^10]: Arshinov, *History of the Makhnovist Movement*.
+[^10]:
 
 [^11]: Voline, The Unknown Revolution, Volume Three.
 
-[^12]: Peter Gelderloos,
-    <a href="Anarchy_Works" class="wikilink" title="Anarchy Works">Anarchy
-    Works</a>.
+[^12]:
 
 [^13]: Daniel Guerin, *Anarchism: From Theory to Practice* (New York:
     Monthly Review Press, 1970), 100, translated by Mary Klopper.
@@ -306,15 +316,13 @@ title="Category:Anarchist Societies">Category:Anarchist Societies</a>
     title="Cartography of Revolutionary Anarchism">Cartography of
     Revolutionary Anarchism</a>.
 
-[^15]: Voline, *The Unknown Revolution, Book 3*
+[^15]:
 
-[^16]: Voline, *The Uknown Revolution, Book 3*.
+[^16]:
 
-[^17]: Gelderloos,
-    <a href="Anarchy_Works" class="wikilink" title="Anarchy Works">Anarchy
-    Works</a>.
+[^17]:
 
-[^18]: Arshinov, *History of the Makhnovist Movement*.
+[^18]:
 
 [^19]: “Appendix: The Russian Revolution” in *An Anarchist FAQ*,
     <http://anarchism.pageabode.com/afaq/append46.html#app10>.
@@ -323,8 +331,7 @@ title="Category:Anarchist Societies">Category:Anarchist Societies</a>
 
 [^21]: Bookchin, *The Third Revolution, Book 3*, 317.
 
-[^22]: Voline, *The Unknown Revolution* Book 3,
-    <http://theanarchistlibrary.org/library/voline-the-unknown-revolution-1917-1921-book-three-struggle-for-the-real-social-revolution>.
+[^22]:
 
 [^23]: Ida Mett, *Makhno in Paris*, in *Nestor Ivanovich Makhno.
     Vospominaniya, materialy i dokumenty*, Dzvin publishers, Kiev, 1991

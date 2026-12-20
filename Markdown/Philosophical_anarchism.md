@@ -1,18 +1,20 @@
-**Philosophical anarchism** is an
+## Overview
+
+**Philosophical Anarchism** is an
 <a href="Tendencies_Within_Anarchism" class="wikilink"
-title="anarchist school of thought">anarchist school of thought</a>[^1]
+title="Anarchist school of thought">Anarchist school of thought</a>[^1]
 which contends that the
 <a href="State" class="wikilink" title="State">State</a> lacks moral
 legitimacy but does not advocate revolution to eliminate it. Though
-philosophical anarchism does not necessarily imply any action or desire
-for the elimination of the State, philosophical anarchists do not
+philosophical Anarchism does not necessarily imply any action or desire
+for the elimination of the State, philosophical Anarchists do not
 believe that they have an obligation or duty to obey the State, or
 conversely, that the State has a right to command.
 
-Philosophical anarchism is a component especially of
+Philosophical Anarchism is a component especially of
 <a href="individualist_anarchism" class="wikilink"
-title="individualist anarchism">individualist anarchism</a>.[^2]
-Philosophical anarchists of historical note include
+title="individualist Anarchism">individualist Anarchism</a>.[^2]
+Philosophical Anarchists of historical note include
 <a href="William_Godwin" class="wikilink" title="William Godwin">William
 Godwin</a>, <a href="Pierre-Joseph_Proudhon" class="wikilink"
 title="Pierre-Joseph Proudhon">Pierre-Joseph Proudhon</a>,
@@ -20,17 +22,20 @@ title="Pierre-Joseph Proudhon">Pierre-Joseph Proudhon</a>,
 title="Benjamin Tucker">Benjamin Tucker</a>[^3], and
 <a href="Henry_David_Thoreau" class="wikilink"
 title="Henry David Thoreau">Henry David Thoreau</a>[^4]. Contemporary
-philosophical anarchists include John Simmons and Robert Paul Wolff.
+philosophical Anarchists include
+<a href="John_Simmons" class="wikilink" title="John Simmons">John
+Simmons</a> and <a href="Robert_Paul_Wolff" class="wikilink"
+title="Robert Paul Wolff">Robert Paul Wolff</a>.
 
 According to scholar Allan Antliff,
 <a href="Benjamin_Tucker" class="wikilink"
 title="Benjamin Tucker">Benjamin Tucker</a> coined the term
-"philosophical anarchism," to distinguish peaceful evolutionary
-anarchism from revolutionary variants.[^5]
+"philosophical Anarchism," to distinguish peaceful evolutionary
+Anarchism from revolutionary variants.[^5]
 
 ## Variations
 
-Philosophical anarchists may accept the existence of a minimal state as
+Philosophical Anarchists may accept the existence of a minimal state as
 unfortunate, and usually temporary, "necessary evil" but argue that
 citizens do not have a moral obligation to obey the state when its laws
 conflict with individual autonomy.[^6] As conceived by
@@ -44,21 +49,21 @@ recognizes no duties to others; within the limit of his might, he does
 what is right for him.[^7]
 
 Rather than throwing bombs or taking up arms to bring down the state,
-philosophical anarchists "have worked for a gradual change to free the
+philosophical Anarchists "have worked for a gradual change to free the
 individual from what they thought were the oppressive laws and social
 constraints of the modern state and allow all individuals to become
 self-determining and value-creating."[^8] They may oppose the immediate
 elimination of the state by violent means out of concern that it would
 be left unsecured against the establishment of a more harmful and
-oppressive state. This is especially true among those anarchists who
+oppressive state. This is especially true among those Anarchists who
 consider violence and the state as synonymous, or who consider it
 counterproductive where public reaction to violence results in increased
 "law enforcement" efforts.
 
-## Notable philosophical anarchists
+## Notable philosophical Anarchists
 
 <a href="William_Godwin" class="wikilink" title="William Godwin">William
-Godwin</a>, the founder of philosophical anarchism,[^9] believed that
+Godwin</a>, the founder of philosophical Anarchism,[^9] believed that
 government was a "necessary evil" but that it will become increasingly
 unnecessary and powerless by the gradual spread of knowledge. Godwin
 said,
@@ -72,17 +77,19 @@ said,
 > illumination of the human mind, that little may not hereafter be
 > diminished.
 
-The nineteen century individualist anarchist Victor Yarros also stated a
-typical philosophical anarchist position when he said,
+The nineteen century individualist Anarchist
+<a href="Victor_Yarros" class="wikilink" title="Victor Yarros">Victor
+Yarros</a> also stated a typical philosophical Anarchist position when
+he said,
 
 > The abolition of the external State must be preceded by the decay of
 > the notions which breathe life and vigour into that clumsy monster: in
 > other words, it is only when the people learn to value liberty, and to
-> understand the truths of the anarchistic philosophy, that the question
+> understand the truths of the Anarchistic philosophy, that the question
 > of practically abolishing the State looms up and acquires
 > significance.
 
-Similarly, philosophical anarchist
+Similarly, philosophical Anarchist
 <a href="Henry_David_Thoreau" class="wikilink"
 title="Henry David Thoreau">Henry David Thoreau</a> asserted
 
@@ -91,34 +98,39 @@ title="Henry David Thoreau">Henry David Thoreau</a> asserted
 > have.[^10]
 
 Thomas Jefferson is also sometimes seen as a philosophical
-anarchist[^11], who said
+Anarchist[^11], who said
 
-According to philosophical anarchist John Simmons:
+According to philosophical Anarchist John Simmons:
 
-> Philosophical anarchists hold that there are good reasons not to
+> Philosophical Anarchists hold that there are good reasons not to
 > oppose or disrupt at least some kinds of illegitimate states, reasons
 > that outweigh any right or obligation of opposition. The practical
-> stance with respect to the state, the philosophical anarchist
+> stance with respect to the state, the philosophical Anarchist
 > maintains, should be one of careful consideration and thoughtful
 > weighing of all the reasons that bear on action in a particular set of
 > circumstances.[^12]
 
-Philosophical anarchists may not wish to disrupt a particular state, but
+Philosophical Anarchists may not wish to disrupt a particular state, but
 they do not necessarily think anyone has an obligation to obey the
-state. According to philosophical anarchist Robert Paul Wolff, there can
+state. According to philosophical Anarchist Robert Paul Wolff, there can
 be no such thing as a government which "has a right to command and whose
 subjects have a binding obligation to obey."[^13]
 
-Mahatma Gandhi also identified himself as a philosophical
-anarchist.[^14]
+<a href="Ghandi" class="wikilink" title="Mahatma Gandhi">Mahatma
+Gandhi</a> also identified himself as a philosophical Anarchist.[^14]
+
+## See Also
+
+- <a href="Tendencies_Within_Anarchism" class="wikilink"
+  title="Tendencies Within Anarchism">Tendencies Within Anarchism</a>
+- <a href="Violence" class="wikilink" title="Violence">Violence</a>
+- <a href="Revolution" class="wikilink" title="Revolution">Revolution</a>
+- <a href="Anarcho-Pacifism" class="wikilink"
+  title="Anarcho-Pacifism">Anarcho-Pacifism</a>
 
 ## Notes
 
 <references />
-
-## External links
-
--
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
@@ -150,9 +162,7 @@ title="Category:Missing References">Category:Missing References</a>
 [^6]: Klosko, George. *Political Obligations*. Oxford University Press
     2005. p. 4
 
-[^7]: Outhwaite, William & Tourain, Alain (Eds.). (2003). "Anarchism,"
-    in *The Blackwell Dictionary of Modern Social Thought*. (2nd
-    Edition, p. 12). Blackwell Publishing
+[^7]:
 
 [^8]: Murphy, Brenda. *The Provincetown Players and the Culture of
     Modernity*. Cambridge University Press 2005. pp. 31-32.

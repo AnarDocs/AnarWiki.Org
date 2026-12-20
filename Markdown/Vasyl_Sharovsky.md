@@ -1,20 +1,23 @@
-# Vasyl Sharovsky
+## Overview
 
-**Vasyl Mikhailovych Sharovsky** (24 December 1891 – 25 April 1938) was
-a Ukrainian anarcho-communist and artillery commander of the
+**Vasyl Mikhailovych Sharovsky** (1891 – 1938) was a Ukrainian
+<a href="Anarcho-communist" class="wikilink"
+title="Anarcho-communist">Anarcho-communist</a> and artillery commander
+of the
 <a href="Revolutionary_Insurgent_Army_of_Ukraine" class="wikilink"
 title="Revolutionary Insurgent Army of Ukraine">Revolutionary Insurgent
 Army of Ukraine</a>.
 
-Called to the front during the First World War, Sharovsky earned the
-rank of senior fireworker before drifting from the Ukrainian
-Socialist-Revolutionary Party through the Borotbists to
-anarcho-communism.[^1] In 1917 he headed the artillery battery of the
-Black Guards in Huliaipole and was elected to the Central Council of
-Ukraine as a representative of the All-Ukrainian Council of Peasant
-Deputies. In April 1918 he helped lead a coup in Huliaipole against the
-Council's local authority, in preparation for resisting the advancing
-Central Powers.[^2]
+Called to the front during the
+<a href="World_War_I" class="wikilink" title="First World War">First
+World War</a>, Sharovsky earned the rank of senior fireworker before
+drifting from the Ukrainian Socialist-Revolutionary Party through the
+Borotbists to Anarcho-communism.[^1] In 1917 he headed the artillery
+battery of the Black Guards in Huliaipole and was elected to the Central
+Council of Ukraine as a representative of the All-Ukrainian Council of
+Peasant Deputies. In April 1918 he helped lead a coup in Huliaipole
+against the Council's local authority, in preparation for resisting the
+advancing Central Powers.[^2]
 
 From January to June 1919 he headed the artillery of the 3rd
 Zadneprovskaya brigade under Nestor Makhno, later becoming Assistant
@@ -43,7 +46,15 @@ shot on 25 April 1938.[^4]
 - Malet, Michael. *Nestor Makhno in the Russian Civil War*. London:
   Palgrave Macmillan, 1982.
 
-## External links
+## See Also
+
+- <a href="List_of_Anarchists" class="wikilink"
+  title="List of Anarchists">List of Anarchists</a>
+- <a href="Revolutionary_Insurgent_Army_of_Ukraine" class="wikilink"
+  title="Revolutionary Insurgent Army of Ukraine">Revolutionary Insurgent
+  Army of Ukraine</a>
+- <a href="Revolutionary_Ukraine" class="wikilink"
+  title="Revolutionary Ukraine">Revolutionary Ukraine</a>
 
 ## References
 

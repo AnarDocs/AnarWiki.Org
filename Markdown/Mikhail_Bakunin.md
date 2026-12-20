@@ -1,22 +1,23 @@
-# Mikhail Bakunin
+## Overview
 
-**Mikhail Alexandrovich Bakunin** (30 May 1814 – 1 July 1876) was one of
-the most influential figures in the history and development of
-<a href="anarchism" class="wikilink" title="anarchism">anarchism</a>,
-often referred to as the 'father of anarchism'. He linked the anarchist
+**Mikhail Alexandrovich Bakunin** (1814 – 1876) was one of the most
+influential figures in the history and development of
+<a href="Anarchism" class="wikilink" title="Anarchism">Anarchism</a>,
+often referred to as the 'father of Anarchism'. He linked the Anarchist
 movement to
 <a href="feminism" class="wikilink" title="feminism">feminism</a>,
 <a href="atheism" class="wikilink" title="atheism">atheism</a>, and
 <a href="revolution" class="wikilink" title="revolution">revolution</a>,
-developed the concept of <a href="Anarcho-Collectivism" class="wikilink"
-title="anarcho-collectivism">anarcho-collectivism</a>, and was one of
-the first critics of
+developed the concept of
+<a href="Collectivist_Anarchism" class="wikilink"
+title="Collectivist Anarchism">Collectivist Anarchism</a>, and was one
+of the first critics of
 <a href="Market_Economy" class="wikilink" title="markets">markets</a>.
 His predictions about <a href="Marxism-Leninism" class="wikilink"
 title="Marxism-Leninism">Marxism-Leninism</a> transforming into
 authoritarian dictatorships proved accurate. However, his legacy remains
 complicated by his expressions of racism and antisemitism, which
-anarchists have struggled with ever since.
+Anarchists have struggled with ever since.
 
 ## Biography
 
@@ -149,7 +150,7 @@ Europe's countries and began to oppose the very existence of the
 met Giuseppe Fanelli and later sponsored him to travel to Barcelona to
 share his libertarian visions and recruit revolutionists to the
 International Workingmen's Association. He began advocating for the
-anarchism of Proudhon and attended IWA conferences yearly.
+Anarchism of Proudhon and attended IWA conferences yearly.
 
 During 1867–1868, Bakunin responded to Émile Acollas's call and became
 involved in the League of Peace and Freedom (LPF), for which he wrote
@@ -224,7 +225,7 @@ authoritarianism that would take power over working people".
 
 In 1874, Bakunin retired with his young wife Antonia Kwiatkowska and
 three children to Minusio (near Locarno in Switzerland), in a villa
-called *La Baronata* that the leader of the Italian anarchists Carlo
+called *La Baronata* that the leader of the Italian Anarchists Carlo
 Cafiero had bought for him by selling his own estates in his native town
 Barletta (Apulia). His daughter Maria Bakunin (1873-1960) became a
 chemist and biologist. His daughter Sofia was the mother of Italian
@@ -263,7 +264,7 @@ social revolution.
 
 ### Core Anarchist Philosophy
 
-Bakunin's anarchism centered on the abolition of all forms of authority
+Bakunin's Anarchism centered on the abolition of all forms of authority
 and hierarchy. He argued that the state, church, and capitalism were
 interconnected systems of domination that must be destroyed
 simultaneously. Unlike Marx, who advocated for a transitional
@@ -274,7 +275,7 @@ His famous prediction about Marxist states—that they would become
 dictatorships ruled by a new class of bureaucrats claiming to act in the
 name of the workers—proved tragically accurate with the rise of the
 Soviet Union and other authoritarian communist regimes. This prescience
-has vindicated anarchist critiques of state socialism.
+has vindicated Anarchist critiques of state socialism.
 
 ### Federalism and Free Association
 
@@ -332,27 +333,27 @@ racial stereotypes.
 While some defenders note that such prejudices were common among
 19th-century European radicals (Marx himself made antisemitic statements
 despite his Jewish heritage), and that Bakunin's antisemitism was not
-central to his anarchist theory, this provides no excuse. The
+central to his Anarchist theory, this provides no excuse. The
 contradiction between Bakunin's stated commitment to universal human
 freedom and his ethnic prejudices reveals a profound failure to live up
 to his own principles.
 
 ### The Anarchist Response
 
-Contemporary anarchists have grappled with this legacy in various ways.
+Contemporary Anarchists have grappled with this legacy in various ways.
 Some, like biographer Mark Leier and scholar Eirik Eiglad, argue that
-while Bakunin's antisemitism was real and wrong, his anarchist ideas can
-be separated from these prejudices—that people come to anarchism for its
+while Bakunin's antisemitism was real and wrong, his Anarchist ideas can
+be separated from these prejudices—that people come to Anarchism for its
 vision of freedom and equality, not for Bakunin's ethnic hatreds.
 
 Others contend that we must confront this contradiction directly: a
 movement dedicated to universal human liberation cannot make excuses for
 racism and antisemitism, even from its foundational figures. The
-anarchist principle of opposing all hierarchy and domination must extend
+Anarchist principle of opposing all hierarchy and domination must extend
 to challenging racism, antisemitism, and all forms of bigotry, including
 when they appear in our own history.
 
-This tension remains relevant because it reminds anarchists that
+This tension remains relevant because it reminds Anarchists that
 revolutionary theory means nothing without revolutionary practice in all
 aspects of life. Bakunin's failure to extend his critique of hierarchy
 to his own ethnic prejudices demonstrates that liberation must be
@@ -361,14 +362,14 @@ personally experience while perpetuating others.
 
 ## Influence and Legacy
 
-Despite these serious flaws, Bakunin's anarchist ideas profoundly
+Despite these serious flaws, Bakunin's Anarchist ideas profoundly
 influenced revolutionary movements worldwide. His emphasis on direct
 action, workers' self-management, and opposition to state socialism
-inspired the anarchist movements in Spain, Italy, and Russia. The
-Spanish anarchists who fought fascism in the 1930s drew heavily on
+inspired the Anarchist movements in Spain, Italy, and Russia. The
+Spanish Anarchists who fought fascism in the 1930s drew heavily on
 Bakuninist ideas of workers' councils and collectivization.
 
-His writings influenced major anarchist thinkers including Peter
+His writings influenced major Anarchist thinkers including Peter
 Kropotkin, Errico Malatesta, Emma Goldman, and Rudolf Rocker. His
 critique of authoritarianism resonated with the New Left of the 1960s
 and continues to influence contemporary anti-authoritarian movements.
@@ -376,12 +377,12 @@ and continues to influence contemporary anti-authoritarian movements.
 Bakunin's prediction that Marxist-Leninist states would become
 dictatorships has been vindicated by history. His insistence that means
 and ends must be consistent—that you cannot create freedom through
-authoritarian methods—remains a vital anarchist principle.
+authoritarian methods—remains a vital Anarchist principle.
 
 However, his legacy must be approached critically. Anarchism has evolved
 beyond Bakunin, incorporating feminist critiques, anti-racist analysis,
 and ecological consciousness that were absent or contradicted in his
-work. Modern anarchism builds on his anti-authoritarian insights while
+work. Modern Anarchism builds on his anti-authoritarian insights while
 rejecting his prejudices and expanding the struggle for liberation to
 all forms of hierarchy and oppression.
 
@@ -428,14 +429,10 @@ free. The freedom of other men, far from negating or limiting my
 freedom, is, on the contrary, its necessary premise and
 confirmation."[^11]
 
-## References
-
-<references/>
-
 ## See Also
 
-- <a href="Anarcho-Collectivism" class="wikilink"
-  title="Anarcho-Collectivism">Anarcho-Collectivism</a>
+- <a href="Collectivist_Anarchism" class="wikilink"
+  title="Collectivist Anarchism">Collectivist Anarchism</a>
 - <a href="First_International" class="wikilink"
   title="First International">First International</a>
 - <a href="Paris_Commune" class="wikilink" title="Paris Commune">Paris
@@ -450,6 +447,10 @@ confirmation."[^11]
   title="Anti-Authoritarianism">Anti-Authoritarianism</a>
 - <a href="Statism_and_Anarchy" class="wikilink"
   title="Statism and Anarchy">Statism and Anarchy</a>
+
+## References
+
+<references/>
 
 <a href="Category:Anarchists" class="wikilink"
 title="Category:Anarchists">Category:Anarchists</a>
@@ -472,9 +473,9 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 
 [^2]: Mikhail Bakunin (1842) The Reaction in Germany
 
-[^3]: Mikhail Bakunin (1842) The Reaction in Germany
+[^3]:
 
-[^4]: Mikhail Bakunin (1867) Federalism, Socialism and Anti-Theologism
+[^4]:
 
 [^5]: Mikhail Bakunin (1870) The Red Association
 
@@ -485,7 +486,7 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 
 [^8]: Mikhail Bakunin (1873) Statism and Anarchy
 
-[^9]: Mikhail Bakunin (1873) Statism and Anarchy
+[^9]:
 
 [^10]: Paolo Novaresio (1996) The Explorers
 

@@ -1,7 +1,9 @@
+## Overview
+
 **The Revolutionary Insurrectionary Army of Ukraine** (RIAU), sometimes
-translated as the **Revolutionary Insurgent Army of Ukraine**, and also
-known as the **Black Army**, was an
-<a href="anarchist" class="wikilink" title="anarchist">anarchist</a>
+translated as the Revolutionary Insurgent Army of Ukraine, and also
+known as the Black Army, was an
+<a href="Anarchist" class="wikilink" title="Anarchist">Anarchist</a>
 army led by
 <a href="Nestor_Makhno" class="wikilink" title="Nestor Makhno">Nestor
 Makhno</a> during the <a href="Russian_Civil_War" class="wikilink"
@@ -42,26 +44,35 @@ Ukraine.[^5]
 ## Commanders
 
 - <a href="Nestor_Makhno" class="wikilink" title="Batko Makhno">Batko
-  Makhno</a> (Huliaipole (Гуляйполе);
-  <a href="Anarchist_communism" class="wikilink"
-  title="anarchist-communist">anarchist-communist</a>)
-- Simon Karetnik (Huliaipole; anarchist-communist)
-- Marchenko (Huliaipole; anarchist-communist (1907))
+  Makhno</a> (Huliaipole; <a href="Anarchist_communism" class="wikilink"
+  title="Anarchist-communist">Anarchist-communist</a>)
+- Simon Karetnik (Huliaipole; Anarchist-communist)
+- Marchenko (Huliaipole; Anarchist-communist (1907))
 - Grigory Vasilevsky (Huliaipole)
-- Boris Veretelnikov (Huliaipole; SR; anarchist-communist (1918))
-- Peter Gavrilenko (Huliaipole; anarchist-communist (1905))
+- Boris Veretelnikov (Huliaipole; SR; Anarchist-communist (1918))
+- Peter Gavrilenko (Huliaipole; Anarchist-communist (1905))
 - Vasily Kurilenko (Novospassovka)
 - Viktor Belash (Novospassovka;
-  <a href="anarchist" class="wikilink" title="anarchist">anarchist</a>)
-- Kalašnikov (Huliaipole; anarchist)
+  <a href="Anarchist" class="wikilink" title="Anarchist">Anarchist</a>)
+- Kalašnikov (Huliaipole; Anarchist)
 - Mikhalev-Pavlenko (deminer)
 - Fedir Shchus (Bolšaja Mihailovka)
-- Ivan Lepetchenko (Huliaipole; anarchist)
-- Aleksandr Lepetchenko (Huliaipole; anarchist)
+- Ivan Lepetchenko (Huliaipole; Anarchist)
+- Aleksandr Lepetchenko (Huliaipole; Anarchist)
 - <a href="Dmitry_Ivanovich_Popov" class="wikilink"
   title="Dmitry Ivanovich Popov">Dmitry Ivanovich Popov</a> (Moscow;
   left SR)
 - Lev Zadov
+
+## See Also
+
+- <a href="Revolutionary_Ukraine" class="wikilink"
+  title="Revolutionary Ukraine">Revolutionary Ukraine</a>
+- <a href="Russian_Revolution_and_Anarchy" class="wikilink"
+  title="Russian Revolution and Anarchy">Russian Revolution and
+  Anarchy</a>
+- <a href="Guerilla_Warfare" class="wikilink"
+  title="Guerilla Warfare">Guerilla Warfare</a>
 
 ## References
 

@@ -8,12 +8,12 @@ non-violent forms of resistance in the struggle for
 change</a>.[^1][^2] Anarcho-pacifism rejects the principle of
 <a href="violence" class="wikilink" title="violence">violence</a> which
 is seen as a form of power and therefore as contradictory to key
-<a href="anarchist" class="wikilink" title="anarchist">anarchist</a>
+<a href="Anarchist" class="wikilink" title="Anarchist">Anarchist</a>
 ideals such as the rejection of hierarchy and dominance.[^3][^4]
 
-Many anarcho-pacifists are also
+Many Anarcho-pacifists are also
 <a href="Christian_anarchists" class="wikilink"
-title="Christian anarchists">Christian anarchists</a>, who reject war
+title="Christian Anarchists">Christian Anarchists</a>, who reject war
 and the use of violence.[^5] Anarcho-pacifists reject the use of
 violence, but accept non-violent revolutionary action against
 <a href="capitalism" class="wikilink" title="capitalism">capitalism</a>
@@ -24,7 +24,7 @@ title="voluntarist">voluntarist</a> society.[^6][^7]
 
 ## Origins
 
-The main early influences on anarcho-pacifism were the philosophies of
+The main early influences on Anarcho-pacifism were the philosophies of
 <a href="Henry_David_Thoreau" class="wikilink"
 title="Henry David Thoreau">Henry David Thoreau</a> and
 <a href="Leo_Tolstoy" class="wikilink" title="Leo Tolstoy">Leo
@@ -40,7 +40,7 @@ II</a>.[^10]
 
 <a href="Henry_David_Thoreau" class="wikilink"
 title="Henry David Thoreau">Henry David Thoreau</a> (1817–1862) was an
-important early influence in individualist anarchist thought in the
+important early influence in individualist Anarchist thought in the
 United States and Europe. Thoreau's essay
 "<a href="Civil_Disobedience" class="wikilink"
 title="Civil Disobedience">Civil Disobedience</a>" was named as an
@@ -56,7 +56,7 @@ advocacy of <a href="nonviolent_resistance" class="wikilink"
 title="nonviolent resistance">nonviolent resistance</a>.[^11] According
 to the <a href="Peace_Pledge_Union" class="wikilink"
 title="Peace Pledge Union">Peace Pledge Union</a> of Britain, it was
-also the main precedent for anarcho-pacifism.[^12]
+also the main precedent for Anarcho-pacifism.[^12]
 
 Thoreau himself did not subscribe to pacifism, and did not reject the
 use of armed revolt. He demonstrated this with his unqualified support
@@ -75,38 +75,38 @@ follower
 <a href="Joseph_Barker" class="wikilink" title="Joseph Barker">Joseph
 Barker</a> rejected the idea of governments and advocated a form of
 pacifist <a href="individualist_anarchism" class="wikilink"
-title="individualist anarchism">individualist anarchism</a>.[^15]
+title="individualist Anarchism">individualist Anarchism</a>.[^15]
 
 ### The Tolstoyan Movement
 
-At some point anarcho-pacifism had as its main proponent
+At some point Anarcho-pacifism had as its main proponent
 <a href="Christian_anarchism" class="wikilink"
-title="Christian anarchism">Christian anarchism</a>. The
+title="Christian Anarchism">Christian Anarchism</a>. The
 <a href="Tolstoyan_movement" class="wikilink"
 title="Tolstoyan movement">Tolstoyan movement</a> in
 <a href="Russia" class="wikilink" title="Russia">Russia</a> was the
-first large-scale anarcho-pacifist movement. Violence has always been
-controversial in anarchism. While many anarchists embraced violent
+first large-scale Anarcho-pacifist movement. Violence has always been
+controversial in Anarchism. While many Anarchists embraced violent
 <a href="propaganda_of_the_deed" class="wikilink"
 title="propaganda of the deed">propaganda of the deed</a> during the
-nineteenth century, anarcho-pacifists directly opposed violence as a
+nineteenth century, Anarcho-pacifists directly opposed violence as a
 means for change.
 
 <a href="Leo_Tolstoy" class="wikilink" title="Leo Tolstoy">Leo
-Tolstoy</a> argued that anarchism must be nonviolent since it is, by
+Tolstoy</a> argued that Anarchism must be nonviolent since it is, by
 definition, opposition to coercion and force, and that since the state
-is inherently violent, meaningful pacifism must likewise be anarchistic.
+is inherently violent, meaningful pacifism must likewise be Anarchistic.
 <a href="Ferdinand_Domela_Nieuwenhuis" class="wikilink"
 title="Ferdinand Domela Nieuwenhuis">Ferdinand Domela Nieuwenhuis</a>
 was also instrumental in establishing the pacifist trend within the
-anarchist movement.[^16]
+Anarchist movement.[^16]
 
 In France anti-militarism appeared strongly in
 <a href="individualist_anarchist" class="wikilink"
-title="individualist anarchist">individualist anarchist</a> circles, as
+title="individualist Anarchist">individualist Anarchist</a> circles, as
 <a href="Émile_Armand" class="wikilink" title="Émile Armand">Émile
 Armand</a> co-founded "Ligue Antimilitariste" in December 1902 with
-fellow anarchists
+fellow Anarchists
 <a href="Georges_Yvetot" class="wikilink" title="Georges Yvetot">Georges
 Yvetot</a>,
 <a href="Henri_Beylie" class="wikilink" title="Henri Beylie">Henri
@@ -129,14 +129,14 @@ Tolstoy's philosophy was cited as a major inspiration by
 title="Mohandas Gandhi">Mohandas Gandhi</a>, an
 <a href="Indian_independence_movement" class="wikilink"
 title="Indian independence">Indian independence</a> leader and pacifist
-who self-identified as an anarchist. Gandhi's ideas were popularised in
+who self-identified as an Anarchist. Gandhi's ideas were popularised in
 the West in books such as
 <a href="Richard_Gregg" class="wikilink" title="Richard Gregg">Richard
 Gregg</a>'s *The Power of Nonviolence* (1935), and
 <a href="Bart_de_Ligt" class="wikilink" title="Bart de Ligt">Bart de
 Ligt</a>'s *The Conquest of Violence* (1937).
 
-The latter is particularly important for anarchists since, as one
+The latter is particularly important for Anarchists since, as one
 himself, de Ligt specifically addressed those who lust for revolution.
 "The more violence, the less revolution," he declared. He also linked
 Gandhian principled <a href="nonviolence" class="wikilink"
@@ -152,7 +152,7 @@ Bread*.[^19]
 
 ### Emergence as a Global Movement
 
-As a global movement, anarchist pacifism emerged shortly before
+As a global movement, Anarchist pacifism emerged shortly before
 <a href="World_War_II" class="wikilink" title="World War II">World War
 II</a> in the <a href="Netherlands" class="wikilink"
 title="Netherlands">Netherlands</a>,
@@ -164,16 +164,16 @@ States</a> and was a strong presence in the subsequent campaigns for
 title="nuclear disarmament">nuclear disarmament</a>.
 
 The American writer <a href="Dwight_Macdonald" class="wikilink"
-title="Dwight Macdonald">Dwight Macdonald</a> endorsed anarcho-pacifist
+title="Dwight Macdonald">Dwight Macdonald</a> endorsed Anarcho-pacifist
 views in the 1940s and used his journal *politics* to promote these
 ideas.[^20]
 
-Many young anarchists of this period departed from previous generations
+Many young Anarchists of this period departed from previous generations
 both by embracing pacifism and by devoting more energy to promoting
 avant-garde culture, preparing the ground for
 <a href="the_Beat_Generation" class="wikilink"
 title="the Beat Generation">the Beat Generation</a> in the process. The
-editors of the anarchist journal *Retort*, for instance, produced a
+editors of the Anarchist journal *Retort*, for instance, produced a
 volume of writings by WWII draft resistors imprisoned at Danbury,
 Connecticut, while regularly publishing the poetry and prose of writers
 such as <a href="Kenneth_Rexroth" class="wikilink"
@@ -181,17 +181,17 @@ title="Kenneth Rexroth">Kenneth Rexroth</a> and
 <a href="Norman_Mailer" class="wikilink" title="Norman Mailer">Norman
 Mailer</a>. From the 1940s to the 1960s, then, the radical pacifist
 movement in the United States harboured both social democrats and
-anarchists, at a time when the anarchist movement itself seemed on its
+Anarchists, at a time when the Anarchist movement itself seemed on its
 last legs.[^21][^22]
 
-A leading British anarcho-pacifist was
+A leading British Anarcho-pacifist was
 <a href="Alex_Comfort" class="wikilink" title="Alex Comfort">Alex
 Comfort</a> who considered himself "an aggressive anti-militarist," and
 he believed that pacifism rested "solely upon the historical theory of
-anarchism."[^23][^24] He was an active member of the Campaign for
+Anarchism."[^23][^24] He was an active member of the Campaign for
 Nuclear Disarmament.[^25]
 
-Among the works on anarchism by Comfort is *Peace and Disobedience*
+Among the works on Anarchism by Comfort is *Peace and Disobedience*
 (1946), one of many pamphlets he wrote for *Peace News* and the
 <a href="Peace_Pledge_Union" class="wikilink"
 title="Peace Pledge Union">Peace Pledge Union</a>, and *Authority and
@@ -203,8 +203,8 @@ American Visitor" under the pseudonym "Obadiah Hornbrooke."[^27]
 
 ### Post-War Development
 
-In the 1950s and 1960s, anarcho-pacifism "began to gel, tough-minded
-anarchists adding to the mixture their critique of the state, and
+In the 1950s and 1960s, Anarcho-pacifism "began to gel, tough-minded
+Anarchists adding to the mixture their critique of the state, and
 tender-minded pacifists their critique of violence".[^28]
 
 Within the context of the emergence of the
@@ -212,27 +212,27 @@ Within the context of the emergence of the
 the <a href="Civil_Rights_Movement" class="wikilink"
 title="Civil Rights Movement">Civil Rights Movement</a>, several themes,
 theories, actions, all distinctly libertarian, began to come to the fore
-and were given intellectual expression by the American anarcho-pacifist,
+and were given intellectual expression by the American Anarcho-pacifist,
 <a href="Paul_Goodman" class="wikilink" title="Paul Goodman">Paul
-Goodman</a>.[^29]
+Goodman</a>.[^29] One of the most prominent Anarchists of the 60's.[^30]
 
 ## Tendencies
 
 ### Christian Anarcho-Pacifism
 
 Anarcho-pacifism is frequently associated with various forms of
-religious anarchism such as Tolstoyan Christian anarchism and Buddhist
-anarchism. Notably, <a href="Christian_anarchism" class="wikilink"
-title="Christian anarchism">Christian anarchism</a> places emphasis on
+religious Anarchism such as Tolstoyan Christian Anarchism and Buddhist
+Anarchism. Notably, <a href="Christian_anarchism" class="wikilink"
+title="Christian Anarchism">Christian Anarchism</a> places emphasis on
 <a href="Jesus_Christ" class="wikilink" title="Jesus Christ">Jesus
 Christ</a>'s blessing of peacemakers and teachings involving non-violent
-resistance.[^30]
+resistance.[^31]
 
-Concerning the anarchistic characteristics of Christianity, Greek author
+Concerning the Anarchistic characteristics of Christianity, Greek author
 <a href="Alexandre_Christoyannopoulos" class="wikilink"
 title="Alexandre Christoyannopoulos">Alexandre Christoyannopoulos</a>
 argues that the concept of the state should be rejected by Christians
-due to its inherent contradiction of the teachings of the religion.[^31]
+due to its inherent contradiction of the teachings of the religion.[^32]
 
 Following
 <a href="Max_Weber" class="wikilink" title="Max Weber">Max Weber</a>'s
@@ -240,47 +240,25 @@ definition of the state in his 1921 essay *Politics as a Vocation*,
 Christoyannopoulos contends that the state is founded upon a monopoly
 over the use of violent force in order to enforce law and order, and is
 therefore directly at odds with the fundamental teachings of Jesus
-Christ.[^32][^33]
+Christ.[^33][^34]
 
 Reflecting on the implications of this contradictory relationship,
 Christoyannopoulos invokes the Tolstoyan notion that the force utilised
 by the justice system to enforce the outcomes of legal proceedings is
-also at odds with the teachings of Christianity.[^34]
+also at odds with the teachings of Christianity.[^35]
 
 <a href="Aylmer_Maude" class="wikilink" title="Aylmer Maude">Aylmer
 Maude</a> (the friend, biographer and translator of
 <a href="Leo_Tolstoy" class="wikilink" title="Leo Tolstoy">Leo
-Tolstoy</a>) states that Christianity involves anarchism as it
+Tolstoy</a>) states that Christianity involves Anarchism as it
 necessitates the "abolition of all compulsory legislation, law courts,
 police, and prisons, as well as all forcible restraint of man by
-man".[^35][^36]
+man".[^36][^37]
 
 Due to Tolstoy's religious views combined with his advocacy for the
-total dismantlement of the state and its apparatus in favour of the
+total dismantlement of the state and its apparatus in favor of the
 establishment of a voluntarist society, he is seen as a prominent
-instigator of Christian anarchism.[^37][^38]
-
-#### Notable Christian Anarcho-Pacifists
-
-**Dorothy Day** (8 November 1897 – 29 November 1980) was an American
-journalist, social activist and devout Catholic convert who advocated
-the Catholic economic theory of <a href="distributism" class="wikilink"
-title="distributism">distributism</a>. She was also considered to be an
-anarchist,[^39][^40][^41] and did not hesitate to use the term.[^42]
-
-In the 1930s, Day worked closely with fellow activist
-<a href="Peter_Maurin" class="wikilink" title="Peter Maurin">Peter
-Maurin</a> to establish the Catholic Worker movement, a nonviolent,
-pacifist movement that continues to combine direct aid for the poor and
-homeless with <a href="nonviolent_direct_action" class="wikilink"
-title="nonviolent direct action">nonviolent direct action</a> on their
-behalf. The cause for Day's canonisation is open in the Catholic Church.
-
-**Ammon Hennacy** (24 July 1893 – 14 January 1970) was an American
-pacifist, Christian anarchist, vegetarian, social activist, member of
-the Catholic Worker Movement and a Wobbly. He established the "Joe Hill
-House of Hospitality" in Salt Lake City, Utah and practised tax
-resistance.
+instigator of Christian Anarchism.[^38][^39]
 
 ### Socialist Anarcho-Pacifism
 
@@ -288,30 +266,30 @@ Anarcho-pacifism is often combined with
 <a href="socialist" class="wikilink" title="socialist">socialist</a>
 criticism of capitalism regarding
 <a href="economic_class" class="wikilink"
-title="economic class">economic class</a>.[^43] The anarcho-pacifist
+title="economic class">economic class</a>.[^40] The Anarcho-pacifist
 ideal of a peaceful classless society is claimed to be incompatible with
 the competitive nature of capitalism which can ultimately lead to
-violent conflict.[^44]
+violent conflict.[^41]
 
 Anarcho-pacifists frequently denounce the perceived tendency of the
 capitalist economic system to perpetuate systematic violence in the
 forms of exploitation, hierarchies of political and economic power as
-well as dispossession.[^45]
+well as dispossession.[^42]
 
 However, the socialist criticism of capitalism that often appears within
-the movement does not imply that anarcho-pacifism is inherently social
-anarchist in nature.[^46] Anarchist schools of thought can be generally
+the movement does not imply that Anarcho-pacifism is inherently social
+Anarchist in nature.[^43] Anarchist schools of thought can be generally
 distinguished from one another by their perspectives on two key
-elements, namely revolutionary methods and economic organisation.[^47]
-Anarcho-pacifism differs from social anarchism in rejecting the use of
+elements, namely revolutionary methods and economic organisation.[^44]
+Anarcho-pacifism differs from social Anarchism in rejecting the use of
 violent revolutionary methods to achieve social change and the abolition
-of the state.[^48]
+of the state.[^45]
 
-An anarcho-pacifist critique of capitalism was provided by
+An Anarcho-pacifist critique of capitalism was provided by
 <a href="Bart_de_Ligt" class="wikilink" title="Bart de Ligt">Bart de
-Ligt</a> in his *The Conquest of Violence*. All anarchists would agree
+Ligt</a> in his *The Conquest of Violence*. All Anarchists would agree
 with de Ligt on "the absurdity of bourgeois pacifism." For de Ligt, and
-all anarchists, violence is inherent in the capitalist system and any
+all Anarchists, violence is inherent in the capitalist system and any
 attempt to make capitalism pacifistic is doomed to failure.
 
 This is because, on the one hand, war is often just economic competition
@@ -324,13 +302,13 @@ exploited masses in each country. The army is used first and foremost to
 hold down the workers... when they become discontented."
 
 As long as the state and capitalism exist, violence is inevitable and
-so, for anarcho-pacifists, the consistent pacifist must be an anarchist
-just as the consistent anarchist must be a pacifist.[^49]
+so, for Anarcho-pacifists, the consistent pacifist must be an Anarchist
+just as the consistent Anarchist must be a pacifist.[^46]
 
 ### Individualist Anarcho-Pacifism
 
 Irreligious or even anti-religious tendencies have emerged such as the
-French individualist anarchist anarcho-pacifist tendency exemplified by
+French individualist Anarchist Anarcho-pacifist tendency exemplified by
 authors and activists such as
 <a href="Charles-Auguste_Bontemps" class="wikilink"
 title="Charles-Auguste Bontemps">Charles-Auguste Bontemps</a>,
@@ -342,15 +320,134 @@ aligned itself with
 <a href="freethought" class="wikilink"
 title="freethought">freethought</a>.
 
+### Contemporary Movements
+
+The <a href="Anarcho-punk" class="wikilink"
+title="Anarcho-punk">Anarcho-punk</a> band
+<a href="Crass" class="wikilink" title="Crass">Crass</a> polemicised a
+variant of Anarcho-pacifism whilst at the same time explicitly rejecting
+all religions, especially the symbols of establishment Christian
+theology.[^47]
+
+<a href="Movement_for_a_New_Society" class="wikilink"
+title="Movement for a New Society">Movement for a New Society</a> (MNS),
+a national network of feminist radical pacifist collectives that existed
+from 1971 to 1988,[^48] is sometimes identified as Anarchist,[^49]
+although they did not identify themselves as such.[^50]
+
+MNS popularised consensus decision-making, introduced the spokescouncil
+method of organisation to activists in the United States, and was a
+leading advocate of a variety of practices – communal living, unlearning
+oppressive behaviour, creating co-operatively owned businesses – that
+are now often subsumed under the rubric of "prefigurative
+politics."[^51]
+
+MNS leader George Lakey stated that "Anarchists claim me but I'm always
+a little surprised when they do because I'm fond of social democracy as
+it's been developed in Norway." Lakey has supported electoral politics,
+including the re-election of Barack Obama as U.S. president.[^52]
+
+## Theory and Practice
+
+### Core Principles
+
+According to the authors of *An Anarchist FAQ*, "the attraction of
+pacifism to Anarchists is clear. Violence is authoritarian and coercive,
+and so its use does contradict Anarchist principles...
+<a href="Errico_Malatesta" class="wikilink"
+title="Malatesta">Malatesta</a> is even more explicit when he wrote that
+the 'main plank of Anarchism is the removal of violence from human
+relations'."[^53]
+
+Anarcho-pacifists tend to see the state as 'organised violence' and so
+they see that "it would therefore seem logical that Anarchists should
+reject all violence".[^54]
+
+Anarcho-pacifism criticises the separation between means and ends.
+"Means... must not merely be consistent with ends; this principle,
+though preferable to 'the end justifies the means', is based on a
+misleading dichotomy. Means are ends, never merely instrumental but also
+always expressive of values; means are end-creating or ends-in-the
+making".[^55]
+
+### Strategic Approaches
+
+A main component of Anarcho-pacifist strategy is
+<a href="civil_disobedience" class="wikilink"
+title="civil disobedience">civil disobedience</a> as advocated by the
+early Anarchist thinker <a href="Henry_David_Thoreau" class="wikilink"
+title="Henry David Thoreau">Henry David Thoreau</a> in the essay of the
+same name from 1849 (although Thoreau strongly supported gun rights and
+self-defence).[^56]
+
+<a href="Leo_Tolstoy" class="wikilink" title="Leo Tolstoy">Leo
+Tolstoy</a> was influenced by it and he saw that a "great weapon for
+undermining (rather than overthrowing) the state was the refusal by
+individuals to cooperate with it and obey its immoral demands".[^57]
+Also the concepts of passive and active resistance have relevance as
+they were developed later by <a href="Mohandas_Gandhi" class="wikilink"
+title="Mohandas Gandhi">Mohandas Gandhi</a>.[^58]
+
+For Anarchist historian <a href="George_Woodcock" class="wikilink"
+title="George Woodcock">George Woodcock</a> "the modern pacifist
+Anarchists,...have tended to concentrate their attention largely on the
+creation of libertarian communities – particularly farming communities –
+within present society, as a kind of peaceful version of the propaganda
+by deed. They divide, however, over the question of action."[^59]
+
+Anarcho-pacifists can even accept "the principle of resistance and even
+revolutionary action (nonviolent revolution), provided it does not incur
+violence, which they see as a form of power and therefore nonAnarchist
+in nature. This change in attitude has led the pacifist Anarchists to
+veer toward the Anarcho-syndicalists, since the latters concept of the
+<a href="general_strike" class="wikilink" title="general strike">general
+strike</a> as the great revolutionary weapon made an appeal to those
+pacifists who accepted the need for fundamental social change but did
+not wish to compromise their ideal by the use of negative (i.e.,
+violent) means."[^60]
+
+Opposition to the use of violence has not prohibited Anarcho-pacifists
+from accepting the principle of resistance or even revolutionary action
+provided it does not result in violence. It was their approval of such
+forms of opposition to power that led some Anarcho-pacifists to endorse
+the Anarcho-syndicalist concept of the general strike as the great
+revolutionary weapon.[^61]
+
+## Notable Anarchy-Pacifists
+
+#### Notable Christian Anarcho-Pacifists
+
+**Dorothy Day** (8 November 1897 – 29 November 1980) was an American
+journalist, social activist and devout Catholic convert who advocated
+the Catholic economic theory of <a href="distributism" class="wikilink"
+title="distributism">distributism</a>. She was also considered to be an
+Anarchist,[^62][^63][^64] and did not hesitate to use the term.[^65]
+
+In the 1930s, Day worked closely with fellow activist
+<a href="Peter_Maurin" class="wikilink" title="Peter Maurin">Peter
+Maurin</a> to establish the Catholic Worker movement, a nonviolent,
+pacifist movement that continues to combine direct aid for the poor and
+homeless with <a href="nonviolent_direct_action" class="wikilink"
+title="nonviolent direct action">nonviolent direct action</a> on their
+behalf. The cause for Day's canonisation is open in the Catholic Church.
+
+**Ammon Hennacy** (24 July 1893 – 14 January 1970) was an American
+pacifist, Christian Anarchist, vegetarian, social activist, member of
+the Catholic Worker Movement and a Wobbly. He established the "Joe Hill
+House of Hospitality" in Salt Lake City, Utah and practised tax
+resistance.
+
+#### Notable Individualist Anarcho-Pacfisists
+
 **Charles-Auguste Bontemps** was a prolific author mainly in the
-anarchist, freethinking, pacifist and naturist press of the time.[^50]
-His view on anarchism was based around his concept of "Social
-Individualism" on which he wrote extensively.[^51] He defended an
-anarchist perspective which consisted on "a collectivism of things and
-an individualism of persons."[^52]
+Anarchist, freethinking, pacifist and naturist press of the time.[^66]
+His view on Anarchism was based around his concept of "Social
+Individualism" on which he wrote extensively.[^67] He defended an
+Anarchist perspective which consisted on "a collectivism of things and
+an individualism of persons."[^68]
 
 **Gérard de Lacaze-Duthiers** was a French writer, art critic, pacifist
-and anarchist. Lacaze-Duthiers, an art critic for the Symbolist review
+and Anarchist. Lacaze-Duthiers, an art critic for the Symbolist review
 journal *La Plume*, was influenced by
 <a href="Oscar_Wilde" class="wikilink" title="Oscar Wilde">Oscar
 Wilde</a>,
@@ -358,120 +455,27 @@ Wilde</a>,
 <a href="Max_Stirner" class="wikilink" title="Max Stirner">Max
 Stirner</a>. His (1906) *L'Ideal Humain de l'Art* helped found the
 'Artistocracy' movement – a movement advocating life in the service of
-art.[^53] His ideal was an anti-elitist aestheticism: "All men should be
-artists".[^54]
+art.[^69] His ideal was an anti-elitist aestheticism: "All men should be
+artists".[^70]
 
 **Jean-René Saulière** (also René Saulière) (Bordeaux, 6 September 1911
-– 2 January 1999) was a French anarcho-pacifist, individualist
-anarchist[^55] and freethought writer and militant who went under the
-pseudonym André Arru.[^56][^57][^58]
+– 2 January 1999) was a French Anarcho-pacifist, individualist
+Anarchist[^71] and freethought writer and militant who went under the
+pseudonym André Arru.[^72][^73][^74]
 
 During the late 1950s he establishes inside the Fédération des Libres
-Penseurs des Bouches du Rhône, the Group Francisco Ferrer[^59] and in
+Penseurs des Bouches du Rhône, the Group Francisco Ferrer[^75] and in
 1959 he joins the Union des Pacifistes de France (Union of Pacifists of
-France).[^60] From 1968 to 1982, Arru alongside the members of the Group
+France).[^76] From 1968 to 1982, Arru alongside the members of the Group
 Francisco Ferrer publishes *La Libre Pensée des Bouches du Rhône*.
-
-### Contemporary Movements
-
-The <a href="anarcho-punk" class="wikilink"
-title="anarcho-punk">anarcho-punk</a> band
-<a href="Crass" class="wikilink" title="Crass">Crass</a> polemicised a
-variant of anarcho-pacifism whilst at the same time explicitly rejecting
-all religions, especially the symbols of establishment Christian
-theology.[^61]
-
-<a href="Movement_for_a_New_Society" class="wikilink"
-title="Movement for a New Society">Movement for a New Society</a> (MNS),
-a national network of feminist radical pacifist collectives that existed
-from 1971 to 1988,[^62] is sometimes identified as anarchist,[^63]
-although they did not identify themselves as such.[^64]
-
-MNS popularised consensus decision-making, introduced the spokescouncil
-method of organisation to activists in the United States, and was a
-leading advocate of a variety of practices – communal living, unlearning
-oppressive behaviour, creating co-operatively owned businesses – that
-are now often subsumed under the rubric of "prefigurative
-politics."[^65]
-
-MNS leader George Lakey stated that "anarchists claim me but I'm always
-a little surprised when they do because I'm fond of social democracy as
-it's been developed in Norway." Lakey has supported electoral politics,
-including the re-election of Barack Obama as U.S. president.[^66]
-
-## Theory and Practice
-
-### Core Principles
-
-According to the authors of *An Anarchist FAQ*, "the attraction of
-pacifism to anarchists is clear. Violence is authoritarian and coercive,
-and so its use does contradict anarchist principles...
-<a href="Errico_Malatesta" class="wikilink"
-title="Malatesta">Malatesta</a> is even more explicit when he wrote that
-the 'main plank of anarchism is the removal of violence from human
-relations'."[^67]
-
-Anarcho-pacifists tend to see the state as 'organised violence' and so
-they see that "it would therefore seem logical that anarchists should
-reject all violence".[^68]
-
-Anarcho-pacifism criticises the separation between means and ends.
-"Means... must not merely be consistent with ends; this principle,
-though preferable to 'the end justifies the means', is based on a
-misleading dichotomy. Means are ends, never merely instrumental but also
-always expressive of values; means are end-creating or ends-in-the
-making".[^69]
-
-### Strategic Approaches
-
-A main component of anarcho-pacifist strategy is
-<a href="civil_disobedience" class="wikilink"
-title="civil disobedience">civil disobedience</a> as advocated by the
-early anarchist thinker <a href="Henry_David_Thoreau" class="wikilink"
-title="Henry David Thoreau">Henry David Thoreau</a> in the essay of the
-same name from 1849 (although Thoreau strongly supported gun rights and
-self-defence).[^70]
-
-<a href="Leo_Tolstoy" class="wikilink" title="Leo Tolstoy">Leo
-Tolstoy</a> was influenced by it and he saw that a "great weapon for
-undermining (rather than overthrowing) the state was the refusal by
-individuals to cooperate with it and obey its immoral demands".[^71]
-Also the concepts of passive and active resistance have relevance as
-they were developed later by <a href="Mohandas_Gandhi" class="wikilink"
-title="Mohandas Gandhi">Mohandas Gandhi</a>.[^72]
-
-For anarchist historian <a href="George_Woodcock" class="wikilink"
-title="George Woodcock">George Woodcock</a> "the modern pacifist
-anarchists,...have tended to concentrate their attention largely on the
-creation of libertarian communities – particularly farming communities –
-within present society, as a kind of peaceful version of the propaganda
-by deed. They divide, however, over the question of action."[^73]
-
-Anarcho-pacifists can even accept "the principle of resistance and even
-revolutionary action (nonviolent revolution), provided it does not incur
-violence, which they see as a form of power and therefore nonanarchist
-in nature. This change in attitude has led the pacifist anarchists to
-veer toward the anarcho-syndicalists, since the latter's concept of the
-<a href="general_strike" class="wikilink" title="general strike">general
-strike</a> as the great revolutionary weapon made an appeal to those
-pacifists who accepted the need for fundamental social change but did
-not wish to compromise their ideal by the use of negative (i.e.,
-violent) means."[^74]
-
-Opposition to the use of violence has not prohibited anarcho-pacifists
-from accepting the principle of resistance or even revolutionary action
-provided it does not result in violence. It was their approval of such
-forms of opposition to power that led some anarcho-pacifists to endorse
-the anarcho-syndicalist concept of the general strike as the great
-revolutionary weapon.[^75]
 
 ## Criticism
 
-The pacifist current has never commanded the whole anarchist movement,
+The pacifist current has never commanded the whole Anarchist movement,
 and its rejection of force has drawn sustained objection from within the
 tradition. <a href="Errico_Malatesta" class="wikilink"
 title="Errico Malatesta">Errico Malatesta</a>, though he held that
-anarchists should reduce violence to the minimum compatible with their
+Anarchists should reduce violence to the minimum compatible with their
 ends, refused the pacifist position outright, arguing that the oppressed
 have the right to defend themselves against a ruling class that
 maintains its position only through organised force. For the
@@ -499,19 +503,21 @@ the ends they were supposed to serve.
 ## Also See
 
 - <a href="Christian_anarchism" class="wikilink"
-  title="Christian anarchism">Christian anarchism</a>
-- <a href="Nonviolent_resistance" class="wikilink"
-  title="Nonviolent resistance">Nonviolent resistance</a>
-- <a href="Civil_disobedience" class="wikilink"
-  title="Civil disobedience">Civil disobedience</a>
-- <a href="Tolstoyan_movement" class="wikilink"
-  title="Tolstoyan movement">Tolstoyan movement</a>
-- <a href="Propaganda_of_the_deed" class="wikilink"
-  title="Propaganda of the deed">Propaganda of the deed</a>
-- <a href="Anarcho-syndicalism" class="wikilink"
-  title="Anarcho-syndicalism">Anarcho-syndicalism</a>
-- <a href="Conscientious_objection" class="wikilink"
-  title="Conscientious objection">Conscientious objection</a>
+  title="Christian Anarchism">Christian Anarchism</a>
+- <a href="Nonviolent_Resistance" class="wikilink"
+  title="Nonviolent Resistance">Nonviolent Resistance</a>
+- <a href="Civil_Disobedience" class="wikilink"
+  title="Civil Disobedience">Civil Disobedience</a>
+- <a href="Tolstoyan_Movement" class="wikilink"
+  title="Tolstoyan Movement">Tolstoyan Movement</a>
+- <a href="Propaganda_of_the_Deed" class="wikilink"
+  title="Propaganda of the Deed">Propaganda of the Deed</a>
+- <a href="Anarcho-Syndicalism" class="wikilink"
+  title="Anarcho-Syndicalism">Anarcho-Syndicalism</a>
+- <a href="Conscientious_Objection" class="wikilink"
+  title="Conscientious Objection">Conscientious Objection</a>
+- <a href="Philosophical_Anarchism" class="wikilink"
+  title="Philosophical Anarchism">Philosophical Anarchism</a>
 
 ## External Links
 
@@ -520,7 +526,7 @@ the ends they were supposed to serve.
 - [*Death and Taxes* – 30 minute film about War Tax
   Resisters](http://www.nwtrcc.org/deathandtaxes.php) by the NWTRCC
 - Ostergaard, Geoffrey. [*Resisting the Nation State: the pacifist and
-  anarchist
+  Anarchist
   tradition*](https://web.archive.org/web/20110514052437/http://www.ppu.org.uk/e_publications/dd-trad8.html)
 - Tolstoy, Leo. [*The Kingdom of God Is Within
   You*](https://web.archive.org/web/20120319092409/http://www.theanarchistlibrary.org/HTML/Leo_Tolstoy__The_Kingdom_of_God_Is_Within_You.html)
@@ -626,112 +632,114 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 
 [^29]:
 
-[^30]: Underwood, Sam (2018). "Blessed Are the Peacemakers: The
+[^30]: <https://theanarchistlibrary.org/library/wayne-price-from-shachtmanite-trotskyism-to-anarchism#toc4>
+
+[^31]: Underwood, Sam (2018). "Blessed Are the Peacemakers: The
     Contribution of Christian Nonviolence to Anarchism". *Essays in
     Anarchism and Religion*, Vol. 2, pp. 196–231.
 
-[^31]:
-
 [^32]:
 
-[^33]: Weber, Max (1921). *Politics as a Vocation*. Munich & Leipzig:
-    Dunder und Humblot.
+[^33]:
 
-[^34]:
+[^34]: Weber, Max (1921). *Politics as a Vocation*. Munich & Leipzig:
+    Dunder und Humblot.
 
 [^35]:
 
-[^36]: Maude, Aylmer (2015). *The Life of Tolstoy*. Creative Media
-    Partners, LLC. p. 36.
+[^36]:
 
-[^37]:
+[^37]: Maude, Aylmer (2015). *The Life of Tolstoy*. Creative Media
+    Partners, LLC. p. 36.
 
 [^38]:
 
-[^39]: Day, Dorothy. "On Pilgrimage – May 1974". *Catholic Worker*.
+[^39]:
 
-[^40]: "A.3.7 Are there religious anarchists?" *An Anarchist FAQ*.
+[^40]:
 
-[^41]: Reid, Stuart (8 September 2008). "Day by the Pool". *The American
-    Conservative*.
+[^41]:
 
-[^42]: Day, Dorothy. "On Pilgrimage – February 1974". *Catholic Worker*.
+[^42]: Llewellyn, Joseph (2018). *Envisioning an Anarcho-Pacifist Peace:
+    A case for the convergence of anarchism and pacifism and an
+    exploration of the Gandhian movement for a stateless society*.
+    Dunedin: University of Otago.
 
 [^43]:
 
 [^44]:
 
-[^45]: Llewellyn, Joseph (2018). *Envisioning an Anarcho-Pacifist Peace:
-    A case for the convergence of anarchism and pacifism and an
-    exploration of the Gandhian movement for a stateless society*.
-    Dunedin: University of Otago.
+[^45]:
 
-[^46]:
+[^46]: "A.3.7 Are there religious anarchists?" *An Anarchist FAQ*.
 
-[^47]:
+[^47]: Aitch, Iain (19 October 2007). "Why should we accept any less
+    than a better way of doing things?". *The Guardian*.
 
 [^48]:
 
 [^49]:
 
-[^50]: "Ephéméride Anarchiste 9 février".
+[^50]: Cristol, Julie; Hill, T. L. III (October 2011). "Book Review:
+    Oppose and Propose! Lessons from Movement for New Society by Andrew
+    Cornell". *Theory in Action*, Vol. 4, Issue 4, pp. 115–119.
 
 [^51]:
 
-[^52]: "BONTEMPS Auguste, Charles, Marcel dit 'Charles-Auguste'".
+[^52]: "George Lakey interview by Ian Sinclair" (7 August 2012). ZComm.
+
+[^53]:
+
+[^54]:
+
+[^55]:
+
+[^56]:
+
+[^57]:
+
+[^58]:
+
+[^59]:
+
+[^60]:
+
+[^61]:
+
+[^62]: Day, Dorothy. "On Pilgrimage – May 1974". *Catholic Worker*.
+
+[^63]:
+
+[^64]: Reid, Stuart (8 September 2008). "Day by the Pool". *The American
+    Conservative*.
+
+[^65]: Day, Dorothy. "On Pilgrimage – February 1974". *Catholic Worker*.
+
+[^66]: "Ephéméride Anarchiste 9 février".
+
+[^67]:
+
+[^68]: "BONTEMPS Auguste, Charles, Marcel dit 'Charles-Auguste'".
     *Dictionnaire international des militants anarchistes*.
 
-[^53]: Peterson, Joseph (1 August 2010). "Gérard De Lacaze-Duthiers,
+[^69]: Peterson, Joseph (1 August 2010). "Gérard De Lacaze-Duthiers,
     Charles Péguy, and Edward Carpenter: An Examination of Neo-Romantic
     Radicalism Before the Great War". M.A. thesis, Clemson University.
     pp. 8, 15–30.
 
-[^54]: Lacaze-Duthiers. *L'Ideal Humain de l'Art*, pp. 57–8.
+[^70]: Lacaze-Duthiers. *L'Ideal Humain de l'Art*, pp. 57–8.
 
-[^55]: Guerin, Cedric. *Pensée et action des anarchistes en France:
+[^71]: Guerin, Cedric. *Pensée et action des anarchistes en France:
     1950–1970*.
 
-[^56]: "ARRU, André \[SAULIÈRE Jean, René, Gaston dit\]". *Dictionnaire
+[^72]: "ARRU, André \[SAULIÈRE Jean, René, Gaston dit\]". *Dictionnaire
     international des militants anarchistes*.
 
-[^57]: "André Arru (aka Jean-René Sauliere)". *The Anarchist
+[^73]: "André Arru (aka Jean-René Sauliere)". *The Anarchist
     Encyclopedia: A Gallery of Saints & Sinners*.
 
-[^58]: "Courte biographie (1ère partie)".
+[^74]: "Courte biographie (1ère partie)".
 
-[^59]: "Courte biographie (2ème partie)".
+[^75]: "Courte biographie (2ème partie)".
 
-[^60]:
-
-[^61]: Aitch, Iain (19 October 2007). "Why should we accept any less
-    than a better way of doing things?". *The Guardian*.
-
-[^62]:
-
-[^63]:
-
-[^64]: Cristol, Julie; Hill, T. L. III (October 2011). "Book Review:
-    Oppose and Propose! Lessons from Movement for New Society by Andrew
-    Cornell". *Theory in Action*, Vol. 4, Issue 4, pp. 115–119.
-
-[^65]:
-
-[^66]: "George Lakey interview by Ian Sinclair" (7 August 2012). ZComm.
-
-[^67]:
-
-[^68]:
-
-[^69]:
-
-[^70]:
-
-[^71]:
-
-[^72]:
-
-[^73]:
-
-[^74]:
-
-[^75]:
+[^76]:

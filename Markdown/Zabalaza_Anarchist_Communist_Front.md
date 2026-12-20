@@ -1,16 +1,20 @@
-The **Zabalaza Anarchist Communist Front** (**ZACF**, also known as
-**ZabFront** or simply as **Zabalaza**), formerly known as the
-**Zabalaza Anarchist Communist Federation** (**ZabFed**), is a
+## Overview
+
+The **Zabalaza Anarchist Communist Front** (ZACF, also known as ZabFront
+or simply as Zabalaza), formerly known as the Zabalaza Anarchist
+Communist Federation (ZabFed), is a
 <a href="Platformism" class="wikilink"
 title="platformist">platformist</a>-<a href="Especifismo" class="wikilink"
 title="especifista">especifista</a>
-<a href="Anarchism" class="wikilink" title="anarchist">anarchist</a>
-political organisation in South Africa, based primarily in Johannesburg.
-The word "zabalaza" means "struggle" in isiZulu and isiXhosa. Initially,
-as ZabFed, it was a federation of pre-existing collectives, mainly in
-Soweto and Johannesburg. It is now a unitary organisation based on
-individual applications for membership, describing itself as a
-"federation of individuals".
+<a href="Anarchism" class="wikilink" title="Anarchist">Anarchist</a>
+political organisation in
+<a href="South_Africa" class="wikilink" title="South Africa">South
+Africa</a>, based primarily in Johannesburg. The word "zabalaza" means
+"struggle" in isiZulu and isiXhosa. Initially, as ZabFed, it was a
+federation of pre-existing collectives, mainly in Soweto and
+Johannesburg. It is now a unitary organisation based on individual
+applications for membership, describing itself as a "federation of
+individuals".
 
 The ZACF is rooted in the
 *<a href="Platformism#Organisational_Ideas" class="wikilink"
@@ -23,36 +27,37 @@ by the *Friends of Durruti* group of
 <a href="Confederación_Nacional_del_Trabajo" class="wikilink"
 title="CNT">CNT</a> members during the
 <a href="Spanish_Revolution" class="wikilink"
-title="Spanish Revolution">Spanish Revolution</a>, as well as by Georges
-Fontenis' post-war pamphlet *Manifesto of Libertarian Communism*. More
-recently it has come under the influence of South American
-<a href="especifismo" class="wikilink"
+title="Spanish Revolution">Spanish Revolution</a>, as well as by
+<a href="Georges_Fontenis" class="wikilink"
+title="Georges Fontenis">Georges Fontenis</a>' post-war pamphlet
+*Manifesto of Libertarian Communism*. More recently it has come under
+the influence of South American <a href="especifismo" class="wikilink"
 title="especifismo">especifismo</a>.[^1]
 
 ZACF members are expected to be committed, convinced
 <a href="Anarchist_communism" class="wikilink"
-title="anarchist communist">anarchist communist</a> militants who must
+title="Anarchist communist">Anarchist communist</a> militants who must
 be in general agreement with the <a href="Platformism" class="wikilink"
 title="platformist">platformist</a> principles of theoretical and
 <a href=":wikt:tactical" class="wikilink" title="tactical">tactical</a>
 unity, collective responsibility, and
 <a href="federalism" class="wikilink" title="federalism">federalism</a>.[^2][^3]
-Its activities include study and theoretical development, anarchist
+Its activities include study and theoretical development, Anarchist
 agitation and participation in class struggle activism.[^4]
 
 As a platformist-especifista organisation, the ZACF subscribes to the
 idea of an "active minority". This means that the ZACF, unlike certain
 <a href="Anarcho-syndicalism" class="wikilink"
-title="anarcho-syndicalist">anarcho-syndicalist</a> organisations, does
-not seek to build purely anarchist mass movements or unions; nor does it
-seek to turn existing social movements into anarchist-only movements.
+title="Anarcho-syndicalist">Anarcho-syndicalist</a> organisations, does
+not seek to build purely Anarchist mass movements or unions; nor does it
+seek to turn existing social movements into Anarchist-only movements.
 
 Rather, in the tradition of social insertion championed by the FARJ
 (Federação Anarquista do Rio de Janeiro, now part of the Coordenação
 Anarquista Brasileira or CAB), the ZACF works within existing movements
-in order to fight for the "leadership of anarchist ideas," the
-implementation of anarchist principles within such movements, and a
-revolutionary anarchist programme. This is because the ZACF holds that
+in order to fight for the "leadership of Anarchist ideas," the
+implementation of Anarchist principles within such movements, and a
+revolutionary Anarchist programme. This is because the ZACF holds that
 the strength of trade unions, social movements and other organisations
 of the
 <a href="working_class" class="wikilink" title="working class">working
@@ -61,12 +66,14 @@ regardless of their political, religious or
 <a href="Ideology" class="wikilink" title="ideological">ideological</a>
 affiliations.[^5] At the same time, such movements can only undertake a
 revolutionary transformation of society when they are won to
-revolutionary anarchist positions.
+revolutionary Anarchist positions.
 
 Prior to becoming a unitary organisation, the organisations which formed
 the ZACF were:
 
-- The **Anarchist Black Cross**; [1](http://www.zabalaza.net/abc)
+- The **<a href="Anarchist_Black_Cross" class="wikilink"
+  title="Anarchist Black Cross">Anarchist Black Cross</a>**;
+  [1](http://www.zabalaza.net/abc)
 - The **Bikisha Media Collective**;
 - The **Black Action Group**;
 - The **Zabalaza Action Group**; and
@@ -76,13 +83,13 @@ the ZACF were:
 ## History
 
 The ZACF is the most recent in a rather short line of South African
-anarchist organisations stretching back to the early 1990s, from which
+Anarchist organisations stretching back to the early 1990s, from which
 it has inherited some members. Following the destruction of the
 semi-<a href="Syndicalism" class="wikilink"
 title="syndicalist">syndicalist</a> Industrial and Commercial Workers'
-Union of Africa (ICU) in the 1930s,[^6][^7] anarchism (including its
+Union of Africa (ICU) in the 1930s,[^6][^7] Anarchism (including its
 syndicalist variant) only began to re-emerge as a movement in South
-Africa with small anarchist collectives, established primarily in Durban
+Africa with small Anarchist collectives, established primarily in Durban
 and Johannesburg, in the 1990s. In 1993, the Anarchist Revolutionary
 Movement (ARM) was established in Johannesburg; its student section
 included militants from the anti-apartheid movement.
@@ -93,13 +100,13 @@ published the journal *Freedom*; it also produced its own journal
 entitled *Workers' Solidarity*. The WSF was in the tradition of
 platformism, as opposed to the far looser ARM, and focused mainly on
 work within black working class and student struggles. It established
-links with anarchist individuals and small anarchist collectives in
+links with Anarchist individuals and small Anarchist collectives in
 Zimbabwe, Tanzania and
 <a href="Zambia" class="wikilink" title="Zambia">Zambia</a>; and helped
 to establish a short-lived Zambian WSF.
 
 In 1999, for a range of reasons, the WSF dissolved. It was succeeded by
-two anarchist collectives: the Bikisha Media Collective and Zabalaza
+two Anarchist collectives: the Bikisha Media Collective and Zabalaza
 Books. These two groups co-produced *Zabalaza: A Journal of Southern
 African Revolutionary Anarchism*,[^8] which has since become the journal
 of the ZACF.[^9] In the late 1990s and early 2000s, activists in these
@@ -110,8 +117,8 @@ Forum (APF), with a Bikisha member serving as APF Media Officer.
 On <a href="International_Workers&#39;_Day" class="wikilink"
 title="May Day">May Day</a> in 2003, the ZACF was formed; initially as
 the Zabalaza Anarchist Communist Federation/ZabFed. The early ZACF was
-essentially a regroupment of local anarchist groups, bringing together a
-number of new anarchist collectives in Gauteng and Durban, along with
+essentially a regroupment of local Anarchist groups, bringing together a
+number of new Anarchist collectives in Gauteng and Durban, along with
 the Bikisha Media Collective and Zabalaza Books. In 2007, in order to
 strengthen its structures, the ZACF was reconstituted as the Zabalaza
 Anarchist Communist Front. By this time, the ZACF also had members in
@@ -153,7 +160,7 @@ majority
 class</a>, some of whom are unemployed or students. Current membership
 is pretty equally divided between black and white, but there are far
 more black people living in "squatter camps" and townships who have
-expressed a genuine interest in anarchism than white people living in
+expressed a genuine interest in Anarchism than white people living in
 suburbs. A typical member would be in their early 20s, casually employed
 and male. We expect female membership to climb as our community projects
 prove their worth and also hope to attract indigenous\*, Asian and
@@ -199,7 +206,7 @@ title="Alternative Libertaire">Alternative Libertaire</a> in
 Federación Anarco-Comunista de Argentina (FACA) in
 <a href="Argentina" class="wikilink" title="Argentina">Argentina</a>. It
 has also had intermittent contact with the Awareness League in Nigeria
-and with numerous smaller anarchist collectives in Africa.[^17][^18] It
+and with numerous smaller Anarchist collectives in Africa.[^17][^18] It
 retains contact with syndicalist unions linked to the erstwhile ILS,
 such as the <a href="Confederación_General_del_Trabajo" class="wikilink"
 title="Confederación General del Trabajo">Confederación General del
@@ -211,54 +218,53 @@ when the organisation was still known as ZabFed, the ZACF's
 international links were summarised as follows:
 
 
-In Africa we have had intermittent contact with the Awareness League in
-Nigeria although this is hard to maintain, as is the case throughout the
-third world, due to the lack of access to communication. We have also
-recently established contact with the ACCK in Kenya and anarchists in
-Uganda as well as members of the SWAYOCO in Swaziland. Internationally
-the ZACF is a member of the
-<a href="International_Libertarian_Solidarity" class="wikilink"
-title="International Libertarian Solidarity">International Libertarian
-Solidarity</a> (ILS) network and has links with other ILS affiliates
-across Latin America, North America, Europe and the former USSR.
-Historically, our closest international links have been with the
-<a href="Workers_Solidarity_Movement" class="wikilink"
-title="Workers Solidarity Movement">Workers Solidarity Movement</a>
-(WSM) of Ireland, with the Swedish Workers Central Organisation (SAC),
-with both the CNT-AIT, the CNT-Vignoles and the Francophone Anarchist
-Federation in
-<a href="France" class="wikilink" title="France">France</a> and the
-<a href="Confederación_General_del_Trabajo" class="wikilink"
-title="CGT">CGT</a> in
-<a href="Spain" class="wikilink" title="Spain">Spain</a>. In recent
-years, closer ties have been established, often via the ILS, with the
-<a href="Northeastern_Federation_of_Anarcho-Communists" class="wikilink"
-title="Northeastern Federation of Anarcho-Communists">Northeastern
-Federation of Anarcho-Communists</a> (NEFAC) of the
-<a href="USA" class="wikilink" title="USA">USA</a>/<a href="Canada" class="wikilink" title="Canada">Canada</a>,
-the <a href="Anarchist_Communist_Federation" class="wikilink"
-title="Anarchist Communist Federation">Anarchist Communist
-Federation</a> (FdCA) in Italy, Rebel (Auca) of
-<a href="Argentina" class="wikilink" title="Argentina">Argentina</a>,
-the Gaucha Anarchist Federation (FAG) and their associates in Brazil,
-Tinku Youth of Bolivia, the Uruguayan Anarchist Federation (FAU) and the
-CIPO-RFM of Mexico. We are in contact with the Cuban Libertarian
-Movement in Exile (MLCE) in Mexico and in France, with the Iranian
-underground and the Iraqi exile movement -and with numerous other
-organisations - including
-<a href="Anarchist_Black_Cross" class="wikilink" title="ABC">ABCs</a> -
-spanning the globe from Costa Rica to
-<a href="New_Zealand" class="wikilink" title="New Zealand">New
-Zealand</a>, from Chile to
-<a href="Russia" class="wikilink" title="Russia">Russia</a>.
+> In Africa we have had intermittent contact with the Awareness League
+> in Nigeria although this is hard to maintain... due to the lack of
+> access to communication. We have also recently established contact
+> with the ACCK in Kenya and Anarchists in Uganda as well as members of
+> the SWAYOCO in Swaziland. Internationally the ZACF is a member of the
+> <a href="International_Libertarian_Solidarity" class="wikilink"
+> title="International Libertarian Solidarity">International Libertarian
+> Solidarity</a> (ILS) network and has links with other ILS affiliates
+> across Latin America, North America, Europe and the former USSR.
+> Historically, our closest international links have been with the
+> <a href="Workers_Solidarity_Movement" class="wikilink"
+> title="Workers Solidarity Movement">Workers Solidarity Movement</a>
+> (WSM) of Ireland, with the Swedish Workers Central Organisation (SAC),
+> with both the CNT-AIT, the CNT-Vignoles and the Francophone Anarchist
+> Federation in
+> <a href="France" class="wikilink" title="France">France</a> and the
+> <a href="Confederación_General_del_Trabajo" class="wikilink"
+> title="CGT">CGT</a> in
+> <a href="Spain" class="wikilink" title="Spain">Spain</a>. In recent
+> years, closer ties have been established, often via the ILS, with the
+> <a href="Northeastern_Federation_of_Anarcho-Communists" class="wikilink"
+> title="Northeastern Federation of Anarcho-Communists">Northeastern
+> Federation of Anarcho-Communists</a> (NEFAC) of the
+> <a href="USA" class="wikilink" title="USA">USA</a>/<a href="Canada" class="wikilink" title="Canada">Canada</a>,
+> the <a href="Anarchist_Communist_Federation" class="wikilink"
+> title="Anarchist Communist Federation">Anarchist Communist
+> Federation</a> (FdCA) in Italy, Rebel (Auca) of
+> <a href="Argentina" class="wikilink" title="Argentina">Argentina</a>,
+> the Gaucha Anarchist Federation (FAG) and their associates in Brazil,
+> Tinku Youth of Bolivia, the Uruguayan Anarchist Federation (FAU) and
+> the CIPO-RFM of Mexico. We are in contact with the Cuban Libertarian
+> Movement in Exile (MLCE) in Mexico and in France, with the Iranian
+> underground and the Iraqi exile movement -and with numerous other
+> organisations - including
+> <a href="Anarchist_Black_Cross" class="wikilink" title="ABC">ABCs</a> -
+> spanning the globe from Costa Rica to
+> <a href="New_Zealand" class="wikilink" title="New Zealand">New
+> Zealand</a>, from Chile to
+> <a href="Russia" class="wikilink" title="Russia">Russia</a>.
 
 ## Publications
 
 The ZACF publishes *Zabalaza: A Journal of Southern African
 Revolutionary Anarchism*. This journal is the organisation's theoretical
 journal and contains ideological and analytical articles aimed to
-benefit the anarchist communist movement in general, and the southern
-African anarchist communist movement in particular. Additionally, it
+benefit the Anarchist communist movement in general, and the southern
+African Anarchist communist movement in particular. Additionally, it
 publicises and promotes the official line of the ZACF as determined by
 the organisation's membership. The ZACF's other major publication is
 *Zabalaza.net*, the official website of the organisation.[^19]
@@ -295,14 +301,14 @@ far published:
 
 ## Zabalaza Books
 
-Zabalaza Books is an anarchist publishing project linked to the ZACF. It
+Zabalaza Books is an Anarchist publishing project linked to the ZACF. It
 is an
-<a href="anarchist" class="wikilink" title="anarchist">anarchist</a>
+<a href="Anarchist" class="wikilink" title="Anarchist">Anarchist</a>
 literature mail order project that publishes and distributes classic and
-contemporary anarchist books, pamphlets, music, and videos in the
+contemporary Anarchist books, pamphlets, music, and videos in the
 southern African region. It originated as an underground collective in
 the 1990s at the end of apartheid. The topics covered include
-<a href="anarchism" class="wikilink" title="anarchism">anarchism</a>,
+<a href="Anarchism" class="wikilink" title="Anarchism">Anarchism</a>,
 revolutionary unionism, women's liberation, revolutionary history,
 national liberation and decolonisation, and many others. It distributes
 much of the literature in a PDF format on its website.[^20]
@@ -321,7 +327,7 @@ South Africa\
 ## See also
 
 - <a href="African_anarchism" class="wikilink"
-  title="African anarchism">African anarchism</a>
+  title="African Anarchism">African Anarchism</a>
 - <a href="Anarchism" class="wikilink" title="Anarchism">Anarchism</a>
 
 ## External links
