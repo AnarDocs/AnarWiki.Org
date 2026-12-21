@@ -1,9 +1,15 @@
-![](Kaneko.png "Kaneko.png") **Fumiko Kaneko** (金子 文子, January 25,
-1903 - July 23, 1926) was a Japanese
-<a href="anarchist" class="wikilink" title="anarchist">anarchist</a> and
-nihilist who was arrested and convicted for conspiring against the Showa
-Emperor of Japan by supporting Korean independence. She died in
-prison.[^1]
+<figure>
+<img src="Kaneko.png" title="Kaneko.png" />
+<figcaption>Kaneko.png</figcaption>
+</figure>
+
+## Overview
+
+**Fumiko Kaneko** (金子 文子, 1903 - 1926) was a Japanese
+<a href="Anarchist" class="wikilink" title="Anarchist">Anarchist</a> and
+<a href="Nihilism" class="wikilink" title="nihilist">nihilist</a> who
+was arrested and convicted for conspiring against the Showa Emperor of
+Japan by supporting Korean independence. She died in prison.[^1]
 
 ## Early life
 
@@ -23,14 +29,16 @@ disapproved of her granddaughter's attitude and promptly began abusing
 her. Kaneko's maternal family learned of this mistreatment and sent her
 back to Japan.
 
-## References
-
-<references />
-
 ## See also
 
 - <a href="Anarchism_in_Japan" class="wikilink"
   title="Anarchism in Japan">Anarchism in Japan</a>
+- <a href="List_of_Anarchists" class="wikilink"
+  title="List of Anarchists">List of Anarchists</a>
+
+## References
+
+<references />
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*

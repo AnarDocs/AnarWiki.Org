@@ -37,11 +37,21 @@ other aspects of struggle.
 
 ## History of Especifismo
 
-The <a href="FAU" class="wikilink" title="FAU">FAU</a> is a currently
-ongoing anarchist organisation within Brazil, founded in 1956 over the
-course of its operations. It has since spread beyond Uruguay to
-organizations within Brazil[^4], Netherlands, and United States[^5]
-among others.
+The FAU is a currently ongoing anarchist organisation within Brazil,
+founded in 1956 over the course of its operations. It has since spread
+beyond Uruguay to organizations within Brazil[^4], Netherlands, and
+United States[^5] among others. The FAU first developed Especifismo with
+the publication of *Huerta Grande* (1972), which proposed the creation
+of a unified political policy directly applicable to the material
+conditions in Uruguay.[^6]
+
+The collapse of the ruling right-wing dictatorships towards the end of
+the Cold War resulted in the emergence of many other Especifista groups
+throughout Latin America, in a process spearheaded by the FAU.[^7] In
+2003, the Anarkismo.net website was established by an international
+network of Anarcho-Communist organizations, including both Latin
+American Especifistas and European platformists, which publishes news
+and analysis in a variety of different languages.[^8]
 
 ## List of Especifist Organizations
 
@@ -72,3 +82,10 @@ among others.
 [^4]: <https://theanarchistlibrary.org/library/anarchist-federation-of-rio-de-janeiro-social-anarchism-and-organisation#toc16>
 
 [^5]: <https://www.blackrosefed.org/especifismo-weaver/>
+
+[^6]: Schmidt, Michael (2013). *Cartography of Revolutionary Anarchism*.
+    Edinburgh: AK Press. p. 98
+
+[^7]: Schmidt (2013), p. 102
+
+[^8]: Schmidt (2013), p. 105

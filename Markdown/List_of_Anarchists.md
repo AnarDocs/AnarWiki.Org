@@ -3,7 +3,7 @@
 This is a list of people who believed in and fought for
 <a href="Libertarian_Socialism" class="wikilink"
 title="Libertarian Socialism">Libertarian Socialism</a> (mainly
-<a href="anarchism" class="wikilink" title="anarchism">anarchism</a>)in
+<a href="Anarchism" class="wikilink" title="Anarchism">Anarchism</a>) in
 order of the first letter of their first name.
 
 ## Libertarian Socialists
@@ -96,6 +96,8 @@ Negri</a> | [Link](https://theanarchistlibrary.org/category/author/antonio-negri
 | <a href="Antonio_Zapata_Cordoba" class="wikilink"
 title="Antonio Zapata Cordoba">Antonio Zapata Cordoba</a> | Link | LS |  |  |  |
 | <a href="Aragorn!" class="wikilink" title="Aragorn!">Aragorn!</a> | [Link](https://theanarchistlibrary.org/category/author/aragorn) | Nihilism |  |  | 1970 |
+| <a href="Armand_Guerra" class="wikilink" title="Armand Guerra">Armand
+Guerra</a> | Link | Anarchism | Spain | Filmmaker |  |
 | <a href="Armando_Borghi" class="wikilink" title="Armando Borghi">Armando
 Borghi</a> | [Link](https://theanarchistlibrary.org/category/author/armando-borghi) | LS |  |  |  |
 | <a href="Arthur_Caron" class="wikilink" title="Arthur Caron">Arthur
@@ -104,7 +106,7 @@ Caron</a> | Link | LS | <a href="Canada" class="wikilink" title="Canada">Canada<
 Lehning</a> | Link | LS | <a href="Netherlands" class="wikilink"
 title="Netherlands">Netherlands</a> |  | 1889 |
 | <a href="Ashanti_Alston" class="wikilink" title="Ashanti Alston">Ashanti
-Alston</a> | Link | Post Modern anarchism | America | Former Black Panther | 1954 |
+Alston</a> | Link | Post Modern Anarchism | America | Former Black Panther | 1954 |
 | <a href="August_Reinsdorf" class="wikilink"
 title="August Reinsdorf">August Reinsdorf</a> | Link | Anarchism | Germany |  | 1849 |
 | <a href="August_Spies" class="wikilink" title="August Spies">August
@@ -240,6 +242,8 @@ title="Francisco Ferrer">Francisco Ferrer</a> | [Link](https://theanarchistlibra
 Charles</a> | Link | LS |  |  |  |
 | <a href="Fredy_Perlman" class="wikilink" title="Fredy Perlman">Fredy
 Perlman</a> | [Link](https://theanarchistlibrary.org/category/author/fredy-perlman) | LS |  |  |  |
+| <a href="Fumiko_Kaneko" class="wikilink" title="Fumiko Kaneko">Fumiko
+Kaneko</a> | Link | Anarchism | Japan | Died young | 1903 |
 | G |  |  |  |  |  |
 | <a href="Gary_Snyder" class="wikilink" title="Gary Snyder">Gary
 Snyder</a> | [Link](https://theanarchistlibrary.org/category/author/gary-snyder) | Anarchism |  | Jewish Anarchism |  |

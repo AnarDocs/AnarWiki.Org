@@ -1,7 +1,9 @@
+## Overview
+
 **Platformism** is an
-<a href="anarchist" class="wikilink" title="anarchist">anarchist</a>
+<a href="Anarchist" class="wikilink" title="Anarchist">Anarchist</a>
 organizational theory that aims to create a tightly coordinated
-anarchist federation. Its main features include a common tactical line,
+Anarchist federation. Its main features include a common tactical line,
 <a href="federalism" class="wikilink" title="federalism">federalism</a>,
 a unified political policy and a commitment to collective
 responsibility.
@@ -9,8 +11,8 @@ responsibility.
 First developed by
 <a href="Peter_Arshinov" class="wikilink" title="Peter Arshinov">Peter
 Arshinov</a> in response to the perceived disorganization of the Russian
-anarchist movement, platformism proposes that a "general union of
-anarchists" be established to agitate, educate and organize the
+Anarchist movement, Platformism proposes that a "general union of
+Anarchists" be established to agitate, educate and organize the
 <a href="working_class" class="wikilink" title="working class">working
 classes</a>. It advocates working within existing mass organizations,
 such as
@@ -18,7 +20,7 @@ such as
 unions</a>, in order to transform them into vehicles for a
 <a href="social_revolution" class="wikilink"
 title="social revolution">social revolution</a>. In the course of
-revolution, platformists emphasize the creation of
+revolution, Platformists emphasize the creation of
 <a href="workers&#39;_council" class="wikilink"
 title="workers&#39; council">workers' councils</a>, such as the
 <a href="free_soviets" class="wikilink" title="free soviets">free
@@ -32,10 +34,10 @@ title="stateless society">stateless society</a>.
 
 ### Organizational Precursors
 
-The roots of platformism go back as far as the organizational principles
+The roots of Platformism go back as far as the organizational principles
 of <a href="Mikhail_Bakunin" class="wikilink"
 title="Mikhail Bakunin">Mikhail Bakunin</a>,[^1] particularly in his
-theory of "organisational dualism". Bakunin proposed that anarchists
+theory of "organisational dualism". Bakunin proposed that Anarchists
 form their own revolutionary organisations that would encourage and
 agitate workers to rebel against the state and capitalism, and once a
 <a href="social_revolution" class="wikilink"
@@ -59,7 +61,7 @@ membership would carry out the decision-making process.[^4] In 1921, the
 Makhnovists published another *Declaration* that proclaimed a
 <a href="dictatorship_of_the_proletariat" class="wikilink"
 title="dictatorship of the proletariat">dictatorship of the
-proletariat</a> in the form of an anarchist-led trade union system, for
+proletariat</a> in the form of an Anarchist-led trade union system, for
 which
 <a href="Nestor_Makhno" class="wikilink" title="Nestor Makhno">Nestor
 Makhno</a> himself was accused of Bonapartism.[^5]
@@ -68,21 +70,21 @@ During this period, the Nabat Confederation of Anarchist Organizations,
 which had originally been established as a loose-knit organization,
 developed into a tightly organized structure with a unified policy and
 an executive committee, in what a member would later describe as a
-precursor to platformism.[^6]
+precursor to Platformism.[^6]
 
 ### The Platform Document
 
 After their flight into exile following defeat in the Russian
-Revolution, Russian and Ukrainian anarchists began to call for the
-reorganization of the anarchist movement, considering that chronic
+Revolution, Russian and Ukrainian Anarchists began to call for the
+reorganization of the Anarchist movement, considering that chronic
 disorganization had led to their defeat during the Revolution.[^7] Among
-the anarcho-communists,
+the Anarcho-communists,
 <a href="Peter_Arshinov" class="wikilink" title="Peter Arshinov">Peter
 Arshinov</a> was the most vocal advocate of reorganization.[^8]
 
 On 20 June 1926, the *Organizational Platform of the General Union of
 Anarchists (Draft)* was published in *Delo Truda*, with an introduction
-penned by Arshinov.[^9] Considering the goal of anarchism to be a
+penned by Arshinov.[^9] Considering the goal of Anarchism to be a
 <a href="social_revolution" class="wikilink"
 title="social revolution">social revolution</a> that would create a
 <a href="stateless_society" class="wikilink"
@@ -100,28 +102,28 @@ action and political policy.[^12]
 
 The *Platform* was first presented at a meeting of the *Delo Truda*
 group, with attendees also including Bulgarian, Chinese, French and
-Italian anarchists. At the meeting, Arshinov introduced the document as
-a way forward for the international anarchist movement to "marshal its
+Italian Anarchists. At the meeting, Arshinov introduced the document as
+a way forward for the international Anarchist movement to "marshal its
 forces".[^13] Although supported by
 <a href="Nestor_Makhno" class="wikilink" title="Nestor Makhno">Nestor
 Makhno</a>, Arshinov's *Platform* was opposed by most prominent
-anarchists at the time.[^14] French anarchists in attendance, led by
+Anarchists at the time.[^14] French Anarchists in attendance, led by
 <a href="Sebastien_Faure" class="wikilink"
 title="Sebastien Faure">Sebastien Faure</a>, criticised it as
 Russocentric, considering it unapplicable to the material conditions in
 France.[^15] In the years that followed, Faure's *Anarchist Synthesis*,
-which rejected platformism in favor of a more loose-knit organization,
-contributed to dividing the anarchist movement into "synthesists" and
-"platformists".[^16]
+which rejected Platformism in favor of a more loose-knit organization,
+contributed to dividing the Anarchist movement into "synthesists" and
+"Platformists".[^16]
 
 The Platform's harshest critics included
 <a href="Volin" class="wikilink" title="Volin">Volin</a>, Senya Fleshin
 and Mollie Steimer,[^17] who denounced the *Platform* as an attempt to
-create an anarchist <a href="political_party" class="wikilink"
+create an Anarchist <a href="political_party" class="wikilink"
 title="political party">political party</a>,[^18] which they feared
 would inevitably result in the formation of a police state.[^19]
 Arshinov responded by claiming his *Platform* actually abided by
-anarchist principles, as it consciously avoided coercion and preserved
+Anarchist principles, as it consciously avoided coercion and preserved
 decentralization.[^20] The debate also took a more personal turn as
 Makhno and Arshinov attacked Volin, which attracted denunciations from
 other critics of the *Platform*,[^21] including
@@ -145,7 +147,7 @@ which were published in the years after his death.[^27]
 
 During the <a href="Spanish_Revolution_of_1936" class="wikilink"
 title="Spanish Revolution of 1936">Spanish Revolution of 1936</a>, a
-number of revolutionary anarchist hard-liners formed the
+number of revolutionary Anarchist hard-liners formed the
 <a href="Friends_of_Durruti_Group" class="wikilink"
 title="Friends of Durruti Group">Friends of Durruti Group</a> in
 opposition to the state's militarisation of the confederal
@@ -155,20 +157,20 @@ to reform the militias and bring the economy back under the control of
 the CNT, which would effectively have dissolved the government of
 Spain.[^29] In the wake of the 1944 Bulgarian coup d'état, the
 Federation of Anarchist Communists of Bulgaria (FAKB) issued its own
-*Platform*, which argued for a specifically anarcho-communist
+*Platform*, which argued for a specifically Anarcho-communist
 federation, coordinated by a central secretariat, which would
 participate in trade unions and prepare for a social revolution.[^30]
 
 ### Post-War European Platformism
 
-In 1953, the French anarchist
+In 1953, the French Anarchist
 <a href="Georges_Fontenis" class="wikilink"
 title="Georges Fontenis">Georges Fontenis</a> published his *Manifesto
 of Libertarian Communism*, which attacked the prevailing synthesist
-orientation of the French anarchist movement, becoming the founding
+orientation of the French Anarchist movement, becoming the founding
 document for the Libertarian Communist Federation (FCL).[^31] Drawing
 from aspects of the *Platform*, Fontenis' *Manifesto* called for an
-anarchist revolutionary vanguard to work within existing mass
+Anarchist revolutionary vanguard to work within existing mass
 organizations in order to develop a mass movement, with the eventual aim
 of dissolving itself into the movement and achieving a social
 revolution.[^32] In the years that followed, the FCL united together
@@ -179,59 +181,56 @@ French state forced the organization's dissolution in 1957.[^33]
 Platformism was revived in France during the events of the May 1968
 movement, when the Revolutionary Anarchist Organization (ORA) was
 founded, although it would remain the minority tendency within the wider
-anarchist movement.[^34] The formation of the ORA accelerated the
-establishment of other anarchist federations throughout Europe, such as
+Anarchist movement.[^34] The formation of the ORA accelerated the
+establishment of other Anarchist federations throughout Europe, such as
 the <a href="Anarchist_Federation_(Britain)" class="wikilink"
 title="Anarchist Federation">Anarchist Federation</a> (AF) in Britain
 and the Federation of Anarchist Communists (FdCA) in Italy, while the
 ORA itself would eventually be succeeded by the Libertarian Communist
 Union (UCL).[^35]
 
-### Especifismo
-
-**Especifismo** (from Portuguese/Spanish, meaning "Specifism") was first
-developed in 1972 by the Uruguayan Anarchist Federation (FAU), with the
-publication of its text *Huerta Grande*, which proposed the creation of
-a unified political policy directly applicable to the material
-conditions in Uruguay.[^36] The collapse of the ruling right-wing
-dictatorships towards the end of the Cold War resulted in the emergence
-of many other *especifista* groups throughout Latin America, in a
-process spearheaded by the FAU.[^37] In 2003, the Anarkismo.net website
-was established by an international network of anarcho-communist
-organizations, including both Latin American *especifistas* and European
-platformists, which publishes news and analysis in a variety of
-different languages.[^38]
-
 ## Criticism
 
-The main criticisms of platformism have centered on concerns that it
-represents a departure from traditional anarchist principles of
+The main criticisms of Platformism have centered on concerns that it
+represents a departure from traditional Anarchist principles of
 decentralization and autonomy. Critics have argued that the creation of
 executive committees and unified political lines could lead to
-authoritarianism within anarchist organizations.
+authoritarianism within Anarchist organizations.
 
 The most prominent early critics - Volin, Senya Fleshin, and Mollie
-Steimer - feared that platformism would create an anarchist political
+Steimer - feared that Platformism would create an Anarchist political
 party that could devolve into a police state.
 <a href="Alexander_Berkman" class="wikilink"
 title="Alexander Berkman">Alexander Berkman</a> and others worried about
 the hierarchical implications of the organizational structure proposed
 in the Platform.
 
-The synthesis anarchism promoted by
+The synthesis Anarchism promoted by
 <a href="Sebastien_Faure" class="wikilink"
 title="Sebastien Faure">Sebastien Faure</a> emerged as a direct
-counter-proposal to platformism, advocating for a looser federation that
-could accommodate diverse anarchist tendencies without the rigid
+counter-proposal to Platformism, advocating for a looser federation that
+could accommodate diverse Anarchist tendencies without the rigid
 organizational structure proposed by Arshinov and Makhno.
+
+## See Also
+
+- <a href="Tendencies_Within_Anarchism" class="wikilink"
+  title="Tendencies Within Anarchism">Tendencies Within Anarchism</a>
+- <a href="Synthesis_Anarchism" class="wikilink"
+  title="Synthesis Anarchism">Synthesis Anarchism</a>
+- <a href="Organizing" class="wikilink"
+  title="Organization">Organization</a>
+- <a href="Russian_Revolution_and_Anarchy" class="wikilink"
+  title="Russian Revolution and Anarchy">Russian Revolution and
+  Anarchy</a>
 
 ## External links
 
 - [The Organizational Platform of the General Union of
   Anarchists](http://www.nestormakhno.info/english/newplatform/org_plat.htm) -
   Original 1926 document
-- [Anarkismo.net](http://www.anarkismo.net) - Multilingual anarchist
-  news site run by over 30 platformist and especifist organisations on
+- [Anarkismo.net](http://www.anarkismo.net) - Multilingual Anarchist
+  news site run by over 30 Platformist and Especifist organisations on
   five continents
 
 ## References
@@ -338,9 +337,3 @@ title="Category:Anarcho-communism">Category:Anarcho-communism</a>
 [^34]: Schmidt (2013), pp. 96-97
 
 [^35]: Schmidt (2013), pp. 97-98
-
-[^36]: Schmidt (2013), p. 98
-
-[^37]: Schmidt (2013), p. 102
-
-[^38]: Schmidt (2013), p. 105
