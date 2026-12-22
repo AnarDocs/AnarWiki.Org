@@ -30,7 +30,7 @@ Partial
   authoritarian socialists have been actively counterproductive to the
   movement [^2]
 
-Anti (post-left)
+Anti (Post-left)
 
 - Anarchism as a current is distinct from the left and should not ally
   with it
@@ -79,7 +79,7 @@ Reluctant
 - Self-defence is key to anarchism, and that while it shouldn't be
   sought out, it is a practical concern
 
-Anti (pacifism)
+Anti (Pacifism, Philosophical)
 
 - To create a peaceful world one must use peaceful ends, therefore any
   form of violence is bad
@@ -215,16 +215,20 @@ Anti (nihilism)
 As in: how much of a blueprint of the future anarchist society should we
 have?
 
-- In-Depth
-  -
-- Loose
-  - Having a roadmap helps us navigate the present
-  - People can't simply imagine something new from wholecloth, they need
-    a base to start with
-- None
-  - To try and prescribe the future at all is an act of
-    authoritarianism, constraining the future instead of letting it grow
-    organically
+In-Depth
+
+-
+
+Loose
+
+- Having a roadmap helps us navigate the present
+- People can't simply imagine something new from wholecloth, they need a
+  base to start with
+
+None
+
+- To try and prescribe the future at all is an act of authoritarianism,
+  constraining the future instead of letting it grow organically
 
 ### <a href="Religion" class="wikilink" title="Religion">Religion</a>
 
@@ -281,12 +285,19 @@ Anti (primitivism)
 
 ## Other
 
-#### Individual/Social
+### Individual/Social
 
-#### <a href="Intersectionality" class="wikilink"
+### <a href="Intersectionality" class="wikilink"
 title="Intersection">Intersection</a>
 
-#### <a href="The_Left" class="wikilink" title="The Left">The Left</a>
+### <a href="The_Left" class="wikilink" title="The Left">The Left</a>
+
+## See Also
+
+- <a href="Critiques_of_Anarchism" class="wikilink"
+  title="Critiques of Anarchism">Critiques of Anarchism</a>
+
+# References
 
 [^1]: <https://theanarchistlibrary.org/library/jeffrey-anarcho-democracy>
 
