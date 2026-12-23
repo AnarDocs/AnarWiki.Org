@@ -55,7 +55,7 @@ unmet while producing waste and superfluity.
 
 **Decommodification** means removing goods, services, and human
 relationships from the logic of market exchange. Under capitalism,
-almost everything — labour, housing, healthcare, knowledge, water — is
+almost everything — labor, housing, healthcare, knowledge, water — is
 transformed into a commodity to be bought and sold. Anarchist economics
 seeks to withdraw necessities from this logic, making them available on
 the basis of need rather than purchasing power. This does not require
@@ -138,21 +138,29 @@ title="Mutualist Economics">Mutualist Economics</a> /
 title="Market Anarchism">Market Anarchism</a>**,
 <a href="Pierre-Joseph_Proudhon" class="wikilink"
 title="Pierre-Joseph Proudhon">Pierre-Joseph Proudhon</a> (1840s) —
-Exchange based on non-transferable labour vouchers representing hours of
-socially necessary labour time, used to claim goods equivalent to one's
+Exchange based on non-transferable labor vouchers representing hours of
+socially necessary labor time, used to claim goods equivalent to one's
 contribution, while preventing the accumulation of wealth. Mutual credit
-replaces banking capital; no one profits from another's labour.
+replaces banking capital; no one profits from another's labor.
 
 **Historical**
 
 - **<a href="Josiah_Warren" class="wikilink" title="Josiah Warren">Josiah
   Warren</a>'s Time Stores** (1827–1830s) — American stores exchanging
-  goods for labour notes representing hours worked, eliminating profit
+  goods for labor notes representing hours worked, eliminating profit
   from the transaction entirely.
 - **<a href="Cincinnati_Time_Store" class="wikilink"
   title="Cincinnati Time Store">Cincinnati Time Store</a>** — Successful
-  implementation of labour-based exchange lasting several years in Ohio,
+  implementation of labor-based exchange lasting several years in Ohio,
   demonstrating the practical viability of the model.
+- **<a href="Revolutionary_Ukraine" class="wikilink"
+  title="Makhnovist Territory">Makhnovist Territory</a>** (1918–1921) —
+  Despite the Anarcho-Communist ideological leanings of the
+  <a href="Revolutionary_Insurgent_Army_of_Ukraine" class="wikilink"
+  title="Revolutionary Insurgent Army of Ukraine">Revolutionary Insurgent
+  Army of Ukraine</a>, the peasantry were still given ultimate autonomy
+  in deciding their economic organization, leading to many markets using
+  many currencies.[^1]
 
 **Contemporary**
 
@@ -172,7 +180,7 @@ replaces banking capital; no one profits from another's labour.
 title="Collectivist Anarchism">Collectivist Anarchism</a>**,
 <a href="Mikhail_Bakunin" class="wikilink"
 title="Mikhail Bakunin">Mikhail Bakunin</a> (1860s) — Worker collectives
-owning the means of production, with compensation based on labour
+owning the means of production, with compensation based on labor
 contribution. Conceived as a transitional system between capitalism and
 anarcho-communism, retaining elements of exchange while abolishing
 private ownership.
@@ -188,6 +196,9 @@ private ownership.
   Anarchist territory in Ukraine organising production through worker
   assemblies during the civil war, demonstrating collective
   self-management under extreme conditions.
+- **<a href="Revolutionary_Catalonia" class="wikilink"
+  title="Revolutionary Catalonia">Revolutionary Catalonia</a>**
+  (1936–1939) —
 
 **Contemporary**
 
@@ -211,7 +222,7 @@ Kropotkin</a> (1880s) — Direct needs-based allocation through communal
 assemblies, with major resources coordinated through federated
 information sharing between communes about surpluses and shortages.
 Contribution is voluntary; distribution is according to need rather than
-labour time or market value.
+labor time or market value.
 
 **Historical**
 
@@ -261,7 +272,7 @@ economy, replacing both the capitalist firm and the state bureaucracy.
   inter-union coordination across entire sectors of the economy.
 - **<a href="Argentine_Workers&#39;_Federation" class="wikilink"
   title="Argentine Workers&#39; Federation">Argentine Workers'
-  Federation</a> (FORA)** — Early 20th century labour organisation using
+  Federation</a> (FORA)** — Early 20th century labor organisation using
   direct action and general strikes to advance worker control of
   production.
 
@@ -269,7 +280,7 @@ economy, replacing both the capitalist firm and the state bureaucracy.
 
 - **<a href="Industrial_Workers_of_the_World" class="wikilink"
   title="Industrial Workers of the World">Industrial Workers of the
-  World</a> (IWW)** — Labour union organising across industries using
+  World</a> (IWW)** — labor union organising across industries using
   direct action, with the long-term aim of worker control of production
   and distribution.
 - **<a href="National_Confederation_of_Labour_(Spain)" class="wikilink"
@@ -353,7 +364,7 @@ are affected.
   and the elimination of the "four monopolies" (land, money, tariffs,
   patents). Argues that freed markets, stripped of state-enforced
   privilege, would naturally tend toward equality and workers retaining
-  the full product of their labour.
+  the full product of their labor.
 
 <!-- -->
 
@@ -443,3 +454,5 @@ title="Category:Anarchist Transition">Category:Anarchist Transition</a>
 title="Category:Alternative Economics">Category:Alternative
 Economics</a> <a href="Category:FAQ" class="wikilink"
 title="Category:FAQ">Category:FAQ</a>
+
+[^1]: <https://theanarchistlibrary.org/library/vladimir-maltsev-the-economics-of-military-innovation-under-anarchy#toc6>

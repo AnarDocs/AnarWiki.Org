@@ -13,25 +13,25 @@ title="State Capitalism">State Capitalism</a> and the
 <a href="Bolshevik" class="wikilink" title="Bolshevik">Bolshevik</a>
 Party dictatorship.
 
-## An introduction
+## Historical Context
 
 The Russian anarchist movement had played a far from negligible part in
 the revolution. At the time there were about 10,000 active anarchists in
-Russia, not including the movement in the Ukraine led by
-<a href="Nestor_Makhno" class="wikilink" title="Nestor Makhno">Nestor
-Makhno</a>. There were at least four anarchists on the Bolshevik
-dominated Military Revolutionary Committee which engineered the seizure
-of power in October. More importantly, anarchists were involved in the
-factory committees which had sprung up after the February revolution.
-These were based in workplaces, elected by mass assemblies of the
-workers and given the role of overseeing the running of the factory and
-co-ordinating with other workplaces in the same industry or region.
-Anarchists were particularly influential among the miners, dockers,
-postal workers, bakers and played an important role in the All-Russian
-Conference of Factory Committees which met in Petrograd on the eve of
-the revolution. It was to these committees that the anarchists looked as
-a basis for a new self-management which would be ushered in after the
-revolution.
+Russia, not including the
+<a href="Free_Territories_of_Ukraine" class="wikilink"
+title="Free Territories of Ukraine">Free Territories of Ukraine</a>.
+There were at least four anarchists on the Bolshevik dominated Military
+Revolutionary Committee which engineered the seizure of power in
+October. More importantly, anarchists were involved in the factory
+committees which had sprung up after the February revolution. These were
+based in workplaces, elected by mass assemblies of the workers and given
+the role of overseeing the running of the factory and co-ordinating with
+other workplaces in the same industry or region. Anarchists were
+particularly influential among the miners, dockers, postal workers,
+bakers and played an important role in the All-Russian Conference of
+Factory Committees which met in Petrograd on the eve of the revolution.
+It was to these committees that the anarchists looked as a basis for a
+new self-management which would be ushered in after the revolution.
 
 However the revolutionary spirit and unity of October 1917 did not last
 long. The Bolsheviks were eager to suppress all those forces on the left
@@ -71,6 +71,8 @@ and other political groups to substitute themselves for the working
 class. It sets out a rough guide suggesting how anarchists should
 organise, in short how we can be effective.
 
+## Summary
+
 It stated very simple truths such as it being ludicrous to have an
 organization which contains groups that have mutually antagonistic and
 contradictory definitions of anarchism. It pointed out that we need
@@ -78,16 +80,22 @@ formal agreed structures covering written policies, the role of
 officers, the need for membership dues and so on; the sort of structures
 that allow for large and effective democratic organization.
 
+## Response
+
 When first published it came under attack from some of the best known
-anarchist personalities of the time such as Errico Malatesta and
-Alexander Berkman. They accused it of being "Just one step away from
-Bolshevism" and an attempt to "Bolshevize anarchism". This reaction was
-over the top but may have partly resulted from the proposal for a
-General Union of Anarchists. The authors did not spell out clearly what
-the relationship would be between this organization and other groups of
-anarchists outside it. It goes without saying that there should be no
-problem about separate anarchist organizations working together on
-issues where they share a common outlook and strategy.
+anarchist personalities of the time such as
+<a href="Errico_Malatesta" class="wikilink"
+title="Errico Malatesta">Errico Malatesta</a> and
+<a href="Alexander_Berkman" class="wikilink"
+title="Alexander Berkman">Alexander Berkman</a>. They accused it of
+being "Just one step away from Bolshevism" and an attempt to "Bolshevize
+anarchism". This reaction was over the top but may have partly resulted
+from the proposal for a General Union of Anarchists. The authors did not
+spell out clearly what the relationship would be between this
+organization and other groups of anarchists outside it. It goes without
+saying that there should be no problem about separate anarchist
+organizations working together on issues where they share a common
+outlook and strategy.
 
 Neither, as has been said by both its detractors and some of its latter
 day supporters, is it a program for "moving away from anarchism towards
@@ -120,12 +128,12 @@ of the tools we need for that task.
 
 ## See also
 
-- <a href="platformism" class="wikilink"
-  title="platformism">platformism</a>
+- <a href="Platformism" class="wikilink"
+  title="Platformism">Platformism</a>
 - Billie Piper
-- An Anarchist FAQ - The Russian Revolution
-- An Anarchist FAQ - Why does the Makhnovist movement show there is an
-  alternative to Bolshevism?
+- <a href="Synthesist_Anarchism" class="wikilink"
+  title="Synthesist Anarchism">Synthesist Anarchism</a>
+- <a href="Organizing" class="wikilink" title="Organizing">Organizing</a>
 
 ## Platformist Anarchist organizations
 

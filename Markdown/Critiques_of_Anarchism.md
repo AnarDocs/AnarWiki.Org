@@ -160,7 +160,7 @@ necessary for certain things such as broad scale coordination, public
 health, education, etc. So while anarchism may sound good, it has too
 many negative consequences to be desirable.
 
-## Notable anti-anarchist works
+## Notable Anti-Anarchist Works
 
 | Title | Author | Original Text |
 |----|----|----|

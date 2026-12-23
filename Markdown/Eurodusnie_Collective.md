@@ -1,10 +1,13 @@
+## Overview
+
 The **Eurodusnie Collective** is an
 <a href="anarchism" class="wikilink" title="anarchist">anarchist</a>
 collective based in Leiden (The Netherlands). It was established in
 1997, against the background of an EU summit in Amsterdam. A small
-school was squatted for the purpose of holding a 'counter summit' as a
-protest over the official EU summit. From that, a more permanent
-anarchist project evolved.
+school was
+<a href="Squatting" class="wikilink" title="squatted">squatted</a> for
+the purpose of holding a 'counter summit' as a protest over the official
+EU summit. From that, a more permanent anarchist project evolved.
 
 Eurodusnie (which translates the Dutch as: "Euro? No way!" as well as
 being a pun on Eurodisney) currently runs a number of projects in

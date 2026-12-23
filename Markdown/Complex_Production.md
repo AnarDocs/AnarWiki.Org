@@ -1,45 +1,48 @@
 \<section begin="intro" /\>
 
-# Complex Production Under Anarchism
+## Complex Production Under Anarchism
 
-The microchip is often raised as the test case that anarchism cannot
+The microchip is often raised as the test case that Anarchism cannot
 pass. Modern semiconductors require supply chains spanning dozens of
 countries, fabrication plants costing tens of billions of dollars,
 decades of accumulated specialist knowledge, and the kind of process
-discipline that seems to demand top-down command. If anarchists cannot
-account for the chip in your phone, the argument runs, then anarchism is
+discipline that seems to demand top-down command. If Anarchists cannot
+account for the chip in your phone, the argument runs, then Anarchism is
 at best a politics for handicrafts and small farms, with no answer to
 the demands of an industrialised world. \<section end="intro" /\> This
-argument has a long history and an older shape. Leninists in the 1920s
-claimed that anarchists wanted "small autonomous communities, devoted to
-small scale production",[^1] and the same charge was levelled at
-<a href="Pierre-Joseph_Proudhon" class="wikilink"
+argument has a long history and an older shape.
+<a href="Leninism" class="wikilink" title="Leninists">Leninists</a> in
+the 1920s claimed that Anarchists wanted "small autonomous communities,
+devoted to small scale production",[^1] and the same charge was leveled
+at <a href="Pierre-Joseph_Proudhon" class="wikilink"
 title="Proudhon">Proudhon</a>,
 <a href="Mikhail_Bakunin" class="wikilink" title="Bakunin">Bakunin</a>
 and <a href="Peter_Kropotkin" class="wikilink"
-title="Kropotkin">Kropotkin</a> by their Marxist contemporaries.
+title="Kropotkin">Kropotkin</a> by their
+<a href="Marxist" class="wikilink" title="Marxist">Marxist</a>
+contemporaries.
 <a href="Luigi_Fabbri" class="wikilink" title="Luigi Fabbri">Luigi
-Fabbri</a>, replying to Bukharin, asked simply where in any anarchist
-book or programme such an "ideal" had ever been set out.[^2] The answer
-was that it had not. Proudhon explicitly rejected the notion that
-workers should "return to the system of primitive indivision" and argued
-that large industry should "rise from the \[workers'\] association".[^3]
-Bakunin warned that dividing existing capital among individual workers
-would "reduce to a large degree its productive power" and called instead
-for "the collective property of capital" amalgamated into "one vast
-economic federation".[^4] Kropotkin, often miscast as a romantic of the
-village, wrote that he "understood the poetry of machinery" and that the
-misery of factory work "has nothing to do with the machine itself" but
-with "bad organisation".[^5] His vision in *Fields, Factories and
-Workshops* was of regions large enough to dispose of varied resources,
-integrating agriculture and industry, with "large establishments" still
-existing where the work objectively required them.[^6]
+Fabbri</a>, replying to Bukharin, asked simply where in any Anarchist
+book or programme such an "ideal" had ever been set out.[^2] Proudhon
+explicitly rejected the notion that workers should "return to the system
+of primitive indivision" and argued that large industry should "rise
+from the \[workers'\] association".[^3] Bakunin warned that dividing
+existing capital among individual workers would "reduce to a large
+degree its productive power" and called instead for "the collective
+property of capital" amalgamated into "one vast economic
+federation".[^4] Kropotkin, often miscast as a romantic of the village,
+wrote that he "understood the poetry of machinery" and that the misery
+of factory work "has nothing to do with the machine itself" but with
+"bad organisation".[^5] His vision in *Fields, Factories and Workshops*
+was of regions large enough to dispose of varied resources, integrating
+agriculture and industry, with "large establishments" still existing
+where the work objectively required them.[^6]
 
 The microchip case can be approached on this same ground. Anarchists
 have never proposed abandoning complex production; they have proposed
 organising it without bosses, landlords, shareholders or commissars.
 
-## Why microchips
+## Why Microchips
 
 The chip is chosen because it appears to be the hardest possible case. A
 leading-edge fabrication plant of the kind operated by TSMC in Taiwan or
@@ -109,7 +112,7 @@ Congo, silicon refined under poor labour and environmental controls,
 assembly facilities in the Foxconn mould notorious for their conditions
 and their suicides.
 
-Taiwan is the most interesting case for the anarchist argument. TSMC
+Taiwan is the most interesting case for the Anarchist argument. TSMC
 produces the overwhelming majority of the world's most advanced chips
 from a small island state with a modest population. It does not dominate
 because of the scale of its sponsoring state; it dominates because of
@@ -134,7 +137,7 @@ to overcome the coordination problems that hierarchy itself creates.
 
 ## Coordination without bosses
 
-The objection that anarchism cannot coordinate at scale assumes that
+The objection that Anarchism cannot coordinate at scale assumes that
 coordination requires command. The actual record shows otherwise. The
 collectivised industries of revolutionary Catalonia between 1936 and
 1939, run by worker committees without bosses, sustained production
@@ -157,7 +160,7 @@ is an open instruction set architecture released without licensing fees
 or usage restrictions, developed and improved by a globally distributed
 community of engineers, universities and hobbyist projects, now in
 production across applications from embedded systems to server-grade
-processors. It is anarchist epistemology applied to chip design:
+processors. It is Anarchist epistemology applied to chip design:
 decentralised contribution, no single authority controlling the
 knowledge, improvements returned to the commons. The OpenROAD project
 and other open-source electronic design automation tools are maturing as
@@ -185,14 +188,14 @@ The argument that because something has not yet happened it therefore
 cannot or will not happen is one with an unfortunate pedigree. It was
 made against the abolition of slavery, against the end of feudalism,
 against universal suffrage and against every revolution that did in fact
-occur, including the one in Russia in 1917. The fact that no anarchist
-society has yet built a chip fab proves only that no anarchist society
+occur, including the one in Russia in 1917. The fact that no Anarchist
+society has yet built a chip fab proves only that no Anarchist society
 has yet built a chip fab.
 
 ## Transforming an existing fab
 
 The most concrete way to address the question is to ask what would have
-to change for an existing chip fabrication plant to become an anarchist
+to change for an existing chip fabrication plant to become an Anarchist
 one. The change is not a single moment of takeover but a layered
 transformation, each layer reinforcing the others.
 
@@ -226,7 +229,7 @@ written down; the transition needs to actively transfer that knowledge
 into the collective through documentation, mentorship and a culture that
 treats expertise as something to be shared rather than hoarded.
 
-The production change is where the anarchist model diverges most sharply
+The production change is where the Anarchist model diverges most sharply
 from both capitalism and state planning. A capitalist fab produces
 whatever generates the highest margin, which is why leading-edge
 capacity flows to graphics processors for AI data centres and high-end
@@ -271,7 +274,7 @@ to leave their control). The model is nonetheless coherent, has
 historical analogues at smaller scales, and addresses the actual
 pathologies of the present system rather than merely moderating them.
 
-## What capitalism does that anarchism would not
+## What capitalism does that Anarchism would not
 
 A commons-oriented production model has no incentive to design chips to
 fail, no reason to lock users into upgrade cycles and no use for the
@@ -286,7 +289,7 @@ of distributed production. The exploitation that concentrates surplus
 upward through the supply chain is replaced by horizontal distribution
 among the people who actually do the work.
 
-The strongest version of the argument is not that an anarchist society
+The strongest version of the argument is not that an Anarchist society
 could produce chips just like capitalism does, only nicer. It is that
 the specific ways in which microchip production is broken under
 capitalism, exploitation, hoarding, planned obsolescence, geopolitical
@@ -301,7 +304,7 @@ technologies whose complexity rests on suffering that cannot be removed
 without losing the technology itself. If a particular chip cannot be
 made without children dying in cobalt mines, without communities
 poisoned by refining runoff, without workers ground down by repetitive
-injuries, then the anarchist answer is that the chip should not be made.
+injuries, then the Anarchist answer is that the chip should not be made.
 Technology is not neutral. As
 <a href="Uri_Gordon" class="wikilink" title="Uri Gordon">Uri Gordon</a>
 put it, the development of technology reflects the interests and needs
@@ -315,7 +318,7 @@ would produce a different set of technologies.
 
 This is not primitivism. The point is not to abandon complex production
 but to refuse to treat the products of capitalism as the only possible
-measure of what complex production can be. An anarchist society would
+measure of what complex production can be. An Anarchist society would
 invent. The Bonnot gang invented the getaway car.
 <a href="Nestor_Makhno" class="wikilink" title="Makhno">Makhno</a>
 mounted machine guns on peasant carts and outmanoeuvred armies. The
@@ -331,13 +334,13 @@ coordination is not the property of capitalism or the state; it is a
 property of human beings cooperating, and capitalism and the state are
 very often what gets in the way.
 
-The chip in the phone is not a refutation of anarchism. It is a test
-that anarchism has the resources to meet, and a reminder that the ways
+The chip in the phone is not a refutation of Anarchism. It is a test
+that Anarchism has the resources to meet, and a reminder that the ways
 things are made now are not the only ways they can be made.
 
 ## External links
 
-- [An Anarchist FAQ: Do anarchists seek "small autonomous communities,
+- [An Anarchist FAQ: Do Anarchists seek "small autonomous communities,
   devoted to small scale
   production"?](https://www.anarchistfaq.org/afaq/sectionI.html#seci38)
 - [Peter Gelderloos, *Anarchy

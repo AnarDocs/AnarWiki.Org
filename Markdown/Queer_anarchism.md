@@ -1,6 +1,6 @@
 \<section begin="intro" /\>
 
-# Queer Anarchism
+## Overview
 
 **Queer anarchism** (also known as **anarcha-queer**) is a synthesis of
 anarchist political theory and queer liberation practice that views the
