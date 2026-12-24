@@ -3,6 +3,8 @@
 <figcaption>Fnblogocolor.gif</figcaption>
 </figure>
 
+## Overview
+
 **Food Not Bombs** (FNB) is an
 <a href="anarchist" class="wikilink" title="anarchist">anarchist</a>
 movement which serves free food often in public places in protest of
@@ -22,7 +24,7 @@ end hunger and has supported actions to stop the globalization of the
 economy, restrictions to the movements of people, end exploitation and
 the destruction of the earth.
 
-### First Principles
+## First Principles
 
 Food Not Bombs is an effort to feed anyone who is hungry. Each chapter
 collects surplus food that would otherwise go to waste from grocery
@@ -56,7 +58,7 @@ people. There are four tenets to the Food Not Bombs philosophy:
 Anyone who wants to cook may cook, and anyone who wants to eat may eat.
 Food Not Bombs strives to include everyone.
 
-### History
+## History
 
 The first group was formed in Cambridge, Massachusetts in 1980 by
 anti-nuclear activists.The San Francisco chapter has been arrested over
@@ -65,14 +67,22 @@ city's anti- homeless policies. A number of Food Not Bombs volunteers
 have been arrested on terrorism charges but there has never been a
 conviction.
 
-### See also
+## Branches
+
+A list of all branches can be found
+[here](https://foodnotbombs.net/info/locations/)
+
+## See also
 
 There are organizations with similar names that have formed with a
 structure similar to that of Food Not Bombs:
 
-- Homes Not Jails - A squatter organization.
-- Bikes Not Bombs
-- Food Not Lawns - A guerilla gardening group.
+- <a href="Homes_Not_Jails" class="wikilink" title="Homes Not Jails">Homes
+  Not Jails</a> - A squatter organization.
+- <a href="Bikes_Not_Bombs" class="wikilink" title="Bikes Not Bombs">Bikes
+  Not Bombs</a>
+- <a href="Food_Not_Lawns" class="wikilink" title="Food Not Lawns">Food
+  Not Lawns</a> - A guerilla gardening group.
 
 ### External links
 

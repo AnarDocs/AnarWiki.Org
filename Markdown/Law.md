@@ -4,10 +4,11 @@ Law, in the anarchist understanding, represents one of the primary
 instruments through which the state maintains hierarchical power and
 suppresses human
 <a href="Freedom" class="wikilink" title="freedom">freedom</a>. Rather
-than embodying \[\[Antisocial Introduction\|justice\] or protecting the
-vulnerable, statutory law functions as a codified system of control that
-preserves existing inequalities and legitimizes state violence against
-individuals and communities.
+than embodying <a href="Antisocial_Introduction" class="wikilink"
+title="justice">justice</a> or protecting the vulnerable, statutory law
+functions as a codified system of control that preserves existing
+inequalities and legitimizes state violence against individuals and
+communities.
 
 ## Origins
 

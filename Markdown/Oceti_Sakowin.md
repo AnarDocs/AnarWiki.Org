@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 The Oceti Sakowin (Seven Council Fires) is a confederation of Lakota
 Dakota and Nakota speaking peoples. Their traditional social structure

@@ -1,24 +1,28 @@
-# San Francisco Diggers
+## Overview
 
 In 1966, a group of writers, actors and theorists splintered out of a
 mime troupe and formed an anti-authoritarian collective named after the
 <a href="Diggers" class="wikilink" title="Diggers">Diggers</a> of the
 seventeenth-century English Revolution. With an emphasis on theatrical
-direct action, the San Francisco Diggers pioneered tactics such as
-radical puppetry and free stores. They printed the first issues of the
+<a href="direct_action" class="wikilink" title="direct action">direct
+action</a>, the San Francisco Diggers pioneered tactics such as radical
+puppetry and free stores. They printed the first issues of the
 <a href="Anarchy_and_the_Black_Panther_Party" class="wikilink"
 title="Black Panthers">Black Panthers</a>' newspaper, and their free
 grocery service inspired the Panthers' famous Free Breakfast for
 Children Program.[^1]
 
-The San Francisco Diggers took inspiration from the Dutch anarchist
-group Provos. Historian Andrew Cornell notes, "Like their Dutch
-contemporaries, the San Francisco Diggers believed rebellious youth,
-specifically those congregating in growing numbers on Haight Street,
-might serve as a revolutionary 'base'. And like the Situationists and
-the Provos, the Diggers devised interventions in daily life that would
-challenge cultural preoccupations with status and accumulation. Digger
-Peter Berg termed these interventions 'life-acting'."[^2]
+The San Francisco Diggers took inspiration from the Dutch Anarchist
+group <a href="Provos" class="wikilink" title="Provos">Provos</a>.
+Historian Andrew Cornell notes, "Like their Dutch contemporaries, the
+San Francisco Diggers believed rebellious youth, specifically those
+congregating in growing numbers on Haight Street, might serve as a
+revolutionary 'base'. And like the
+<a href="Situationist_International" class="wikilink"
+title="Situationists">Situationists</a> and the Provos, the Diggers
+devised interventions in daily life that would challenge cultural
+preoccupations with status and accumulation. Digger Peter Berg termed
+these interventions 'life-acting'."[^2]
 
 The S.F. Diggers opened a store called Trip Without a Ticket, where
 everything was free of charge. They served free food every afternoon at
@@ -61,7 +65,7 @@ Communities</a>
 
 [^4]: Cornell, *Unruly Equality*, 253.
 
-[^5]: Cornell, *Unruly Equality*, 253.
+[^5]:
 
 [^6]: <a href="Wikipedia:Diggers_(theater)" class="wikilink"
     title="&quot;Diggers (theater)&quot;, Wikipedia">"Diggers (theater)",

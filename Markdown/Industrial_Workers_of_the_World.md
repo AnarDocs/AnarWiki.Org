@@ -454,6 +454,11 @@ for many radicals. Some of their notable works on this include:
 - [Workplace
   Organising](https://theanarchistlibrary.org/library/industrial-workers-of-the-world-libcom-org-solidarity-federation-walthamstow-anarchist-group-wo)
 
+## Branches
+
+A list of all branches can be found
+[here](https://www.iww.org/directory-gmb/)
+
 ## Criticisms
 
 Within the IWW, William Z. Foster strongly criticized the union's

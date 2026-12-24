@@ -16,8 +16,9 @@ express purpose.
 
 ## Currently Existing Groups
 
-Please make sure to only put groups that are expressly public facing or
-defunct.
+- <a href="Anarchist_Black_Cross_Belarus" class="wikilink"
+  title="Anarchist Black Cross Belarus">Anarchist Black Cross Belarus</a>
+  – <https://abc-belarus.org/>
 
 ## See Also
 
