@@ -1,29 +1,37 @@
-**Eric Arthur Blair** (25 June 1903 – 21 January 1950), known by his pen
-name **George Orwell**, was an English novelist, essayist, journalist
-and critic. While never formally identifying as an anarchist, Orwell
-maintained close connections with anarchist movements throughout his
-life, fought alongside anarcho-syndicalists during the Spanish Civil
-War, and at times described himself as a "Tory anarchist." His work
-remains influential within anarchist circles, particularly his
-first-hand account of the anarchist revolution in Catalonia.
+**Eric Arthur Blair** (1903 – 1950), known by his pen name George
+Orwell, was an English novelist, essayist, journalist and critic. While
+never formally identifying as an Anarchist, Orwell maintained close
+connections with Anarchist movements throughout his life, fought
+alongside Anarcho-syndicalists during the
+<a href="Spanish_Civil_War" class="wikilink"
+title="Spanish Civil War">Spanish Civil War</a>, and at times described
+himself as a
+"<a href="Tory_Anarchism" class="wikilink" title="Tory Anarchist">Tory
+Anarchist</a>." His work remains influential within Anarchist circles,
+particularly his first-hand account of the Anarchist revolution in
+Catalonia.
 
 ## Early Political Development
 
 Born into what he described as a "lower-upper-middle class" family,
 Orwell's political awakening came through his experiences as an Imperial
-Police officer in Burma. His disgust with imperialism and his
-observations of colonial oppression led him to resign in 1928 and pursue
-writing. His early works exploring poverty in Paris and London revealed
-a writer concerned with exposing the realities of working-class life and
-the failures of capitalist society.
+<a href="Police" class="wikilink" title="Police">Police</a> officer in
+<a href="Burma" class="wikilink" title="Burma">Burma</a>. His disgust
+with <a href="imperialism" class="wikilink"
+title="imperialism">imperialism</a> and his observations of colonial
+oppression led him to resign in 1928 and pursue writing. His early works
+exploring poverty in Paris and London revealed a writer concerned with
+exposing the realities of working-class life and the failures of
+capitalist society.
 
 ## The Spanish Revolution
 
 Orwell's experiences in Spain during the Civil War proved
 transformative. Arriving in Barcelona in December 1936, he witnessed the
-anarcho-syndicalist revolution that had transformed the city. In his
-essential work *Homage to Catalonia*, he described the revolutionary
-atmosphere:
+Anarcho-syndicalist revolution that had transformed the city. In his
+essential work *<a href="Homage_to_Catalonia" class="wikilink"
+title="Homage to Catalonia">Homage to Catalonia</a>*, he described the
+revolutionary atmosphere:
 
 > Practically every building of any size had been seized by the workers
 > and was draped with red flags or with the red and black flag of the
@@ -35,34 +43,34 @@ atmosphere:
 
 Though he joined the POUM (Workers' Party of Marxist Unification)
 militia due to his Independent Labour Party connections, Orwell
-expressed clear sympathy for the anarchists. He wrote:
+expressed clear sympathy for the Anarchists. He wrote:
 
 > As far as my purely personal preferences went I would have liked to
 > join the Anarchists.[^2]
 
-He praised the anarchist militias as the most effective fighters among
+He praised the Anarchist militias as the most effective fighters among
 non-foreign troops in loyalist Spain.
 
 ### Revolutionary Society
 
-Orwell's description of the anarcho-syndicalist transformation of
+Orwell's description of the Anarcho-syndicalist transformation of
 Barcelona remains one of the most widely-read positive accounts of a
 working-class revolution. He observed that in the militia, there existed
 "a sort of microcosm of a classless society" where "no one was on the
 make" and there was "no privilege and no boot-licking."[^3]
 
-His writings on revolutionary Barcelona were later used by anarchist
+His writings on revolutionary Barcelona were later used by Anarchist
 publications, including Sam and Esther Dolgoff's *Views and Comments*,
-to illustrate what an anarchist society could look like in practice.[^4]
+to illustrate what an Anarchist society could look like in practice.[^4]
 
 ## The May Days and Political Awakening
 
 The May Days of 1937, when Communist forces and police attacked
-anarchist and POUM positions in Barcelona, proved a crucial turning
+Anarchist and POUM positions in Barcelona, proved a crucial turning
 point. Orwell witnessed firsthand the Communist betrayal of the
-revolution. Italian anarchist Camillo Berneri was murdered by Communists
+revolution. Italian Anarchist Camillo Berneri was murdered by Communists
 during this period. The subsequent suppression of the POUM and
-anarchists, and the lies told about these events in the Communist press,
+Anarchists, and the lies told about these events in the Communist press,
 profoundly affected Orwell's political outlook.
 
 He wrote that the subsequent "campaign of lies and distortion carried
@@ -73,28 +81,28 @@ socialism.[^5]
 ## Anarchist Connections
 
 Throughout his life, Orwell maintained close friendships with
-anarchists. After returning from Spain, he became involved with the
-anarchist movement in Britain, including:
+Anarchists. After returning from Spain, he became involved with the
+Anarchist movement in Britain, including:
 
 - Joining the International Anti-Fascist Solidarity Committee
   (Solidaridad Internacional Antifascista) in 1938, introduced to him by
   Emma Goldman[^6]
-- Supporting the anarchist magazine *Revolt*, which emphasized the
-  Spanish Civil War from an anarchist perspective
-- Writing for anarchist publications, including George Woodcock's
+- Supporting the Anarchist magazine *Revolt*, which emphasized the
+  Spanish Civil War from an Anarchist perspective
+- Writing for Anarchist publications, including George Woodcock's
   magazine *Now*, which published "How the Poor Die"
 - Contributing to Alex Comfort's *New Road*, which published four parts
   of his essay "Looking Back on the Spanish War"
 
-His friendship with anarchist writer George Woodcock was particularly
+His friendship with Anarchist writer George Woodcock was particularly
 significant. Woodcock later wrote the influential biography *The Crystal
-Spirit: A Study of George Orwell*, which remains an important anarchist
+Spirit: A Study of George Orwell*, which remains an important Anarchist
 perspective on Orwell's work and thought.
 
 ## "Tory Anarchist"
 
 During his *Adelphi* days, Orwell described himself as a
-"Tory-anarchist," a seemingly contradictory self-identification that
+"Tory-Anarchist," a seemingly contradictory self-identification that
 reflected his complex political position.[^7][^8] This orientation
 combined traditional English values with a fundamental opposition to
 authority and hierarchy.
@@ -102,14 +110,14 @@ authority and hierarchy.
 ## Core Anarchist Values
 
 Anarchist writer Raymond S. Solomon identified three core values that
-Orwell shared with anarchism:
+Orwell shared with Anarchism:
 
 **Mutual Aid:** In *Nineteen Eighty-Four*, Orwell wrote of the proles
 that they "were not loyal to an idea, party or country. They were loyal
 to one another." This emphasis on mutual aid and solidarity reflected
-anarchist principles.
+Anarchist principles.
 
-**Egalitarianism:** What attracted Orwell to the Spanish anarchist-POUM
+**Egalitarianism:** What attracted Orwell to the Spanish Anarchist-POUM
 society was equality. Before the revolution was betrayed in *Animal
 Farm*, one of the seven commandments was "All Animals Are Equal."
 
@@ -120,15 +128,15 @@ rebellions of Julia and Winston Smith against totalitarian control.[^9]
 
 ## Defence of Imprisoned Anarchists
 
-In 1945, Orwell demonstrated solidarity with imprisoned anarchists when
-editors of the anarchist newspaper *War Commentary* (later *Freedom*)
+In 1945, Orwell demonstrated solidarity with imprisoned Anarchists when
+editors of the Anarchist newspaper *War Commentary* (later *Freedom*)
 were arrested under emergency laws. Among those arrested were Orwell's
 friends Vernon Richards and Marie Louise Berneri. Despite disagreeing
 with their anti-war stance, Orwell actively supported their defence and
 worked to secure their release.
 
-As Raymond Solomon wrote: "Orwell could be critical of anarchists, but
-when the chips were down, he stood by the imprisoned anarchists standing
+As Raymond Solomon wrote: "Orwell could be critical of Anarchists, but
+when the chips were down, he stood by the imprisoned Anarchists standing
 trial for their anti-war activities."[^10]
 
 ## The Controversy: Orwell's List
@@ -142,7 +150,7 @@ anti-Soviet propaganda.
 
 The list has been used by some to brand Orwell a "reactionary snitch"
 and "counter-revolutionary."[^11] However, the context requires
-examination from an anarchist perspective.
+examination from an Anarchist perspective.
 
 ### Context and Justifications
 
@@ -167,7 +175,7 @@ Orwell had provided a list of closet Nazis.[^12]
 
 ### Anarchist Critiques
 
-From an anarchist perspective, however, the list remains problematic:
+From an Anarchist perspective, however, the list remains problematic:
 
 - It involved cooperation with state security apparatus
 - The IRD evolved into a "dirty tricks department" engaged in character
@@ -179,18 +187,18 @@ From an anarchist perspective, however, the list remains problematic:
 - It represented collaboration with the British state against fellow
   leftists
 
-Vernon Richards and other anarchist friends maintained their respect for
+Vernon Richards and other Anarchist friends maintained their respect for
 Orwell despite this controversy, suggesting the complexity of the man
 cannot be reduced to this single action.[^13]
 
 ## Legacy and Influence
 
-Despite the controversy over the list, Orwell's influence on anarchist
+Despite the controversy over the list, Orwell's influence on Anarchist
 thought remains significant:
 
 ### Literary Contributions
 
-His works continue to be widely read within anarchist circles:
+His works continue to be widely read within Anarchist circles:
 
 - *Homage to Catalonia* remains essential reading for understanding the
   Spanish Revolution
@@ -198,7 +206,7 @@ His works continue to be widely read within anarchist circles:
   betrayed, not a rejection of revolution itself
 - *Nineteen Eighty-Four* is read as a warning against all forms of
   totalitarianism, not just socialism
-- His essays on politics and language continue to influence anarchist
+- His essays on politics and language continue to influence Anarchist
   analysis
 
 ### Political Insights
@@ -207,7 +215,7 @@ Orwell wrote that every line of serious work since 1936 had been written
 "directly or indirectly against totalitarianism and for democratic
 socialism."[^14] His understanding that revolutions require the masses
 to "chuck out their leaders as soon as the latter have done their job"
-resonates with anarchist principles of direct democracy and opposition
+resonates with Anarchist principles of direct democracy and opposition
 to vanguardism.
 
 Vernon Richards observed that Orwell understood freedom and wrote about
@@ -225,23 +233,23 @@ it is the most important message of all."[^16]
 
 George Orwell was, as Raymond Solomon concluded, "as close to being an
 Anarchist as one could without actually being one."[^17] His objection
-to anarchism centred on the concern that a society run by public opinion
+to Anarchism centred on the concern that a society run by public opinion
 could be as tyrannical as one based on physical force. George Woodcock
-responded that anarchists were equally opposed to both forms of tyranny.
+responded that Anarchists were equally opposed to both forms of tyranny.
 
-Orwell's lack of familiarity with anarchist theory and history
-(particularly Russian anarchism) limited his understanding of anarchist
+Orwell's lack of familiarity with Anarchist theory and history
+(particularly Russian Anarchism) limited his understanding of Anarchist
 solutions to the problems he identified. Nevertheless, his commitment to
 equality, individual freedom, opposition to all forms of tyranny, and
-his witness to the anarchist revolution in Spain make him a significant,
-if complicated, figure in anarchist history.
+his witness to the Anarchist revolution in Spain make him a significant,
+if complicated, figure in Anarchist history.
 
-What matters most is not whether Orwell perfectly embodied anarchist
-principles, but that he fought alongside anarchists, witnessed their
+What matters most is not whether Orwell perfectly embodied Anarchist
+principles, but that he fought alongside Anarchists, witnessed their
 achievements, defended them when imprisoned, and left the world a
 powerful account of what a working-class revolution could achieve. As
 Solomon wrote: "What difference does it make that Orwell was not an
-anarchist? Orwell was close enough."[^18]
+Anarchist? Orwell was close enough."[^18]
 
 ## Bibliography
 
