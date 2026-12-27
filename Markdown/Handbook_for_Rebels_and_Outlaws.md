@@ -1,6 +1,8 @@
+## Overview
+
 **Handbook for Rebels and Outlaws: Resisting Tyrants, Hangmen, and
 Priests** is a book by
-<a href="anarchist" class="wikilink" title="anarchist">anarchist</a>
+<a href="Anarchist" class="wikilink" title="Anarchist">Anarchist</a>
 writer and historian Mark Mirabello. It is designed as a reference book
 “for the enemies of all orthodoxies and despotisms.”
 
@@ -8,7 +10,7 @@ A book about
 <a href="freedom" class="wikilink" title="freedom">freedom</a>, the
 *Handbook for Rebels and Outlaws* is for “intellectual swashbucklers,”
 defined as “men and women who are radicals in politics and infidels in
-religion.”
+<a href="religion" class="wikilink" title="religion">religion</a>.”
 
 ## Quotations from the Book
 
