@@ -13,6 +13,9 @@ pages are written as `.md` files under `Markdown/`. Some pages may be skipped
 if the converter cannot read their wikitext; the XML export remains the better
 source for restoring page content.
 
+The scripts that produce these files (export, Markdown conversion, and a weekly offline Kiwix `.zim` published
+under this repo's Releases) are in [`scripts/`](scripts/README.md) if you want to make your own copy.
+
 Older copies may also be present in the lowercase `backups/` and `pages/`
 directories. The current backup jobs use `XML/` and `Markdown/`.
 
