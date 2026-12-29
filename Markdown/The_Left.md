@@ -206,6 +206,8 @@ title="Category:Anarchism">Category:Anarchism</a>
 title="Category:Libertarian Socialism">Category:Libertarian
 Socialism</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Murray Bookchin, *The Left That Was: A Personal Reflection* (The
     Anarchist Library, 22 May 1991).

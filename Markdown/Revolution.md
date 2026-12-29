@@ -443,6 +443,8 @@ title="Category:Anarchist Concepts">Category:Anarchist Concepts</a>
 title="Category:Concepts">Category:Concepts</a>
 <a href="Category:Anarchism" class="wikilink"
 title="Category:Anarchism">Category:Anarchism</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Luigi Fabbri, "The Anarchist Concept of the Revolution", chapter
     from *Dittatura e Rivoluzione* (1921), translation by João Black and

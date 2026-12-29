@@ -439,6 +439,8 @@ title="Category:Direct Action">Category:Direct Action</a>
 title="Category:Anarchist Terminology">Category:Anarchist
 Terminology</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Marshall, Peter. *Demanding the Impossible: A History of
     Anarchism*. Harper Perennial, 2008.

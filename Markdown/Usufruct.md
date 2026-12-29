@@ -141,6 +141,8 @@ title="Category:Feature">Category:Feature</a>
 title="Category:Critiques of Capitalism">Category:Critiques of
 Capitalism</a> <a href="Category:Property" class="wikilink"
 title="Category:Property">Category:Property</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Investopedia Staff (2003-11-24). "Usufruct". *Investopedia*.
 

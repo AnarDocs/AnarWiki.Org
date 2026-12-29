@@ -250,6 +250,8 @@ title="Category:Anarchism">Category:Anarchism</a>
 title="Category:Libertarian Socialism">Category:Libertarian
 Socialism</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Shawn P. Wilbur, "Anarchy 101: Notes on Force and Authority",
     *anarchistnews.org*, 27 April 2025, reposting an essay from

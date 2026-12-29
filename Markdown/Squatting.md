@@ -189,6 +189,8 @@ title="Category:Squatting">Category:Squatting</a>
 title="Category:Property">Category:Property</a>
 <a href="Category:Concepts" class="wikilink"
 title="Category:Concepts">Category:Concepts</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Figure as supplied; source not yet identified — flagged for
     verification.

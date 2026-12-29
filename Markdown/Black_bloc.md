@@ -1,5 +1,4 @@
-<big>The
-"'''<a href="Black_bloc" class="wikilink" title="Black Bloc">Black Bloc</a>
+# The "<a href="Black_bloc" class="wikilink" title="Black Bloc">Black Bloc</a>"
 
 A **black bloc** is an affinity group of individuals, that come together
 during some sort of protest, demonstration, or event involving class

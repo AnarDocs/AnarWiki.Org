@@ -354,6 +354,8 @@ title="Category:State">Category:State</a>
 title="Category:Statism">Category:Statism</a>
 <a href="Category:State_Theory" class="wikilink"
 title="Category:State Theory">Category:State Theory</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Engels, Friedrich. *The Origin of the Family, Private Property and
     the State*. 1884.

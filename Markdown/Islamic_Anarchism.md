@@ -2,386 +2,537 @@
 
 # Islamic Anarchism
 
-**Islamic Anarchism** refers to anarchist thought and practice emerging
-from or engaging with Islamic tradition. While seemingly
-paradoxical—given that Islam means "submission" in Arabic—various
-currents throughout Islamic history have challenged centralized
-authority, advocated for statelessness, or developed egalitarian
-interpretations of Islamic law that reject hierarchical governance.[^1]
-\<section end="intro" /\>
+**Islamic anarchism** is
+<a href="Anarchism" class="wikilink" title="anarchist">anarchist</a>
+thought and practice that comes out of, or engages with, the Islamic
+tradition. The pairing can look odd, since *Islam* means 'submission' in
+Arabic. The submission in question is to God, however, and many Muslims
+have concluded from this that no human being has a right to rule
+another. At various points in Islamic history they have challenged
+central authority, argued for doing without a ruler, or read Islamic law
+in egalitarian ways.[^1]
+
+Not every anti-authoritarian current in Muslim history was anarchist.
+Many opposed a particular ruler, or capitalism, or clerical power, while
+accepting government of some kind. \<section end="intro" /\>
 
 ## Origins
 
-### Early Islamic Anarchism
+### Kharijites and the Najdiyya
 
-The earliest examples of anarchist tendencies within Islam emerged among
-the **Kharijites** (Khawarij), particularly the **Najdat** (Najdiyya)
-subsect. The Kharijites arose in the 7th century as opponents of both
-Sunni and Shia authority structures, challenging Caliph Ali's attempt at
-arbitration with Muawiyah. Declaring "Let God be the judge," they
-rejected human political authority in favor of direct divine
-judgment.[^2]
+The
+<a href="Kharijites" class="wikilink" title="Kharijites">Kharijites</a>
+(*Khawarij*) emerged in the 7th century, during the split that produced
+the Sunni and Shia traditions. The Shia held that
+<a href="Ali_ibn_Abi_Talib" class="wikilink"
+title="Ali ibn Abi Talib">Ali ibn Abi Talib</a> and his descendants were
+the Prophet's rightful successors. Sunni scholars held that the
+community could choose its leader from the Prophet's tribe, the Quraysh,
+and generally advised against rebellion while a ruler performed certain
+minimum duties. The Kharijites first backed Ali and then turned against
+him when he agreed to arbitration with Muawiyah. Declaring that
+judgement belonged to God alone, they held that any qualified Muslim
+could be imam and were far readier to rise against rulers.[^2]
 
-The Najdat Kharijites went further than other Kharijite groups by
-arguing that if no suitable imam (leader) existed within the community,
-the position could be dispensed with entirely.[^3] They maintained that
-an imam required unanimous community agreement to be legitimate, but
-since such perfect consensus was impossible—even the first caliph Abu
-Bakr had faced opposition—no true imamate had ever existed. Therefore,
-Muslims were not obligated to establish one.[^4]
+The **Najdat** (or Najdiyya), a Kharijite sect, went further. A
+legitimate imam needed the agreement of the whole community, and such
+agreement had never existed, since even the first caliph, Abu Bakr, had
+faced opposition. Muslims were therefore under no obligation to have an
+imam at all.[^3]
 
-Within Najdite thought, all believers possessed equal authority to
-interpret religious law through *ijtihad* (independent reasoning). They
-described believers as "like the teeth of a comb" or "like a hundred
-male camels without a single female riding camel among them"—emphasizing
-radical equality and rejecting any master apart from God.[^5] This
-constituted what scholar Patricia Crone termed a "do-it-yourself
-religion" characterized by both political and intellectual autonomy.[^6]
+The Najdat also held that all believers had equal authority to interpret
+religious law through *ijtihad* (independent reasoning). They described
+believers as 'like the teeth of a comb', with no master but God. Crone
+calls this a do-it-yourself religion, autonomous in both politics and
+learning.[^4]
 
-### Mu'tazilite Anarchists
+### Mu'tazilite anarchists
 
-A more sophisticated anarchist tradition emerged among ninth-century
-**Mu'tazilites** in Basra, Iraq. Several prominent Mu'tazilite
-theologians developed arguments against the necessity of the imamate,
-including:
+In 9th-century Basra, several <a href="Mu&#39;tazilism" class="wikilink"
+title="Mu&#39;tazilite">Mu'tazilite</a> theologians argued that the
+imamate was unnecessary:[^5]
 
-- **Al-Asamm** (d. 816-817) argued that since the Muslim community had
-  grown too large for genuine consensus, legitimate imamate was
-  impossible. He advocated for federation of semi-independent provincial
-  leaders or government by executive committee.[^7]
+- **Al-Asamm** (d. 816-817) held that the Muslim community had grown too
+  large for real consensus. He proposed a federation of semi-independent
+  provincial leaders, or government by committee.
 
 <!-- -->
 
-- **Al-Nazzam** (d. 835-845) famously declared that people would not
-  need an imam if they obeyed the law voluntarily, demonstrating that
-  the imamate was not rationally obligatory.[^8]
+- **Al-Nazzam** (d. 835-845) argued that people who obeyed the law
+  voluntarily would need no imam, so reason did not require one.
 
 <!-- -->
 
 - **Hisham al-Fuwati** (d. 840s) and his pupil **Abbad ibn
-  Sulayman** (d. 870s) argued the community could only elect an imam
-  when unanimous and righteous—conditions no longer possible. 'Abbad
-  categorically stated no imam could ever exist again.[^9]
+  Sulayman** (d. 870s) held that an imam could only be elected by a
+  community that was united and righteous. Abbad concluded that there
+  could never be another.
 
 <!-- -->
 
-- The **Mu'tazilite ascetics** (sufiyyat al-mu'tazila) argued that since
-  imams inevitably degenerated into tyrannical kings, and civil war to
-  depose them caused more harm than good, the best solution was not to
-  establish them in the first place.[^10]
+- The **Mu'tazilite ascetics** (*sufiyyat al-mu'tazila*) observed that
+  imams turned into tyrannical kings, and that civil war to remove them
+  did still more harm. It was better not to install them in the first
+  place.
 
-These thinkers desacralized the imamate by arguing it was not prescribed
-by religious law—not mentioned in the Quran, not clearly mandated by the
-Prophet, and therefore merely a human convention (*min mu'amalat
-al-nas*) that could be dispensed with.[^11]
+These thinkers stripped the imamate of its sacred status. It was not
+prescribed in the Quran or clearly commanded by the Prophet, so it was a
+human arrangement that people could abandon.[^6]
 
-## Historical Context
+By this time the <a href="Abbasid_Caliphate" class="wikilink"
+title="Abbasid Caliphate">Abbasid Caliphate</a> had turned the small
+community of early Medina into a vast centralised empire, and critics
+said the imamate had become kingship, which to them meant tyranny. Most
+Mu'tazilites and Kharijites favoured rebellion and Sunni scholars
+counselled submission. The anarchists offered a third course, with
+several alternatives to the caliph:[^7]
 
-### Medieval Islamic World
+- Temporary imams, chosen for a task such as defence or settling
+  disputes, whose authority ended with it
 
-By the 9th century, the Abbasid Caliphate had transformed from the
-simple community of early Medina into a vast centralized empire. The
-imamate had become, as critics said, kingship—meaning tyranny. Muslim
-political thinkers faced a dilemma between activist rebellion (advocated
-by most Mu'tazilites and Kharijites), quietist submission (advocated by
-Sunni scholars), or the anarchist alternative of rejecting centralized
-authority altogether.[^12]
+<!-- -->
 
-The anarchists proposed various alternatives to the caliphate:
+- Committees of trustworthy people to apply the law
 
-- **Temporary imams** elected for specific tasks (dispute resolution,
-  defense) who would lose authority once finished
-- **Executive committees** of trustworthy individuals to apply law and
-  dispense penalties
-- **Federation** of semi-independent provincial leaders
-- **Self-help** and voluntary cooperation among households, districts,
-  and tribes
-- **Devolution** to patriarchs and local community leaders[^13]
+<!-- -->
 
-A brief opportunity for practical implementation arose in 817 when
-government collapsed in Baghdad following civil war. The Mu'tazilite
-Sahl ibn Salama organized effective vigilante groups that maintained
-order through voluntary cooperation, demonstrating to anarchists that
-decentralized organization was viable.[^14]
+- A federation of provincial leaders
 
-### Sufi Antinomianism
+<!-- -->
 
-Mystical currents within Islam also manifested anarchist tendencies.
-Various **dervish groups** in the medieval period rejected religious and
-social norms, including the **Qalandariyya** and **Madariyya** who
-practiced voluntary poverty, nomadism, and systematic violation of
-Islamic law to demonstrate rejection of conventional authority.[^15]
-Scholar Ahmet Karamustafa characterized their practice as "individualist
-anarchism" and "active nihilism targeted directly at society."[^16]
+- Self-help and voluntary cooperation among households, districts and
+  tribes
 
-The 13th-century mystic **Ibn Arabi** exemplified Islamic mysticism's
-challenge to authority through personal revelation and the teaching that
-"if men knew themselves, they would know God"—bypassing clerical
-intermediation.[^17]
+<!-- -->
 
-## Modern Islamic Anarchism
+- Devolution to heads of families and local leaders
 
-### Early Modern Period
+In 817, government collapsed in Baghdad after civil war. The Mu'tazilite
+Sahl ibn Salama organised vigilante groups that kept order through
+voluntary cooperation, which suggested to the anarchists that
+decentralised organisation could work.[^8]
 
-Interaction between European anarchists and Muslim societies intensified
-in the late 19th and early 20th centuries. In Alexandria, Egypt, Italian
-anarchists organized a branch of the International Workers Association
-by 1876. In the early 1880s, **Errico Malatesta** and other Italian
-anarchists joined the Urabi uprising against British colonialism—perhaps
-the first time Muslims and anarchists fought a military campaign
-together.[^18]
+## Tendencies
 
-In 1901, anarchists co-founded the Université Populaire Libre in
-Alexandria, offering free courses on anarchist theory, arts, and
-practical skills in French, Italian, and Arabic. Though it attracted
-15,000 people in its first two years, indigenous Muslims were gradually
-marginalized.[^19]
+### Sufi antinomianism
 
-### Notable Figures
+Mystical currents also resisted authority. Medieval dervish groups such
+as the **Qalandariyya** and **Madariyya** embraced poverty and
+wandering, and deliberately broke religious law to reject conventional
+authority. The historian Ahmet Karamustafa has described this as a form
+of individualist anarchism aimed squarely at society.[^9]
 
-Several Western converts to Islam explicitly combined anarchist and
-Islamic identities:
+The 13th-century mystic
+<a href="Ibn_Arabi" class="wikilink" title="Ibn Arabi">Ibn Arabi</a>
+challenged outside authority by stressing personal revelation and the
+teaching that those who know themselves know God, which leaves little
+for a cleric to mediate.[^10]
+
+### Sheikh Bedrettin
+
+<a href="Sheikh_Bedrettin" class="wikilink"
+title="Sheikh Bedrettin">Sheikh Bedrettin</a> (1359-1420), a Sufi
+theologian and preacher, led a rebellion against the Ottoman Empire in
+1416. His teaching stressed direct action, consensus, equality, communal
+life and solidarity across faiths and nations. Some Ottoman scholars
+condemned his writings and others praised him. He is widely respected on
+the Turkish left, including among anarchists.[^11]
+
+The poet Nazim Hikmet celebrated him in *The Epic of Sheikh Bedreddin*,
+in which Bedrettin's companions hold all things in common 'except the
+lips of the beloved'. Hikmet was later jailed for inciting rebellion
+after military cadets were found reading his work. The musicians Cem
+Karaca and Zulfu Livaneli set parts of the poem to music.
+
+### Contact with European anarchism
+
+Italian anarchists in Alexandria had organised a branch of the
+International Workers' Association by 1876. In 1882
+<a href="Errico_Malatesta" class="wikilink"
+title="Errico Malatesta">Errico Malatesta</a> and other Italians went to
+Egypt to support the Urabi uprising against British intervention, an
+early attempt at joint armed struggle by anarchists and Muslims.[^12]
+
+In 1901 anarchists helped found the *Université Populaire Libre* in
+Alexandria, with free courses in French, Italian and Arabic on
+anarchism, the arts and practical skills. It drew 15,000 people in its
+first two years, but Egyptian Muslims were gradually pushed to the
+margins.[^13]
+
+### European converts
 
 **Ivan Aguéli** (1869-1917), born John Gustaf Agelii in Sweden,
-converted to Islam by 1897 after encountering anarchist philosopher
-Peter Kropotkin in 1891. Though he usually wrote about Islam and
-anarchism separately, he advocated syndicalism and declared "My
-fatherland is the universe" after shooting a matador in protest against
-animal abuse.[^20]
+encountered
+<a href="Peter_Kropotkin" class="wikilink" title="Peter Kropotkin">Peter
+Kropotkin</a> in 1891 and had become a Muslim by 1897. He usually wrote
+about Islam and anarchism separately, advocated syndicalism, and once
+shot a matador in protest at cruelty to animals.[^14]
 
-**Isabelle Eberhardt** (1877-1904), born in Geneva to a Russian
-anarchist family, converted to Islam around 1896-97, took the male name
-Si Mahmoud Saadi, and lived nomadically in Algeria. In her 1900 article
-"Age of the Void," she articulated an anarcho-primitivist critique:
-"Civilization, that great fraud of our times, has promised man that by
-complicating his existence it would multiply his pleasures... The
-superfluous has become a necessity and luxuries are indispensable."[^21]
+<a href="Isabelle_Eberhardt" class="wikilink"
+title="Isabelle Eberhardt">Isabelle Eberhardt</a> (1877-1904), born in
+Geneva to a Russian family with anarchist ties, converted around
+1896-97, took the male name Si Mahmoud Saadi and lived a nomadic life in
+Algeria. Her 1900 article 'Age of the Void' attacked modern civilisation
+for multiplying false needs and turning luxuries into necessities.[^15]
 
-**Gustave-Henri Jossot** (1866-1951), French cartoonist who contributed
-to anarchist magazine *L'Assiette au Beurre*, converted to Islam in
-1913, taking the name Abdul Karim. He cited "simplicity, no priests, no
-dogmas and almost no ceremonies" as reasons for conversion and became a
-disciple of Sufi Sheikh Ahmed al-Alawi. He described Islam as "the most
-rational of all religions."[^22]
+**Gustave-Henri Jossot** (1866-1951), a French cartoonist for the
+anarchist magazine *L'Assiette au Beurre*, converted in 1913, taking the
+name Abdul Karim, and became a disciple of the Sufi Sheikh Ahmad
+al-Alawi. He was drawn by what he called 'simplicity, no priests, no
+dogmas and almost no ceremonies'.[^16]
 
-**Leda Rafanelli** (1880-1971), Italian anarchist who converted to Islam
-during her time in Alexandria, Egypt, took the Arabic name Djali
-(meaning "of myself"). She combined anarchist activism with Islamic
-faith throughout her life, though she kept her religious practice
-largely private. She published the novel *L'oasi* (1929) denouncing
-colonialism.[^23]
+**Leda Rafanelli** (1880-1971), an Italian anarchist, converted while
+living in Alexandria and took the name Djali. She combined activism and
+faith all her life, keeping her religious practice largely private. Her
+novel *L'oasi* (1929) denounced colonialism.[^17]
 
-### Contemporary Developments
+### Twentieth-century influences
 
-Modern Islamic anarchism has taken various forms:
+<a href="Ali_Shariati" class="wikilink" title="Ali Shariati">Ali
+Shariati</a> (1933-1977) was not an anarchist, but he presented Islam as
+a revolutionary religion on the side of the poor, and held that only a
+classless society truly reflects *tawhid*, the oneness of God. His ideas
+were a major influence on the Iranian Revolution. The Shah's regime
+imprisoned him, and he left Iran in 1977. He died in Southampton weeks
+later. The coroner recorded a heart attack, though many of his
+supporters blamed SAVAK, the Shah's secret police.[^18][^19]
 
-**Ali Shariati** (1933-1977), though not explicitly anarchist, developed
-revolutionary Islamic theology arguing that the only true reflection of
-*Tawhid* (unity of God) is a classless society. He influenced the
-Iranian Revolution before being imprisoned, forced into exile, and
-assassinated.[^24][^25]
+**Khan Abdul Ghaffar Khan** (1890-1988), a Pashtun leader and devout
+Muslim, organised
+<a href="Nonviolence" class="wikilink" title="nonviolent">nonviolent</a>
+resistance to British rule and was a close associate of Gandhi.[^20] He
+did not identify as an anarchist, but his pacifism has been compared
+with the <a href="Anarcho-pacifism" class="wikilink"
+title="anarcho-pacifism">anarcho-pacifism</a> of
+<a href="Leo_Tolstoy" class="wikilink" title="Leo Tolstoy">Leo
+Tolstoy</a> and the ideas of
+<a href="Henry_David_Thoreau" class="wikilink"
+title="Henry David Thoreau">Henry David Thoreau</a>.
 
-**Peter Lamborn Wilson** (b. 1945), writing as **Hakim Bey**, combined
-Sufism with anarchist theory in works like *T.A.Z.: The Temporary
-Autonomous Zone* (1991). He drew on Islamic heretical traditions and
-pirate enclaves to theorize spaces of temporary liberation from state
-power.[^26]
+<a href="Muammar_Gaddafi" class="wikilink"
+title="Muammar Gaddafi">Muammar Gaddafi</a>'s *The Green Book* describes
+a system of popular committees that some readers have likened to
+<a href="Anarcho-syndicalism" class="wikilink"
+title="anarcho-syndicalism">anarcho-syndicalism</a>. In practice Gaddafi
+ruled Libya as a dictator, and anarchists have no reason to claim him.
 
-**Abdennur Prado** (Spain) authored *El Islam como Anarquismo Místico*
-(Islam as Mystical Anarchism), arguing the Prophet's original community
-exemplified anarchist organization.[^27]
+### Contemporary Islamic anarchism
 
-**Mohamed Jean Veneuse** (Canada) wrote *Anarca-Islam*, developing
-"Anarchic-Ijtihad" based on Islamic concepts like *ijma* (consensus),
-*shura* (consultation), and *maslaha* (public interest) to describe
-democratic, egalitarian currents within Islam. He also interpreted the
-ban on *riba* (usury) as anti-capitalist.[^28]
+<a href="Peter_Lamborn_Wilson" class="wikilink"
+title="Peter Lamborn Wilson">Peter Lamborn Wilson</a> (1945-2022),
+writing as
+<a href="Hakim_Bey" class="wikilink" title="Hakim Bey">Hakim Bey</a>,
+combined Sufism with anarchism. He wrote on Muslim heresies, pirate
+enclaves and antinomianism, and is best known for *T.A.Z.: The Temporary
+Autonomous Zone* (1991), on spaces of temporary freedom from state
+power.[^21] His writings in support of pederasty have been strongly
+condemned by other anarchists.[^22]
 
-In 2003, the **Asociación Islámica-Libertaria Internacional** (AILI)
-formed in Spain as an anarcho-syndicalist Muslim organization.[^29]
+In 2003 the *Asociación Islámica-Libertaria Internacional* formed in
+Spain as an anarcho-syndicalist Muslim organisation.[^23] The Spanish
+writer **Abdennur Prado** has argued in *El Islam como Anarquismo
+Místico* that the Prophet's original community was organised along
+anarchist lines.[^24]
 
-The 2011 Arab Spring saw anarchist methods employed in Tahrir Square,
-Egypt, though participants pursued liberal rather than anarchist goals.
-Sociologist Mohammed Bamyeh noted: "the revolutionary style is
-anarchist, in the sense that it requires little organization,
-leadership, or even coordination... relies on spontaneity, minimal
-planning, local initiative, and individual will."[^30]
+On 20 June 2005
+<a href="Yakoub_Islam" class="wikilink" title="Yakoub Islam">Yakoub
+Islam</a>, a British convert who had first met anarchism through the
+punk band <a href="Crass" class="wikilink" title="Crass">Crass</a>,
+published an online *Muslim Anarchist Charter*. It affirmed belief in
+God, the prophethood of Muhammad and the human soul, and argued that a
+Muslim's spiritual path could be followed by refusing to compromise with
+institutional power, whether religious, legal, corporate or political.
+It called for a society where spiritual growth is 'uninhibited by
+tyranny, poverty and ignorance'.[^25] Yakoub preferred 'Muslim
+anarchist' to 'Islamic anarchism', since there is no single Islam and no
+single anarchism, and saw the charter as the start of a discussion.
 
-## Theoretical Foundations
+**Mohamed Abdou**, also writing as Mohamed Jean Veneuse, developed
+*Anarca-Islam* in a 2009 thesis and later in *Islam and Anarchism:
+Relationships and Resonances* (2022). He builds an 'anarchic *ijtihad*'
+from concepts such as consensus, consultation and public interest, and
+reads the ban on usury as anti-capitalist.[^26][^27]
 
-### Islamic Justifications
+The American novelist <a href="Michael_Muhammad_Knight" class="wikilink"
+title="Michael Muhammad Knight">Michael Muhammad Knight</a> brought
+anarchism and Islam together in popular culture. His novel *The
+Taqwacores* (2003) imagined a Muslim
+<a href="punk" class="wikilink" title="punk">punk</a> scene, joining
+*taqwa* (piety, or consciousness of God) with hardcore. Real bands
+followed, including The Kominas, Vote Hezbollah and Secret Trial Five,
+many of whose members reject traditionalist readings of Islam.[^28]
 
-Islamic anarchists draw on several Islamic principles:
+The occupation of Tahrir Square during the 2011 Arab Spring used
+recognisably anarchist methods, although most participants had liberal
+aims. The sociologist Mohammed Bamyeh described the style of the revolt
+as anarchist because it relied on spontaneity, local initiative and very
+little leadership.[^29]
 
-- **Tawhid** (Unity of God) - Interpreted to mean God alone deserves
-  sovereignty, making human rulership illegitimate
+## Theoretical foundations
 
-The Quranic concept of Tawhid implicitly and explicitly means that the
-deification of any other besides God—be it through pledging allegiance
-to an authority figure or that of any nation-state, a flag, the worship
-of one's tribal allegiances, or even the longing for prestige and
-wealth—is forbidden and referred to as shirk (polytheism). This is the
-strongest argument: if only God has sovereignty, then human hierarchies
-and state authority are inherently illegitimate usurpations of divine
-authority.
+### Principles
 
-- **Ijma** (Consensus) - Democratic decision-making in the community
-- **Shura** (Consultation) - Participatory deliberation
-- **Ijtihad** (Independent reasoning) - Individual interpretation of
-  religious law
-- **Maslaha** (Public interest) - Welfare-based legal reasoning
-- **Anti-riba** (Opposition to usury/interest) - Economic justice[^31]
+Islamic anarchists draw on several principles:[^30]
 
-#### Key Quranic Verses
+- ***Tawhid*** (the oneness of God): sovereignty belongs to God alone
 
-Key Quranic verses cited include:
+<!-- -->
 
-"There shall be no compulsion in religion" (Quran 2:256)[^32]
+- ***Ijma*** (consensus): decisions made by the community
 
-"If you were to obey a human being like yourselves, then verily you
-indeed would be losers" (Quran 23:34)[^33]
+<!-- -->
 
-#### Property Belongs to God
+- ***Shura*** (consultation): shared deliberation
 
-Verse 10 of Surah Yunus states "whatever is in the heavens and whatever
-is in the earth belongs to Allah," which Islamic anarchists interpret as
-meaning true ownership belongs only to God, and humans are merely
-trustees. This resonates with anarchism's critique of private property.
+<!-- -->
 
-#### The Direct Relationship with God
+- ***Ijtihad*** (independent reasoning): each believer's right to
+  interpret
 
-Islamic anarchists argue that the fundamental principle of Islam, which
-emphasizes the direct relationship between God and the servant, has
-established a remarkable connection with anarchist tendencies, and the
-questioning of the legitimacy of clergy and rejection of intermediaries
-prepared the ground for a stance opposing authority MDPI. This mirrors
-the Protestant "priesthood of all believers" concept - no human
-intermediaries needed.
+<!-- -->
 
-### Anarchist Critiques of Islam
+- ***Maslaha*** (public interest): law judged by the welfare it serves
 
-Western anarchists have historically critiqued aspects of Islamic
-societies, particularly regarding:
+<!-- -->
 
-- Perceived coercion of women through dress codes and legal restrictions
-- Criminalization and persecution of homosexuality
-- Treatment of apostates and non-Muslims
-- Implementation of Sharia law with corporal punishment
-- The concept of Jihad as religious warfare[^34]
+- Opposition to ***riba*** (usury): economic justice
 
-However, liberal Muslims and Islamic anarchists respond that many of
-these issues reflect regional customs, authoritarian state practice, or
-orthodox interpretations rather than essential Islamic principles. They
-emphasize Islam's emphasis on self-realization through *ijtihad* and
-argue for complete gender equality, acceptance of diverse sexualities,
-and rejection of Sharia as state law.[^35]
+*Tawhid* carries most of the weight. To give anyone or anything the
+devotion owed to God is *shirk* (associating partners with God). On this
+reading, pledging oneself to a ruler, a nation, a flag or a tribe, or
+chasing wealth and status, can all fall under it. If only God is
+sovereign, then states and human hierarchies are usurpations.
+
+### Property
+
+The Quran states that whatever is in the heavens and on earth belongs to
+God (10:55). Islamic anarchists take this to mean that people are only
+trustees of what they hold, which sits well with the anarchist critique
+of <a href="private_property" class="wikilink"
+title="private property">private property</a>.
+
+### Direct relationship with God
+
+Islam places the believer in a direct relationship with God. Islamic
+anarchists argue that this undermines the authority of clergy and other
+intermediaries, much as the Protestant 'priesthood of all believers'
+did.
+
+### Quranic verses
+
+Verses cited include:
+
+> There shall be no compulsion in religion. (2:256)[^31]
+
+> If you were to obey a human being like yourselves, then verily you
+> indeed would be losers. (23:34)[^32]
+
+The second verse needs care. In the Quran these words are spoken by
+unbelieving notables urging their people to reject a prophet, so reading
+it as a general case against obedience is open to challenge.
 
 ## Characteristics
 
-Islamic anarchism differs from Western anarchism in several respects:
+The medieval anarchists differed from modern European ones in important
+ways:[^33]
 
-- It emerged from concerns about political legitimacy rather than from
-  ideas about natural freedom or the state of nature
-- It focused on desacralizing state authority while maintaining
-  religious law as society's foundation
-- It generally did not advocate social or economic revolution beyond
-  political decentralization
-- It accepted hierarchy in family and local structures while rejecting
-  centralized state power
-- It emphasized moral duty and cooperation rather than individual
-  liberty alone[^36]
+- Their starting point was the legitimacy of rulers, with no theory of
+  natural freedom or a state of nature
 
-Unlike Western anarchism's typical combination of anti-statism with
-economic egalitarianism and social reorganization, Islamic anarchism
-primarily addressed questions of political authority and religious
-interpretation, accepting existing social structures while seeking to
-remove tyrannical central government.[^37]
+<!-- -->
 
-## Decline and Legacy
+- They removed the sacred status of the state while keeping religious
+  law as the foundation of society
 
-Both Mu'tazilite and Najdite anarchism disappeared by the 10th century.
-The Abbasid Caliphate fragmented into semi-independent provinces, but
-under military rulers who became "miniature versions of the caliph the
-tyrant." By the 12th century, Islamic political thought had thoroughly
-accepted monarchy, with texts declaring kings must ensure subjects "do
-not take out the ring of slavery from their ears."[^38]
+<!-- -->
 
-Patricia Crone notes: "Of people contemplating life without monarchs on
-a permanent basis in the Islamic world I do not know a single
-unambiguous example after the Mu'tazilite and Najdite anarchists had
-disappeared."[^39]
+- They sought political decentralisation, with no programme of social or
+  economic revolution
 
-The late 20th and early 21st centuries saw renewed interest in Islamic
-anarchism, particularly following the failures of both nationalist and
-Islamist political projects in the Muslim world. Contemporary Islamic
-anarchists draw inspiration from historical examples while developing
-new syntheses appropriate to modern contexts.
+<!-- -->
+
+- They accepted hierarchy in families and local communities
+
+<!-- -->
+
+- They stressed moral duty and cooperation more than individual liberty
+
+Modern Islamic anarchists have gone much further, joining opposition to
+the state with opposition to capitalism and patriarchy.
+
+## Decline and legacy
+
+Both Najdite and Mu'tazilite anarchism had disappeared by the 10th
+century. The Abbasid Caliphate broke into provinces, but these fell to
+military rulers who reproduced the tyranny of the caliph on a smaller
+scale. By the 12th century, Islamic political thought had thoroughly
+accepted monarchy. Crone found no clear example in the Islamic world,
+after these two groups, of anyone who contemplated doing without
+monarchs for good.[^34]
+
+Interest revived in the late 20th and early 21st centuries, particularly
+as nationalist and Islamist projects disappointed. Today's Islamic
+anarchists draw on the historical examples while building new syntheses.
 
 ## Criticism
 
-Some scholars question whether attempts to combine Islam and anarchism
-are coherent. The apparent contradiction between Islam's emphasis on
-submission to divine law and anarchism's rejection of authority has led
-critics to suggest Islamic anarchists compartmentalize their beliefs
-rather than successfully integrating them.[^40]
+Some argue that submission to divine law cannot be reconciled with
+anarchism's rejection of authority, and that Islamic anarchists keep the
+two beliefs in separate compartments without really joining them.[^35]
 
-Others note that historical Islamic "anarchists" often excluded
-outsiders from their egalitarian vision—the Najdiyya regarded all
-non-Najdites as infidels who could be enslaved or killed, limiting their
-anarchism to a tiny in-group.[^41]
+The egalitarianism of the Najdat stopped at the edge of their own sect.
+They regarded other Muslims as unbelievers who could be enslaved or
+killed.[^36]
 
-Some contemporary anarchists, such as Murray Bookchin, have criticized
-mystical and religious forms of anarchism as promoting irrationalism and
-lifestyle politics rather than genuine social transformation.[^42]
+Anarchists outside the tradition have criticised aspects of Muslim
+societies, including restrictions on women, persecution of gay people,
+the treatment of apostates and non-Muslims, corporal punishment under
+*sharia*, and religious war. Islamic anarchists and liberal Muslims
+reply that much of this comes from regional custom, authoritarian states
+or orthodox interpretation. Many argue through *ijtihad* for gender
+equality, acceptance of diverse sexualities and the rejection of
+*sharia* as state law.[^37]
 
-## See Also
+<a href="Murray_Bookchin" class="wikilink"
+title="Murray Bookchin">Murray Bookchin</a> attacked mystical and
+religious forms of anarchism as irrationalism and lifestyle politics
+that distract from social change.[^38]
 
-- <a href="Anarchism_and_Religion" class="wikilink"
-  title="Anarchism and Religion">Anarchism and Religion</a>
-- <a href="Christian_Anarchism" class="wikilink"
-  title="Christian Anarchism">Christian Anarchism</a>
-- <a href="Liberation_Theology" class="wikilink"
-  title="Liberation Theology">Liberation Theology</a>
+## See also
+
+- <a href="Anarchism_and_religion" class="wikilink"
+  title="Anarchism and religion">Anarchism and religion</a>
+
+<!-- -->
+
+- <a href="Christian_anarchism" class="wikilink"
+  title="Christian anarchism">Christian anarchism</a>
+
+<!-- -->
+
+- <a href="Jewish_anarchism" class="wikilink"
+  title="Jewish anarchism">Jewish anarchism</a>
+
+<!-- -->
+
+- <a href="Buddhist_anarchism" class="wikilink"
+  title="Buddhist anarchism">Buddhist anarchism</a>
+
+<!-- -->
+
+- <a href="Liberation_theology" class="wikilink"
+  title="Liberation theology">Liberation theology</a>
+
+<!-- -->
+
 - <a href="Kharijites" class="wikilink" title="Kharijites">Kharijites</a>
+
+<!-- -->
+
 - <a href="Mu&#39;tazilism" class="wikilink"
   title="Mu&#39;tazilism">Mu'tazilism</a>
+
+<!-- -->
+
 - <a href="Sufism" class="wikilink" title="Sufism">Sufism</a>
+
+<!-- -->
+
+- <a href="Anarchism_in_Africa" class="wikilink"
+  title="Anarchism in Africa">Anarchism in Africa</a>
+
+<!-- -->
+
+- <a href="Anarchism_in_Turkey" class="wikilink"
+  title="Anarchism in Turkey">Anarchism in Turkey</a>
+
+## External links
+
+- [*Anarca-Islam*](http://theanarchistlibrary.org/HTML/Mohamed_Jean_Veneuse__Anarca-Islam.html)
+  by Mohamed Jean Veneuse
+
+<!-- -->
+
+- ['The Anti-Caliph: Ibn 'Arabi, Inner Wisdom, and the Heretic
+  Tradition'](http://hermetic.com/bey/anticaliph.html) by Peter Lamborn
+  Wilson
+
+<!-- -->
+
+- ['Jihad
+  Revisited'](http://www.16beavergroup.org/mtarchive/archives/001033.php)
+  by Hakim Bey
+
+<!-- -->
+
+- ['Toward an Anti-Authoritarian Islam / Natural
+  Islam'](http://news.infoshop.org/article.php?story=04/12/22/5321600)
+  by Salim
+
+<!-- -->
+
+- [Articles on Islam and
+  anarchism](http://www.anarkismo.net/newswire.php?story_id=977) at
+  Anarkismo
+
+<!-- -->
+
+- [*The Muslim Anarchist
+  Charter*](http://www.steampunkshariah.info/manarchist.htm)
+  (alternative address)
+
+<!-- -->
+
+- [Ghaffar Khan
+  Society](http://ghaffarkhan.blogspot.com/2010/10/this-troubled-land-brief-political.html)
+
+## Further reading
+
+- Patricia Crone, *God's Rule: Six Centuries of Medieval Islamic
+  Political Thought* (2004)
+
+<!-- -->
+
+- Anthony T. Fiscella, chapter in *Religious Anarchism: New
+  Perspectives* (2009)
+
+<!-- -->
+
+- Ilham Khuri-Makdisi, *The Eastern Mediterranean and the Making of
+  Global Radicalism, 1860-1914* (2010)
+
+<!-- -->
+
+- Abdennur Prado, *El Islam como Anarquismo Místico* (2010)
 
 ## References
 
 <references/>
 
-## Further Reading
-
-- Patricia Crone, *God's Rule: Six Centuries of Medieval Islamic
-  Political Thought* (2004)
-- Mohamed Jean Veneuse, *Anarca-Islam* (2009)
-- Abdennur Prado, *El Islam como Anarquismo Místico* (2010)
-- Mohamed Abdou, *Islam and Anarchism: Relationships and Resonances*
-- Anthony T. Fiscella, Chapter in *Religious Anarchism: New
-  Perspectives* (2009)
-- Ilham Khuri-Makdisi, *The Eastern Mediterranean and the Making of
-  Global Radicalism, 1860-1914* (2010)
+*Parts of this article were imported from the English Anarchopedia
+(archive dump of 2 July 2014). Original authors are listed in that
+archive's edit history.*
 
 <a href="Category:Anarchist_Concepts" class="wikilink"
 title="Category:Anarchist Concepts">Category:Anarchist Concepts</a>
-<a href="Category:Islamic_Political_Thought" class="wikilink"
-title="Category:Islamic Political Thought">Category:Islamic Political
-Thought</a> <a href="Category:Religious_Anarchism" class="wikilink"
-title="Category:Religious Anarchism">Category:Religious Anarchism</a>
 <a href="Category:Anarchism" class="wikilink"
 title="Category:Anarchism">Category:Anarchism</a>
-<a href="Category:Islam" class="wikilink"
+<a href="Category:Religious_Anarchism" class="wikilink"
+title="Category:Religious Anarchism">Category:Religious Anarchism</a>
+<a href="Category:Islamic_Political_Thought" class="wikilink"
+title="Category:Islamic Political Thought">Category:Islamic Political
+Thought</a> <a href="Category:Islam" class="wikilink"
 title="Category:Islam">Category:Islam</a>
+<a href="Category:Anarchopedia" class="wikilink"
+title="Category:Anarchopedia">Category:Anarchopedia</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
 <a href="Category:Feature" class="wikilink"
 title="Category:Feature">Category:Feature</a>
 
-[^1]: Anthony T. Fiscella, "Varieties of Islamic Anarchism: A Brief
-    Introduction" (2012)
+[^1]:
 
-[^2]: Patricia Crone, "Ninth-Century Muslim Anarchists" (2000)
+[^2]:
 
 [^3]:
 
@@ -399,7 +550,8 @@ title="Category:Feature">Category:Feature</a>
 
 [^10]:
 
-[^11]:
+[^11]: [Anarchist News, node
+    5141](http://anarchistnews.org/?q=node/5141)
 
 [^12]:
 
@@ -421,20 +573,23 @@ title="Category:Feature">Category:Feature</a>
 
 [^21]:
 
-[^22]: Federico Battistutta, "Islam and anarchy: A paradox to know"
-    (2011)
+[^22]:
 
 [^23]:
 
 [^24]:
 
-[^25]:
+[^25]: [Yakoub Islam, *Muslim Anarchist
+    Charter*](http://www.bayyinat.org.uk/manarchist.htm)
 
 [^26]:
 
 [^27]:
 
-[^28]:
+[^28]: Maag, Christopher (22 December 2008). ['Young Muslims Build a
+    Subculture on an Underground
+    Book'](http://www.nytimes.com/2008/12/23/us/23muslim.html). *The New
+    York Times*.
 
 [^29]:
 
@@ -444,8 +599,7 @@ title="Category:Feature">Category:Feature</a>
 
 [^32]:
 
-[^33]: Erik van Luxzenburg, "Muslim Anarchism: Policrateia in the
-    Islamic World" (2010)
+[^33]:
 
 [^34]:
 
@@ -456,11 +610,3 @@ title="Category:Feature">Category:Feature</a>
 [^37]:
 
 [^38]:
-
-[^39]:
-
-[^40]:
-
-[^41]:
-
-[^42]:

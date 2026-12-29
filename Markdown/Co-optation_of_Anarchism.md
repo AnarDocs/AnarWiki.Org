@@ -297,7 +297,8 @@ title="Category:AnarWiki">Category:AnarWiki</a>
 title="Category:Propertarianism">Category:Propertarianism</a>
 <a href="Category:Critiques_of_Capitalism" class="wikilink"
 title="Category:Critiques of Capitalism">Category:Critiques of
-Capitalism</a>
+Capitalism</a> <a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Marshall, Peter. *Demanding the Impossible: A History of
     Anarchism*. London: Fontana Press, 1993.

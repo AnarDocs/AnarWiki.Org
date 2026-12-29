@@ -218,6 +218,8 @@ Economics</a> <a href="Category:Anarchist_Economics" class="wikilink"
 title="Category:Anarchist Economics">Category:Anarchist Economics</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: The Economics of Freedom: An anarcho-syndicalist alternative to
     capitalism, Solidarity Federation, 2003.

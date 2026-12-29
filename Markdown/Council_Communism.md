@@ -301,6 +301,8 @@ title="Category:Ideologies">Category:Ideologies</a>
 title="Category:Anarchism">Category:Anarchism</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Marcel van der Linden, "On Council Communism," *Historical
     Materialism*, vol. 12, no. 4 (2004), pp. 27–50.

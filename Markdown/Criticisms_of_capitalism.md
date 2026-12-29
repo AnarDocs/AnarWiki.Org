@@ -671,10 +671,6 @@ is <a href="socialism" class="wikilink" title="socialism">socialism</a>
 for the rich—\[free\] markets for the poor and state protection for the
 rich."[^51]
 
-## See Also
-
-- <a href="Capitalism" class="wikilink" title="Capitalism">Capitalism</a>
-
 ## External links
 
 - [A Reconsideration of the Theory of Entrepreneurship: a participatory
@@ -698,17 +694,56 @@ rich."[^51]
   Capitalism?](http://www.cato.org/pubs/policy_report/cpr-20n1-1.html)
   by Robert Nozick
 
-## Notes
+## See Also
 
-<references />
+- <a href="Capitalist_Dictatorships" class="wikilink"
+  title="Capitalist Dictatorships">Capitalist Dictatorships</a>
+- <a href="Propertarianism" class="wikilink"
+  title="Propertarianism">Propertarianism</a>
+- <a href="Oligarchy" class="wikilink" title="Oligarchy">Oligarchy</a>
+- <a href="Objectivism" class="wikilink"
+  title="Objectivism">Objectivism</a>
+- <a href="Neoliberalism" class="wikilink"
+  title="Neoliberalism">Neoliberalism</a>
+- <a href="Madeira" class="wikilink" title="Madeira">Madeira</a>
+- <a href="Surplus_Value" class="wikilink" title="Surplus Value">Surplus
+  Value</a>
+- <a href="Wage_Labour" class="wikilink" title="Wage Labour">Wage
+  Labour</a>
+- <a href="Private_Property" class="wikilink"
+  title="Private Property">Private Property</a>
+- <a href="Enclosure" class="wikilink" title="Enclosure">Enclosure</a>
+- <a href="Colonialism" class="wikilink"
+  title="Colonialism">Colonialism</a>
+- <a href="Socialism" class="wikilink" title="Socialism">Socialism</a>
+- <a href="Anarchism" class="wikilink" title="Anarchism">Anarchism</a>
+- <a href="Mutual_Aid" class="wikilink" title="Mutual Aid">Mutual Aid</a>
+
+## References
+
+<references/>
+
+## Notes
 
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
 
-<a href="Category:Anti-capitalism" class="wikilink"
-title="Category:Anti-capitalism">Category:Anti-capitalism</a>
+<a href="Category:AnarWiki" class="wikilink"
+title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Ideologies" class="wikilink"
+title="Category:Ideologies">Category:Ideologies</a>
+<a href="Category:Concepts" class="wikilink"
+title="Category:Concepts">Category:Concepts</a>
+<a href="Category:Economics" class="wikilink"
+title="Category:Economics">Category:Economics</a>
 <a href="Category:Capitalism" class="wikilink"
 title="Category:Capitalism">Category:Capitalism</a>
+<a href="Category:Propertarianism" class="wikilink"
+title="Category:Propertarianism">Category:Propertarianism</a>
+<a href="Category:Critiques_of_Capitalism" class="wikilink"
+title="Category:Critiques of Capitalism">Category:Critiques of
+Capitalism</a> <a href="Category:Anti-capitalism" class="wikilink"
+title="Category:Anti-capitalism">Category:Anti-capitalism</a>
 <a href="Category:Anarchopedia" class="wikilink"
 title="Category:Anarchopedia">Category:Anarchopedia</a>
 

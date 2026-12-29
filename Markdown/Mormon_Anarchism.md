@@ -172,10 +172,16 @@ quote has appeared as recently as 2017 in LDS publications.
 
 ## External links
 
+- [Mormon Worker Wordpress
+  site](https://themormonworkerdotnet.wordpress.com/)
 - [The Mormon Worker official website](http://www.themormonworker.org)
 - [The Anarchist Library - Mormon anarchist
   texts](https://theanarchistlibrary.org/category/topic/mormonism)
 - [LDS Anarchy blog](https://ldsanarchy.wordpress.com)
+- [Collection of Mormon anarchist
+  texts](https://github.com/cristoper/mormon_anarchism)
+- [Mormon Worker Facebook
+  group](https://www.facebook.com/groups/themormonworker/)
 
 ## References
 

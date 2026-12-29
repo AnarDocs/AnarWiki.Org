@@ -484,7 +484,8 @@ title="Category:Ideologies">Category:Ideologies</a>
 title="Category:Anarchism">Category:Anarchism</a>
 <a href="Category:Libertarian_Socialism" class="wikilink"
 title="Category:Libertarian Socialism">Category:Libertarian
-Socialism</a>
+Socialism</a> <a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Morland, David (2004). "Anti-capitalism and poststructuralist
     anarchism" in *Changing Anarchism: Anarchist Theory and Practice in

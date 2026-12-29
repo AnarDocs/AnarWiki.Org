@@ -222,6 +222,8 @@ title="Category:Community Justice">Category:Community Justice</a>
 title="Category:Justice">Category:Justice</a>
 <a href="Category:FAQ" class="wikilink"
 title="Category:FAQ">Category:FAQ</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Carlin, George. "You have no rights"
     <https://www.youtube.com/watch?v=m9-R8T1SuG4>

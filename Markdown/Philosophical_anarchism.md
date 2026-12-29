@@ -98,7 +98,12 @@ title="Henry David Thoreau">Henry David Thoreau</a> asserted
 > have.[^10]
 
 Thomas Jefferson is also sometimes seen as a philosophical
-Anarchist[^11], who said
+Anarchist[^11], who said:
+
+> "I am convinced that those societies (as the Indians) which live
+> without government enjoy in their general mass an infinitely greater
+> degree of happiness than those who live under the European
+> governments."[^12]
 
 According to philosophical Anarchist John Simmons:
 
@@ -108,16 +113,16 @@ According to philosophical Anarchist John Simmons:
 > stance with respect to the state, the philosophical Anarchist
 > maintains, should be one of careful consideration and thoughtful
 > weighing of all the reasons that bear on action in a particular set of
-> circumstances.[^12]
+> circumstances.[^13]
 
 Philosophical Anarchists may not wish to disrupt a particular state, but
 they do not necessarily think anyone has an obligation to obey the
 state. According to philosophical Anarchist Robert Paul Wolff, there can
 be no such thing as a government which "has a right to command and whose
-subjects have a binding obligation to obey."[^13]
+subjects have a binding obligation to obey."[^14]
 
 <a href="Ghandi" class="wikilink" title="Mahatma Gandhi">Mahatma
-Gandhi</a> also identified himself as a philosophical Anarchist.[^14]
+Gandhi</a> also identified himself as a philosophical Anarchist.[^15]
 
 ## See Also
 
@@ -175,10 +180,12 @@ title="Category:Missing References">Category:Missing References</a>
 [^11]: Adler, Mortimer Jerome. The Great Ideas. Open Court Publishing
     2000. p. 378
 
-[^12]: Cited in Wetman, Cristopher Heath. Is There a Duty to Obey the
+[^12]: 1787 letter to Edward Carrington.
+
+[^13]: Cited in Wetman, Cristopher Heath. Is There a Duty to Obey the
     Law? Cambridge University Press. 2005. pp. 24-25.
 
-[^13]: Cited in Wolff's "Defence of Philosophical Anarchism" by Rex
+[^14]: Cited in Wolff's "Defence of Philosophical Anarchism" by Rex
     Martin. *Philosophical Quarterly*, Vol 24 No 95, April 1974, p. 141
 
-[^14]: <http://www.mkgandhi.org/articles/snow.htm>
+[^15]: <http://www.mkgandhi.org/articles/snow.htm>

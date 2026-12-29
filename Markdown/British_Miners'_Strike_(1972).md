@@ -100,5 +100,3 @@ title="Category:Europe">Category:Europe</a>
 title="Category:UK">Category:UK</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>

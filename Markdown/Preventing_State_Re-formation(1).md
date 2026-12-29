@@ -479,6 +479,8 @@ title="Category:State">Category:State</a>
 title="Category:Statism">Category:Statism</a>
 <a href="Category:State_Theory" class="wikilink"
 title="Category:State Theory">Category:State Theory</a>
+<a href="Category:FAQ" class="wikilink"
+title="Category:FAQ">Category:FAQ</a>
 
 [^1]: Clastres, Pierre. *Society Against the State*. 1974.
 

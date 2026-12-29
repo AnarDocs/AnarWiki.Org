@@ -773,3 +773,5 @@ title="Category:Anarchism">Category:Anarchism</a>
 title="Category:Libertarian Socialism">Category:Libertarian
 Socialism</a> <a href="Category:Anarcho-Communism" class="wikilink"
 title="Category:Anarcho-Communism">Category:Anarcho-Communism</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>

@@ -522,7 +522,8 @@ title="Category:Critique">Category:Critique</a>
 title="Category:AnarWiki">Category:AnarWiki</a>
 <a href="Category:Critiques_of_Capitalism" class="wikilink"
 title="Category:Critiques of Capitalism">Category:Critiques of
-Capitalism</a>
+Capitalism</a> <a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Based on EPA reports, NHTSA data, ASCE Infrastructure Report Card,
     and IMF fossil fuel subsidy reports

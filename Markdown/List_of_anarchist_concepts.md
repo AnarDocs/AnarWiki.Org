@@ -22,15 +22,16 @@ should play a role in anarchism.)
 - <a href="Anti-statism" class="wikilink"
   title="Anti-statism">Anti-statism</a>
 - <a href="Autonomism" class="wikilink" title="Autonomism">Autonomism</a>
-- Class war
-- Collective
+- <a href="Class" class="wikilink" title="Class war">Class war</a>
+- <a href="Collective" class="wikilink" title="Collective">Collective</a>
 - <a href="Consensus_decision-making" class="wikilink"
   title="Consensus decision-making">Consensus decision-making</a>
 - <a href="Cooperation" class="wikilink"
   title="Cooperation">Cooperation</a>
 - Counter culture
 - Deep Ecology
-- Decentralisation
+- <a href="Decentralisation" class="wikilink"
+  title="Decentralisation">Decentralisation</a>
 - <a href="Direct_action" class="wikilink" title="Direct action">Direct
   action</a>
 - <a href="Direct_democracy" class="wikilink"
@@ -38,8 +39,9 @@ should play a role in anarchism.)
 - <a href="Dual_power" class="wikilink" title="Dual power">Dual power</a>
 - <a href="Especifismo" class="wikilink"
   title="Especifismo">Especifismo</a>
-- Freedom
-- Freedom of association
+- <a href="Freedom" class="wikilink" title="Freedom">Freedom</a>
+- <a href="Voluntary_association" class="wikilink"
+  title="Freedom of association">Freedom of association</a>
 - <a href="Gift_economy" class="wikilink" title="Gift economy">Gift
   economy</a>
 - <a href="General_strike" class="wikilink" title="General strike">General
@@ -49,7 +51,7 @@ should play a role in anarchism.)
 - invisible dictatorship
 - <a href="Liberation_theology" class="wikilink"
   title="Liberation theology">Liberation theology</a>
-- Liberty
+- <a href="Liberty" class="wikilink" title="Liberty">Liberty</a>
 - Local currency
 
 </td>
@@ -58,21 +60,25 @@ should play a role in anarchism.)
 
 - Media democracy
 - Monopoly on violence
-- Mutual aid
-- Nonviolent resistance
+- <a href="Mutual_Aid" class="wikilink" title="Mutual aid">Mutual aid</a>
+- <a href="Nonviolence" class="wikilink"
+  title="Nonviolent resistance">Nonviolent resistance</a>
 - <a href="Parecon" class="wikilink" title="Parecon">Parecon</a>
 - <a href="Propaganda_of_the_deed" class="wikilink"
   title="Propaganda of the deed">Propaganda of the deed</a>
-- Post-scarcity
+- <a href="Post-scarcity" class="wikilink"
+  title="Post-scarcity">Post-scarcity</a>
 - Pratical anarchy
 - Precarity
 - <a href="Revolution" class="wikilink" title="Revolution">Revolution</a>
 - Sarvodaya
-- Self-defense
+- <a href="Community_Defense" class="wikilink"
+  title="Self-defense">Self-defense</a>
 - <a href="Self-management" class="wikilink"
   title="Self-management">Self-management</a>
-- Social Ecology
-- Solidarity
+- <a href="Social_Ecology" class="wikilink" title="Social Ecology">Social
+  Ecology</a>
+- <a href="Solidarity" class="wikilink" title="Solidarity">Solidarity</a>
 - Sovereignty of the individual
 - Spokescouncil
 - Swadeshi
@@ -82,10 +88,13 @@ should play a role in anarchism.)
 - Tax resistance
 - <a href="Temporary_Autonomous_Zone" class="wikilink"
   title="Temporary Autonomous Zone">Temporary Autonomous Zone</a>
-- Voluntary association
+- <a href="Voluntary_association" class="wikilink"
+  title="Voluntary association">Voluntary association</a>
 - Vulgar libertarianism
-- Wage slavery
-- Working class
+- <a href="Wage_slavery" class="wikilink" title="Wage slavery">Wage
+  slavery</a>
+- <a href="Working_class" class="wikilink" title="Working class">Working
+  class</a>
 
 </td>
 
@@ -110,9 +119,12 @@ the anarchist milieu:
   title="Anarcha-feminism">Anarcha-feminism</a>
 - <a href="Anti-authoritarianism" class="wikilink"
   title="Anti-authoritarianism">Anti-authoritarianism</a>
-- Anti-capitalism
-- Anti-electoralism
-- Anti-fascism
+- <a href="Anti-capitalism" class="wikilink"
+  title="Anti-capitalism">Anti-capitalism</a>
+- <a href="Representative_Democracy" class="wikilink"
+  title="Anti-electoralism">Anti-electoralism</a>
+- <a href="Anti-Fascism" class="wikilink"
+  title="Anti-fascism">Anti-fascism</a>
 - Anti-globalism
 - Anti-militarism
 - <a href="Anti-statism" class="wikilink"
@@ -126,19 +138,22 @@ the anarchist milieu:
   title="Celtic Anarchism">Celtic Anarchism</a>
 - <a href="Christian_Anarchism" class="wikilink"
   title="Christian Anarchism">Christian Anarchism</a>
-- Collectivism
+- <a href="Collectivism" class="wikilink"
+  title="Collectivism">Collectivism</a>
 - Ecofeminism
 - Ethical egoism
-- Federalism
+- <a href="Federalism" class="wikilink" title="Federalism">Federalism</a>
 - Freeganism
 
 </td>
 
 <td valign=top>
 
-- Horizontalism
-- Illegalism
-- Individualism
+- <a href="Horizontalism" class="wikilink"
+  title="Horizontalism">Horizontalism</a>
+- <a href="Illegalism" class="wikilink" title="Illegalism">Illegalism</a>
+- <a href="Individualism" class="wikilink"
+  title="Individualism">Individualism</a>
 - Insurrectionism
 - <a href="Jewish_Anarchism" class="wikilink"
   title="Jewish Anarchism">Jewish Anarchism</a>
@@ -151,7 +166,8 @@ the anarchist milieu:
 - Neo-luddism
 - <a href="Post-left_anarchy" class="wikilink"
   title="Post-left anarchism">Post-left anarchism</a>
-- Radical feminism
+- <a href="Anarcha-Feminism" class="wikilink"
+  title="Radical feminism">Radical feminism</a>
 - <a href="Situationism" class="wikilink"
   title="Situationism">Situationism</a>
 - <a href="Syndicalism" class="wikilink"
@@ -179,3 +195,5 @@ Original authors are listed in that archive's edit history.*
 title="Category:Anarchism lists">Category:Anarchism lists</a>
 <a href="Category:Anarchopedia" class="wikilink"
 title="Category:Anarchopedia">Category:Anarchopedia</a>
+<a href="Category:Concepts" class="wikilink"
+title="Category:Concepts">Category:Concepts</a>

@@ -184,6 +184,8 @@ Socialism</a> <a href="Category:Housing" class="wikilink"
 title="Category:Housing">Category:Housing</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: V. Ambrose, [Landlordism, The Devil to
     Kill](https://libcom.org/article/landlordism-devil-kill),

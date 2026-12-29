@@ -329,6 +329,8 @@ title="Category:Community Justice">Category:Community Justice</a>
 title="Category:Justice">Category:Justice</a>
 <a href="Category:Gender" class="wikilink"
 title="Category:Gender">Category:Gender</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Bono, Martha. "Historicizing Sexual Violence Against Native
     American Women: Colonization, Intracommunal Shifts, and Creative

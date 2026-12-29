@@ -229,6 +229,8 @@ title="Category:Labour">Category:Labour</a>
 title="Category:Sex Workers">Category:Sex Workers</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Emma Goldman, *Traffic in Women*, 1910.
 

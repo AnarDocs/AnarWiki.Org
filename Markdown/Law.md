@@ -629,6 +629,8 @@ title="Category:Community Justice">Category:Community Justice</a>
 title="Category:Justice">Category:Justice</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Borovoy, Alexei. "Anarchism and Law"
 

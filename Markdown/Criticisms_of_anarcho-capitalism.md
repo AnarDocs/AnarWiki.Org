@@ -462,9 +462,45 @@ assures market discipline and price stability because it tends to
 require relatively hard currencies such as gold instead of fiat
 currency.
 
+## See Also
+
+- <a href="Propertarianism" class="wikilink"
+  title="Propertarianism">Propertarianism</a>
+- <a href="Self-Ownership" class="wikilink"
+  title="Self-Ownership">Self-Ownership</a>
+- <a href="Non-Agression_Principle" class="wikilink"
+  title="Non-Agression Principle">Non-Agression Principle</a>
+- <a href="Libertarian_Socialism" class="wikilink"
+  title="Libertarian socialism">Libertarian socialism</a>
+- <a href="Anti-capitalism" class="wikilink"
+  title="Anti-capitalism">Anti-capitalism</a>
+- <a href="Critique_of_work" class="wikilink"
+  title="Critique of work">Critique of work</a>
+- <a href="Property_is_theft" class="wikilink"
+  title="Property is theft">Property is theft</a>
+- <a href="Individualist_anarchism" class="wikilink"
+  title="Individualist anarchism">Individualist anarchism</a>
+- <a href="Capitalist_Dictatorships" class="wikilink"
+  title="Capitalist Dictatorships">Capitalist Dictatorships</a>
+- <a href="Contradictions_of_Capitalism" class="wikilink"
+  title="Contradictions of Capitalism">Contradictions of Capitalism</a>
+- <a href="Commodification" class="wikilink"
+  title="Commodification">Commodification</a>
+- <a href="Externalities" class="wikilink"
+  title="Externalities">Externalities</a>
+- <a href="Objectivism" class="wikilink"
+  title="Objectivism">Objectivism</a>
+- <a href="Oligarchy" class="wikilink" title="Oligarchy">Oligarchy</a>
+- <a href="Wage_Slavery" class="wikilink" title="Wage Slavery">Wage
+  Slavery</a>
+- <a href="Co-optation_of_Anarchism" class="wikilink"
+  title="Co-optation of Anarchism">Co-optation of Anarchism</a>
+- <a href="Anarchist_Property_Concepts" class="wikilink"
+  title="Anarchist Property Concepts">Anarchist Property Concepts</a>
+
 ## References
 
-<references />
+<references/>
 
 ## External links
 
@@ -477,7 +513,34 @@ currency.
 *Imported from the English Anarchopedia (archive dump of 2 July 2014).
 Original authors are listed in that archive's edit history.*
 
-<a href="Category:Anarchopedia" class="wikilink"
+<a href="Category:Anti-anarchism" class="wikilink"
+title="Category:Anti-anarchism">Category:Anti-anarchism</a>
+<a href="Category:Classical_liberalism" class="wikilink"
+title="Category:Classical liberalism">Category:Classical liberalism</a>
+<a href="Category:Economic_liberalism" class="wikilink"
+title="Category:Economic liberalism">Category:Economic liberalism</a>
+<a href="Category:Ideologies_of_capitalism" class="wikilink"
+title="Category:Ideologies of capitalism">Category:Ideologies of
+capitalism</a> <a href="Category:Right-wing_politics" class="wikilink"
+title="Category:Right-wing politics">Category:Right-wing politics</a>
+<a href="Category:Propertarianism" class="wikilink"
+title="Category:Propertarianism">Category:Propertarianism</a>
+<a href="Category:Property" class="wikilink"
+title="Category:Property">Category:Property</a>
+<a href="Category:Concepts" class="wikilink"
+title="Category:Concepts">Category:Concepts</a>
+<a href="Category:Capitalism" class="wikilink"
+title="Category:Capitalism">Category:Capitalism</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
+<a href="Category:Controversial_Concepts" class="wikilink"
+title="Category:Controversial Concepts">Category:Controversial
+Concepts</a> <a href="Category:Critiques_of_Capitalism" class="wikilink"
+title="Category:Critiques of Capitalism">Category:Critiques of
+Capitalism</a>
+<a href="Category:Authoritarian_Ideologies" class="wikilink"
+title="Category:Authoritarian Ideologies">Category:Authoritarian
+Ideologies</a> <a href="Category:Anarchopedia" class="wikilink"
 title="Category:Anarchopedia">Category:Anarchopedia</a>
 
 [^1]: quoted by James J. Martin. Men Against the State, p. 223

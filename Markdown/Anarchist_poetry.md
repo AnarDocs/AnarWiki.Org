@@ -30,3 +30,5 @@ Original authors are listed in that archive's edit history.*
 title="Category:Anarchism">Category:Anarchism</a>
 <a href="Category:Anarchopedia" class="wikilink"
 title="Category:Anarchopedia">Category:Anarchopedia</a>
+<a href="Category:Poets" class="wikilink"
+title="Category:Poets">Category:Poets</a>

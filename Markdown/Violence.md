@@ -325,6 +325,8 @@ title="Category:Anarchism">Category:Anarchism</a>
 title="Category:Libertarian Socialism">Category:Libertarian
 Socialism</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: <https://theanarchistlibrary.org/library/lee-cicuta-intimate-authoritarianism-the-ideology-of-abuse#toc1>
 

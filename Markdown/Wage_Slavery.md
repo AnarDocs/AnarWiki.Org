@@ -373,7 +373,8 @@ title="Category:Criticism and Refusal of Work">Category:Criticism and
 Refusal of Work</a>
 <a href="Category:Libertarian_Socialism" class="wikilink"
 title="Category:Libertarian Socialism">Category:Libertarian
-Socialism</a>
+Socialism</a> <a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Merriam-Webster Dictionary
 

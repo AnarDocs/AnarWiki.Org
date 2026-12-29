@@ -311,6 +311,8 @@ title="Category:Social Movements">Category:Social Movements</a>
 title="Category:Revolutionary Strategies">Category:Revolutionary
 Strategies</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:FAQ" class="wikilink"
+title="Category:FAQ">Category:FAQ</a>
 
 [^1]: US Census Bureau historical data on television ownership; see also
     Pew Research Center historical media surveys.

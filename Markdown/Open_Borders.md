@@ -322,3 +322,5 @@ Socialism</a> <a href="Category:Migration" class="wikilink"
 title="Category:Migration">Category:Migration</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>

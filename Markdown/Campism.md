@@ -363,6 +363,8 @@ title="Category:Marxist-Leninism">Category:Marxist-Leninism</a>
 title="Category:Controversial Concepts">Category:Controversial
 Concepts</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Leila Al-Shami, "The 'anti-imperialism' of idiots",
     leilashami.wordpress.com, 14 April 2018,

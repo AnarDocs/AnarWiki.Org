@@ -254,6 +254,8 @@ Socialism</a> <a href="Category:Organizational_Theory" class="wikilink"
 title="Category:Organizational Theory">Category:Organizational
 Theory</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Daniel al-Rashid, "What do anarchists mean by 'federalism'?"
     (2020)

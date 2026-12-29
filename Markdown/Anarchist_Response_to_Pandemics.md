@@ -504,6 +504,8 @@ title="Category:Pandemic Response">Category:Pandemic Response</a>
 title="Category:Equal Freedom">Category:Equal Freedom</a>
 <a href="Category:Healthcare" class="wikilink"
 title="Category:Healthcare">Category:Healthcare</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Kaiser Health News reporting on Gates Foundation and Oxford
     vaccine, 2020

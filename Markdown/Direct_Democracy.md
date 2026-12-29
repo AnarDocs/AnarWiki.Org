@@ -351,6 +351,8 @@ title="Category:Anarchism">Category:Anarchism</a>
 title="Category:Direct Action">Category:Direct Action</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Eckhart, Wolfgang. The First Socialist Schism: Bakunin vs. Marx in
     the International Working Men's Association. PM Press, 2016.

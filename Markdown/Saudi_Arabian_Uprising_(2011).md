@@ -69,6 +69,3 @@ limited reforms are huge wins.
 <a href="Wikipedia" class="wikilink" title="Wikipedia">Wikipedia</a> -
 [2011-12 Saudi Arabian
 protests](https://en.wikipedia.org/wiki/2011–12_Saudi_Arabian_protests)
-
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>

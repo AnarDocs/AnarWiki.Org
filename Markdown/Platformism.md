@@ -251,6 +251,8 @@ title="Category:Anarchism">Category:Anarchism</a>
 title="Category:Libertarian Socialism">Category:Libertarian
 Socialism</a> <a href="Category:Anarcho-communism" class="wikilink"
 title="Category:Anarcho-communism">Category:Anarcho-communism</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Darch, Colin (2020). *Nestor Makhno and Rural Anarchism in
     Ukraine, 1917-1921*. London: Pluto Press. p. 143; Graham, Robert

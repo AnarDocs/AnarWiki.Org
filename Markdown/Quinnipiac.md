@@ -155,8 +155,9 @@ dispossessing and converting Indians as a “Trail of Heartaches.”[^28]
 title="Category:USA">Category:USA</a>
 <a href="Category:North_America" class="wikilink"
 title="Category:North America">Category:North America</a>
-<a href="Category:Feature" class="wikilink"
-title="Category:Feature">Category:Feature</a>
+<a href="Category:Anti-Authoritarian_Communities" class="wikilink"
+title="Category:Anti-Authoritarian Communities">Category:Anti-Authoritarian
+Communities</a>
 
 [^1]: Iron Thunderhorse, “Setting the Record Straight,” 2007,
     <https://web-beta.archive.org/web/20160205190427/http://acqtc.org/Articles/SettingTheRecordStraight>.

@@ -218,6 +218,8 @@ title="Category:Slavery">Category:Slavery</a>
 title="Category:Libertarian Socialism">Category:Libertarian
 Socialism</a> <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: David Graeber and Jamie Stern-Weiner, [*Debt, Slavery and our Idea
     of

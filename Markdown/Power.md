@@ -299,6 +299,8 @@ title="Category:Concepts">Category:Concepts</a>
 title="Category:Anarchism">Category:Anarchism</a>
 <a href="Category:AnarWiki" class="wikilink"
 title="Category:AnarWiki">Category:AnarWiki</a>
+<a href="Category:Feature" class="wikilink"
+title="Category:Feature">Category:Feature</a>
 
 [^1]: Uri Gordon, *Anarchy Alive! Anti-authoritarian Politics from
     Practice to Theory* (London: Pluto Press, 2008), chapter on power in
