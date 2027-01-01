@@ -2,7 +2,7 @@
 
 **Lysander Spooner** (1808 - 1887) was an American
 <a href="individualist_anarchism" class="wikilink"
-title="individualist anarchist">individualist anarchist</a> political
+title="individualist Anarchist">individualist Anarchist</a> political
 activist and legal theorist of the 19th century.
 
 ## Life
@@ -18,7 +18,7 @@ title="Benjamin Tucker">Benjamin Tucker</a>
 
 Later known as an early
 <a href="individualist_anarchism" class="wikilink"
-title="individualist anarchist">individualist anarchist</a>, Spooner
+title="individualist Anarchist">individualist Anarchist</a>, Spooner
 advocated what he called Natural Law — or the Science of Justice —
 wherein acts of actual coercion against individuals were considered
 "illegal" but the so-called criminal acts that violated only man-made
@@ -76,19 +76,20 @@ the case is tried*, and which would allow juries to refuse to convict if
 they regard the law they are asked to convict under as illegitimate.
 
 Lysander Spooner died in 1887 at the age of 79. He had influenced a
-generation of abolitionists and anarchists, including
+generation of abolitionists and Anarchists, including
 <a href="Benjamin_Tucker" class="wikilink"
 title="Benjamin Tucker">Benjamin Tucker</a> who published Spooner's
 obituary in the journal Liberty.
 
 ## Lysander Spooner: right-Libertarian or libertarian socialist?
 
-Murray Rothbard and others on the libertarian right have argued that
-Lysander Spooner is another individualist anarchist whose ideas support
-anarcho-capitalism's claim to be part of the anarchist tradition. As
-will be shown below, however, this claim is untrue, since it is clear
-that Spooner was a left libertarian who was firmly opposed to
-capitalism.
+<a href="Murray_Rothbard" class="wikilink"
+title="Murray Rothbard">Murray Rothbard</a> and others on the
+libertarian right have argued that Lysander Spooner is another
+individualist Anarchist whose ideas support Anarcho-capitalism's claim
+to be part of the Anarchist tradition. As will be shown below, however,
+this claim is untrue, since it is clear that Spooner was a left
+libertarian who was firmly opposed to capitalism.
 
 That Spooner was against capitalism can be seen in his opposition to
 wage labour, which he wished to eliminate by turning capital over to
@@ -106,7 +107,7 @@ p. 148\]
 This preference for a system based on simple commodity production in
 which capitalists and wage slaves are replaced by self-employed and
 co-operating workers puts Spooner squarely in the <b>anti-capitalist</b>
-camp with other individualist anarchists, like Tucker. And, we may add,
+camp with other individualist Anarchists, like Tucker. And, we may add,
 the rough egalitarianism he expected to result from his system indicates
 the left-libertarian nature of his ideas, turning the present <i>"wheel
 of fortune"</i> into <i>"extended surface, varied somewhat by
@@ -194,13 +195,13 @@ Treason</b>.
 Spooner's support of "Natural Law" has also been taken as "evidence"
 that Spooner was a proto-right-libertarian (which ignores the fact that
 support for "Natural Law" is not limited to right libertarians). Of
-course, most anarchists do not find theories of "natural law," be they
+course, most Anarchists do not find theories of "natural law," be they
 those of right-Libertarians, fascists or whatever, to be particularly
 compelling. Certainly the ideas of "Natural Law" and "Natural Rights,"
 as existing independently of human beings in the sense of the ideal
-Platonic Forms, are difficult for anarchists to accept per se, because
+Platonic Forms, are difficult for Anarchists to accept per se, because
 such ideas are inherently authoritarian (as highlighted in section \<a
-href="secF7.html"\>F.7\</a\>). Most anarchists would agree with Tucker
+href="secF7.html"\>F.7\</a\>). Most Anarchists would agree with Tucker
 when he called such concepts <i>"religious."</i>
 
 Spooner, unfortunately, did subscribe to the cult of <i>"immutable and
@@ -254,8 +255,8 @@ As can be seen, Spooner's account of how "natural law" will be
 administered is radically different from, say, Murray Rothbard's, and
 indicates a strong egalitarian context foreign to right-libertarianism.
 
-As far as "anarcho"-capitalism goes, one wonders how Spooner would
-regard the "anarcho"-capitalist "protection firm," given his comment in
+As far as "Anarcho"-capitalism goes, one wonders how Spooner would
+regard the "Anarcho"-capitalist "protection firm," given his comment in
 <b>No Treason</b> that <i>"\[a\]ny number of scoundrels, having money
 enough to start with, can establish themselves as a 'government';
 because, with money, they can hire soldiers, and with soldiers extort
@@ -270,7 +271,7 @@ also in the highest degree desirable that they should agree upon some
 plan or system of judicial proceedings"</i> \[<b>Natural Law</b>\]
 
 At first glance, one may be tempted to interpret Spooner's justice
-organisations as a subscription to "anarcho"-capitalist style protection
+organisations as a subscription to "Anarcho"-capitalist style protection
 firms. A more careful reading suggests that Spooner's actual conception
 is more based on the concept of mutual aid, whereby people provide such
 services for themselves and for others rather than buying them on a
@@ -298,7 +299,7 @@ or abolish the institutions that facilitate large concentrations of
 wealth. As shown above, Spooner regarded wage labour under capitalism as
 one of these institutions, because without it <i>"large fortunes could
 rarely be made at all by one individual."</i> Hence for Spooner, as for
-social anarchists, to be anti-statist also necessitates being
+social Anarchists, to be anti-statist also necessitates being
 anti-capitalist.
 
 This can be clearly seen for his analysis of history, where he states:
@@ -342,7 +343,7 @@ yet compel them to sell their labour to the land-holding class -- their
 former owners -- for just what the latter might choose to give
 them."</i> \[<b>Ibid.</b>\]
 
-Here Spooner echoes the standard anarchist critique of capitalism. Note
+Here Spooner echoes the standard Anarchist critique of capitalism. Note
 that he is no longer talking about slavery but rather about economic
 relations between a wealth-holding class and a 'freed' class of
 workers/labourers/tenant farmers. Clearly he does <b>not</b> view this
@@ -377,7 +378,7 @@ even more precarious than when each had his own owner, who had an
 interest to preserve his life."</i> \[<b>Ibid.</b>\]
 
 This is an interesting comment. Spooner suggests that the liberated
-slave class were perhaps <b>better off as slaves.</b> Most anarchists
+slave class were perhaps <b>better off as slaves.</b> Most Anarchists
 would not go so far, although we would agree that employees are subject
 to the power of those who employ them and so are no long self-governing
 individuals -- in other words, that capitalist social relationships deny
@@ -441,15 +442,15 @@ left libertarians have long recognised (see \<a
 href="secCcon.html"\>section C\</a\>).
 
 In summary, as can be seen, there is a great deal of commonality between
-Spooner's ideas and those of social anarchists. Spooner perceives the
+Spooner's ideas and those of social Anarchists. Spooner perceives the
 same sources of exploitation and oppression inherent in monopolistic
 control of the means of production by a wealth-owning class as do social
-anarchists. His solutions may differ, but he observes exactly the same
+Anarchists. His solutions may differ, but he observes exactly the same
 problems. In other words, Spooner is a left libertarian, and his
-individualist anarchism is just as anti-capitalist as the ideas of, say,
+individualist Anarchism is just as anti-capitalist as the ideas of, say,
 Bakunin, Kropotkin or Chomsky.
 
-Spooner was no more a capitalist than Rothbard was an anarchist.
+Spooner was no more a capitalist than Rothbard was an Anarchist.
 
 ## References and external links
 

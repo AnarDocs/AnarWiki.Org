@@ -1,3 +1,5 @@
+## Overview
+
 **Dialectical materialism** is the philosophical framework developed
 within the Marxist tradition from the
 <a href="Dialectics" class="wikilink"
@@ -27,7 +29,7 @@ reasoning that avoid these problems are covered in
 > unproved and unprovable assertions, along with enough obvious truisms
 > to give it the air of plausibility. An argument about its
 > 'correctness' could likely go on forever without any successful
-> conclusion.' - P. Murtaugh, The End of Dialectical Materialism[^2]
+> conclusion.'[^2]
 
 ## Origins
 
@@ -50,7 +52,7 @@ In the postface to the second edition of Capital, Marx wrote:
 
 Marx argued that contradictions exist not in thought or consciousness,
 but in material phenomena, particularly in economic relations such as
-the conflict between capital and labour. He proposed that dialectical
+the conflict between capital and labor. He proposed that dialectical
 analysis could resolve these material contradictions through
 understanding how systems of
 <a href="social_organisation" class="wikilink"
@@ -171,12 +173,12 @@ is hierarchical. It is no different from the band-tribe-chiefdom-state
 model pioneered by the archeologist Elman Service, which refers to the
 hierarchical progression of society.'[^13]
 
-This hierarchical logic ranks societies, cultures, and modes of
-production on a linear scale from 'lower' to 'higher', from 'backward'
-to 'advanced'. Societies that don't industrialise are deemed primitive;
-communities that maintain horizontal relations are considered
-underdeveloped; people who reject wage labour and markets are dismissed
-as pre-capitalist remnants.
+This logic ranks societies, cultures, and modes of production on a
+linear scale from 'lower' to 'higher', from 'backward' to 'advanced'.
+Societies that don't industrialise are deemed primitive; communities
+that maintain horizontal relations are considered underdeveloped; people
+who reject wage labor and markets are dismissed as pre-capitalist
+remnants.
 
 The evolutionary framework 'reinforces uniformity' and 'inevitably
 discriminates societies that are not Eurocentric and that oppose systems
@@ -232,17 +234,19 @@ necessity (see
 His critique extended to the political use of dialectics by Marx and his
 followers, who claimed their understanding of dialectical laws gave them
 special insight into the correct path for revolutionary movements. This
-claim to special knowledge became, for Bakunin, a justification for the
-dictatorship of intellectuals over workers.
+claim to special knowledge was understood by Bakunin as a justification
+for the dictatorship of intellectuals over workers.
 
 ### Base, superstructure, and the state
 
 A structural feature of dialectical materialism, distinct from its
 determinism or its Eurocentrism, is what it treats as foundational. The
 method places economic relations - who owns the means of production, the
-relation between capital and labour - as the base, with the state, law,
-and ideology following from that base as superstructure. Bakunin's
-dispute with Marx in the <a href="First_International" class="wikilink"
+relation between capital and labor - as the base, with the state,
+<a href="law" class="wikilink" title="law">law</a>, and
+<a href="ideology" class="wikilink" title="ideology">ideology</a>
+following from that base as superstructure. Bakunin's dispute with Marx
+in the <a href="First_International" class="wikilink"
 title="First International">First International</a> is often remembered
 as a disagreement over tactics, but it was also a disagreement over this
 ordering. If the state is merely an expression of class relations rather
@@ -254,8 +258,8 @@ centralised command does not dissolve once its class content changes,
 because its hierarchy was never simply an effect of who it served.
 
 This ordering has consequences beyond the state. Where class
-contradiction is treated as principal, patriarchy, racial hierarchy, and
-the internal hierarchy of the revolutionary organisation itself are
+contradiction is treated as principal, patriarchy, racism, and the
+internal hierarchy of the revolutionary organisation itself are
 routinely bracketed as secondary questions, to be addressed once the
 primary contradiction is resolved. In practice, 'after' the revolution
 rarely arrives for these questions; the same organisations that defer
@@ -279,7 +283,7 @@ control.
 A related deferral applies to strategy itself. Dialectical materialism's
 insistence that some goal is 'not yet possible' under present material
 conditions has historically been used to postpone prefigurative,
-horizontal organising in favour of centralised discipline 'for now'.
+horizontal organising in favor of centralised discipline 'for now'.
 Anarchists reject this framing not because they misread material
 conditions but because they make a different material claim: that
 organisations reproduce whatever structure they are built with, so
@@ -304,13 +308,13 @@ economic analysis. It follows from a small number of premises built into
 the method itself, such that granting the premises makes the conclusion
 close to unavoidable.
 
-The first premise is that the state has no independent hierarchical
-logic - it is superstructure, an expression of whichever class controls
-the economic base. On this view, a capitalist state and a workers' state
-differ only in which class holds the controls, not in kind, in the same
-way a hammer has no class character of its own regardless of whose hand
-holds it. This is the premise Bakunin denied in his dispute with Marx in
-the <a href="First_International" class="wikilink"
+The first premise is that the state has no independent logic - it is
+superstructure, an expression of whichever class controls the economic
+base. On this view, a capitalist state and a workers' state differ only
+in which class holds the controls, not in kind, in the same way a hammer
+has no class character of its own regardless of whose hand holds it.
+This is the premise Bakunin denied in his dispute with Marx in the
+<a href="First_International" class="wikilink"
 title="First International">First International</a>: his claim was that
 centralised coercive apparatus reproduces command relations regardless
 of which class or party sits on top of it.
@@ -319,8 +323,8 @@ The second premise is that revolutionary transition proceeds by one
 class capturing the apparatus already built by the one before it, rather
 than by dismantling that apparatus. Marx's model is drawn from the
 bourgeoisie's displacement of feudal lords, who did not abolish
-centralised political authority but captured and repurposed it. The
-proletarian revolution is modelled the same way.
+centralised political authority but captured and repurposed it. His
+proletarian revolution is modeled the same way.
 
 A third premise holds that the proletariat is a 'universal class':
 having no further class beneath it to exploit, its dictatorship is not
@@ -350,10 +354,10 @@ disagreement over the underlying economic analysis.
 
 | Marxism | Anarchism |
 |----|----|
-| The state's hierarchical character is entirely a function of class content rather than organisational form. | The state has an autonomous hierarchical logic - command structures reproduce command relations regardless of the class label attached to them. |
-| Revolutionary transition means capturing rather than dismantling the existing centralised apparatus. | Capturing the apparatus changes who benefits from domination, not whether domination exists. |
-| The proletariat, as a universal class, has no further class to hold down once the bourgeoisie is expropriated, so the state can wither away. | Organisations reproduce whatever structure they are built with; a centralised apparatus does not stop reproducing hierarchy because its stated beneficiary has changed. |
-| Large-scale industrial coordination requires centralised command. | Coordination at scale is achievable through federated, horizontal arrangements; centralisation is a choice about power, not a technical requirement of production. |
+| The state's hierarchical character is entirely a function of class content rather than organisational form. | The state has an autonomous logic - command structures reproduce command relations regardless of the class label attached to them. |
+| Revolutionary transition means capturing rather than dismantling the existing capitalist apparatus. | Capturing the apparatus changes who benefits from domination, not whether domination exists. |
+| The proletariat, as a universal class, has no further class to hold down once the bourgeoisie is expropriated, so the state can wither away. | Organisations reproduce whatever structure they are built with; a centralised apparatus does not stop reproducing hierarchy because its stated beneficiary has changed. Also ignores intersections within the proletariat, such as women. |
+| Large-scale industrial coordination requires centralised command. | False, coordination at scale is achievable through federated, horizontal arrangements, and has bee done before. |
 
 ### Mystifying language
 
@@ -396,7 +400,7 @@ claiming scientific authority, they assert the stronger version.
 The theory's flexibility means it can generate entirely opposite
 interpretations of the same phenomenon. The working class is
 revolutionary because of capitalism's contradictions; the working class
-is not revolutionary because of bourgeois hegemony, the labour
+is not revolutionary because of bourgeois hegemony, the labor
 aristocracy, or false consciousness. Any outcome can be explained
 dialectically after the fact.
 
@@ -417,9 +421,10 @@ development through post-hoc rationalisation.
 Critics have long objected that dialectical materialism treats
 contradiction as a real feature of the world, and so appears to reject
 the law of non-contradiction. Engels made the claim explicitly in
-*Anti-Dühring*, arguing that 'motion itself is a contradiction', since a
-moving body is at one and the same moment both in one place and not in
-it.[^22]
+*<a href="Anti-Dühring" class="wikilink"
+title="Anti-Dühring">Anti-Dühring</a>*, arguing that 'motion itself is a
+contradiction', since a moving body is at one and the same moment both
+in one place and not in it.[^22]
 
 The philosopher Karl Popper, himself no friend of anarchism, made the
 best-known objection in a paper first delivered in 1937. If
@@ -454,8 +459,8 @@ Engels' treatment of historical atrocities shows the problem. In his
 view, slavery was a necessary and progressive stage of human
 development:
 
-> 'It was slavery that first made possible the division of labour
-> between agriculture and industry on a larger scale, and thereby also
+> 'It was slavery that first made possible the division of labor between
+> agriculture and industry on a larger scale, and thereby also
 > Hellenism, the flowering of the ancient world. Without slavery, no
 > Greek state, no Greek art and science; without slavery, no Roman
 > Empire. But without the basis laid by Hellenism and the Roman Empire,
@@ -581,13 +586,22 @@ As Umali concludes, dialectical materialism 'replicates oppressive
 systems' because its 'singular and hierarchical direction inevitably
 discriminates societies that are not Eurocentric.'[^29] A liberatory
 framework must abandon the notion of predetermined historical stages and
-universal laws of development in favour of recognising the validity and
+universal laws of development in favor of recognising the validity and
 viability of diverse, non-hierarchical forms of social organisation.
 
 The alternatives anarchists have put forward, from Proudhon's antinomies
 to Bookchin's dialectical naturalism and analytical approaches, are
 covered in
 <a href="Dialectics" class="wikilink" title="Dialectics">Dialectics</a>.
+
+## See Also
+
+- <a href="Dialectics" class="wikilink" title="Dialectics">Dialectics</a>
+- <a href="Materialism" class="wikilink"
+  title="Materialism">Materialism</a>
+- <a href="Historical_Materialism" class="wikilink"
+  title="Historical Materialism">Historical Materialism</a>
+- <a href="Marxism" class="wikilink" title="Marxism">Marxism</a>
 
 ## External links
 
