@@ -550,7 +550,7 @@ title="Category:Feature">Category:Feature</a>
 [^16]: Suissa, Judith. Anarchism and Education: A Philosophical
     Perspective, 2006
 
-[^17]: DeLeon, Abraham P. "Anarchism and Education", 2009
+[^17]:
 
 [^18]: Scapp, Ron. "Notes on an Anarchist Pedagogy", 2018
 
@@ -563,12 +563,11 @@ title="Category:Feature">Category:Feature</a>
 [^21]: Postman, Neil and Weingartner, Charles. Teaching as a Subversive
     Activity, 1969
 
-[^22]: DeLeon, Abraham P. "Anarchism and Education", 2009
+[^22]:
 
 [^23]: Illich, Ivan. Deschooling Society, 1971
 
-[^24]: Shantz, Jeffery. "Spaces of Learning: The Anarchist Free Skool".
-    In Haworth, Anarchist Pedagogies, 2012
+[^24]:
 
 [^25]: Cohera. *Toward a Coherent Society: An Education-Centered,
     Anarchist Framework*. Self-published, April 2, 2026.
